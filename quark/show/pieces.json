@@ -1,0 +1,123 @@
+{
+ "about": "Ten small pieces for the whole body, both soles planted: key poses for quark/show/pose.py, where every word in a key is explained. mm and degrees; look [0, 0] is into your eyes. Written by hand (a language model), 2026-12-22. Simulated only.",
+ "limits": "Keep 5 mm of air between trunk and thighs: twist up to 12 at the easy stand, 20 leaning forward 12 to 16 and 14 lower, 8 when low (up -28) or tall and leaning back. Side up to 10: a leg has no joint to keep the sole flat beyond. Roll only slowly: at two a second a rug swallows half of it.",
+ "pieces": {
+  "bow": {
+   "about": "a deep, grave bow",
+   "keys": [
+    {"t": 0.0},
+    {"t": 0.6, "up": 8, "lean": -5, "look": [0, 4], "tell": "draws itself up first"},
+    {"t": 1.6, "up": -26, "lean": 30, "ahead": -4, "neck": -16, "look": [0, -72], "tell": "all the way down, the eyes to the floor"},
+    {"t": 2.4, "tell": "and stays there"},
+    {"t": 3.4, "up": 0, "lean": 0, "ahead": 0, "neck": 0, "look": [0, 0], "tell": "up again, and looks at you"}
+   ]
+  },
+  "shake": {
+   "about": "shakes itself like a wet dog",
+   "hz": 1.9,
+   "loose": 1.4,
+   "wave_from": 0.7,
+   "keys": [
+    {"t": 0.0},
+    {"t": 0.7, "up": -14, "lean": 14, "neck": -12, "look": [0, -38], "tell": "gathers itself, head low"},
+    {"t": 1.0, "wave": {"twist": 11, "az": 15, "tilt": 7}, "tell": "and shakes, nose to rump"},
+    {"t": 2.2, "tell": "as hard as it goes"},
+    {"t": 2.7, "up": 8, "lean": -4, "neck": 0, "look": [0, 6], "wave": {}, "tell": "stands up out of it"},
+    {"t": 3.2, "up": 0, "lean": 0, "look": [0, 0]}
+   ]
+  },
+  "stretch": {
+   "about": "a long stretch after sleep",
+   "keys": [
+    {"t": 0.0},
+    {"t": 0.8, "up": -28, "lean": 14, "neck": 0, "look": [0, -60], "tell": "slumped, asleep"},
+    {"t": 1.2, "tell": "still"},
+    {"t": 2.1, "up": 9, "lean": -12, "ahead": 2, "neck": -5, "look": [0, 30], "tell": "grows as long as it gets, beak in the air"},
+    {"t": 2.7, "twist": 8, "roll": 7, "look": [22, 30], "tell": "to one side"},
+    {"t": 3.4, "twist": -8, "roll": -7, "look": [-22, 30], "tell": "and to the other"},
+    {"t": 4.0, "up": 0, "lean": 0, "ahead": 0, "twist": 0, "roll": 0, "neck": 0, "look": [0, 0], "tell": "awake"}
+   ]
+  },
+  "cringe": {
+   "about": "flinches and makes itself small, then peeps",
+   "keys": [
+    {"t": 0.0},
+    {"t": 0.6, "up": 3, "tell": "sees it coming"},
+    {"t": 0.95, "up": -28, "lean": 10, "roll": -8, "neck": 20, "look": [-42, -58], "tilt": 0, "tell": "down and away, the head tucked in"},
+    {"t": 1.8, "tell": "stays small"},
+    {"t": 2.3, "up": -27, "neck": 25, "look": [-6, -8], "tilt": -8, "tell": "one look: is it over?"},
+    {"t": 2.7, "tell": "it seems so"},
+    {"t": 3.5, "up": 0, "lean": 0, "roll": 0, "neck": 0, "look": [0, 0], "tilt": 0}
+   ]
+  },
+  "listen": {
+   "about": "leans in to listen",
+   "keys": [
+    {"t": 0.0},
+    {"t": 0.9, "up": -6, "lean": 20, "side": 6, "roll": 8, "neck": -19, "look": [42, -8], "tilt": 24, "tell": "over to you, one side of its head to you"},
+    {"t": 2.2, "tell": "and does not move at all"},
+    {"t": 2.5, "lean": 23, "look": [38, -14], "tell": "aha"},
+    {"t": 3.4, "up": 0, "lean": 0, "side": 0, "roll": 0, "neck": 0, "look": [0, 0], "tilt": 0}
+   ]
+  },
+  "sink": {
+   "about": "sinks to a toddler's height",
+   "keys": [
+    {"t": 0.0},
+    {"t": 1.4, "up": -28, "lean": 0, "neck": 40, "look": [0, -8], "tell": "straight down, slowly, the trunk upright, its eyes on yours"},
+    {"t": 1.9, "tilt": 14, "tell": "a little tilt of the head, down there"},
+    {"t": 2.6, "tilt": 14},
+    {"t": 3.7, "up": 0, "neck": 0, "look": [0, 0], "tilt": 0}
+   ]
+  },
+  "tall_look": {
+   "about": "leans back to look up at a grown-up",
+   "keys": [
+    {"t": 0.0},
+    {"t": 0.5, "lean": 3, "look": [0, -8]},
+    {"t": 1.4, "up": 11, "lean": -18, "ahead": 6, "look": [0, 40], "tell": "leans back, and back, until it has your face"},
+    {"t": 2.5, "tell": "looks"},
+    {"t": 3.4, "up": 0, "lean": 0, "ahead": 0, "look": [0, 0]}
+   ]
+  },
+  "proud": {
+   "about": "chest out, and shows itself to both sides",
+   "keys": [
+    {"t": 0.0},
+    {"t": 0.8, "up": 10, "lean": -15, "ahead": 2, "neck": 14, "look": [0, 8], "tell": "chest out, as tall as it goes"},
+    {"t": 1.4, "look": [48, 10], "tell": "to one side"},
+    {"t": 1.8},
+    {"t": 2.6, "look": [-48, 10], "tell": "to the other"},
+    {"t": 3.0},
+    {"t": 3.8, "up": 0, "lean": 0, "ahead": 0, "neck": 0, "look": [0, 0]}
+   ]
+  },
+  "sulk": {
+   "about": "turns away from you and sulks",
+   "keys": [
+    {"t": 0.0},
+    {"t": 0.9, "up": -14, "lean": 15, "twist": -18, "look": [-90, -42], "tell": "turned away, head down"},
+    {"t": 1.7, "tell": "nothing"},
+    {"t": 2.1, "look": [-30, -20], "tell": "a glance: are you still there?"},
+    {"t": 2.6, "look": [-90, -48], "tell": "hm"},
+    {"t": 3.2},
+    {"t": 4.0, "up": 0, "lean": 0, "twist": 0, "look": [0, 0]}
+   ]
+  },
+  "wag": {
+   "about": "wags its rump for joy, its eyes on you",
+   "hz": 1.4,
+   "wave_from": 0.6,
+   "times": {"up": 2},
+   "phase": {"twist": 90, "side": 90},
+   "keys": [
+    {"t": 0.0},
+    {"t": 0.6, "up": -10, "lean": 19, "neck": -5, "tell": "rump up"},
+    {"t": 0.9, "wave": {"twist": 15, "side": 6, "up": 4}, "tell": "and it goes"},
+    {"t": 2.7},
+    {"t": 3.1, "wave": {}},
+    {"t": 3.6, "up": 0, "lean": 0, "neck": 0}
+   ]
+  }
+ }
+}

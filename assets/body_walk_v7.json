@@ -1,0 +1,28 @@
+{
+ "gait": "swift",
+ "limits": {
+  "vx": [
+   -0.2,
+   0.3
+  ],
+  "vy": [
+   -0.15,
+   0.15
+  ],
+  "wz": [
+   -1.8,
+   1.8
+  ]
+ },
+ "env": {
+  "action_scale": 0.6,
+  "balance_obs": true,
+  "balance_tau": 0.7,
+  "balance_gain": 0.5,
+  "still_beat": false
+ },
+ "pace": true,
+ "rest": true,
+ "run": "metal-mjx runs/v1_catch",
+ "preset": "rugged-order"
+}

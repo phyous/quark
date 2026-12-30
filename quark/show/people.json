@@ -1,0 +1,18 @@
+{
+ "about": "people.npz retargets two dancers’ movements to the duck and aligns them to the beat. The original motion capture recordings are not included.",
+ "source": "Carnegie Mellon University Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu (read on 2026-12-23 in the Internet Archive's copies of 2025-01-07 and 2025-01-19: the site itself did not answer)",
+ "form": "BVH conversion by Bruce Hahn (cgspeed.com, 2010 release), from https://github.com/una-dinosauria/cmu-mocap; he adds no restriction of his own",
+ "terms": ["This data is free for use in research projects. You may include this data in commercially-sold products, but you may not resell this data directly, even in converted form.",
+           "If you publish results obtained using this data, we would appreciate it if you would send the citation to your published paper to jkh+mocap@cs.cmu.edu, and also would add this text to your acknowledgments section: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+           "(FAQ) The motion capture data may be copied, modified, or redistributed without permission."],
+ "name_to_give": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+ "round": [
+  {"beats": [0, 4], "what": "from side to side, two bounces on each", "recording": "subject 15, trial 04 (dance: Egyptian walk, the Dive, the Twist, the Cabbage Patch), 134.3 to 135.8 s"},
+  {"beats": [4, 12], "what": "the cabbage patch: the chest goes round over the hips", "recording": "subject 15, trial 04, 117.3 to 121.3 s"},
+  {"beats": [12, 20], "what": "lambada: out to one side and a second dip, the head turned away, and back", "recording": "subject 55, trial 02 (lambada dance), 9.0 to 13.9 s"},
+  {"beats": [20, 28], "what": "the twist, down and up again, left for right", "recording": "subject 15, trial 04, 110.7 to 113.7 s"},
+  {"beats": [28, 36], "what": "the cabbage patch again, larger, left for right", "recording": "subject 15, trial 05, 118.8 to 123.2 s"},
+  {"beats": [36, 40], "what": "from side to side, left for right", "recording": "subject 15, trial 04, 134.3 to 135.8 s"}
+ ],
+ "left_out": "AIST++ (its annotations are CC BY 4.0 by Google, but they were made from the AIST Dance Video Database, whose terms ask for a commercial licence for any output of it that goes into a product: unclear, so not used)"
+}

@@ -1,0 +1,33 @@
+[project]
+name = "quark-duck"
+version = "0.1.0"
+description = "Train, simulate and remix a two-legged companion duck"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+dependencies = [
+    "mujoco==3.3.5",
+    "numpy>=2.0",
+    "onnxruntime>=1.20",
+    "pillow>=11",
+    "httpx>=0.27",
+    "scipy>=1.14",
+    "trimesh==4.7.3",
+]
+
+[project.optional-dependencies]
+train = [
+    "torch>=2.5",
+    "onnx>=1.16",
+    "pyobjc-framework-Metal>=10.3; sys_platform == 'darwin' and platform_machine == 'arm64'",
+    "pyobjc-framework-MetalPerformanceShadersGraph>=10.3; sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
+voice = ["anthropic>=0.40"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

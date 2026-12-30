@@ -1,0 +1,33 @@
+:root { color-scheme: dark; font: 16px/1.35 system-ui, sans-serif; color: #e9f5ff; background: #061220; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+header, .stats { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+header { background: #040c15; padding: 18px 4vw; border-bottom: 1px solid #243343; }
+strong { letter-spacing: .24em; margin-right: 10px; }
+span, p, .stats { color: #adbfce; }
+small, .stats { font: 12px/1.5 ui-monospace, monospace; }
+small { color: #90daff; }
+main { display: grid; grid-template-rows: minmax(310px, 1fr) auto; flex: 1; }
+section:first-child { position: relative; overflow: hidden; }
+canvas { position: absolute; width: 100%; height: 100%; }
+.stats, #message { position: absolute; left: 50%; transform: translateX(-50%); text-shadow: 0 1px 5px #001; }
+.stats { top: 14px; width: min(88%, 420px); }
+b { display: block; color: white; font-size: 15px; }
+#message { bottom: 12px; color: #ffc379; background: #061220ee; padding: 8px 14px; border-radius: 5px; }
+#message:empty { display: none; }
+.panel { padding: 16px 3vw 24px; text-align: center; background: #040c15; border-top: 1px solid #243343; }
+p { font-size: 14px; margin: 0; }
+.controls { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; max-width: 570px; margin: 14px auto 0; }
+button { font: 550 15px system-ui; padding: 4px; background: #12283c; border: 1px solid #33536d; color: #eff9ff; min-height: 46px; border-radius: 8px; cursor: pointer; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+button:hover { border-color: #93ccee; }
+#push { grid-column: span 2; color: #ffd2a2; background: #301e13; border-color: #9f6540; }
+#reset { background: transparent; }
+button.active, button:active { background: #abe6ff; color: #01213d; }
+@media (max-width: 480px) {
+  body, button { font-size: 13px; }
+  p { font-size: 12px; }
+  small { font-size: 10px; }
+  .panel { padding-block: 12px; }
+  .controls { gap: 6px; }
+}

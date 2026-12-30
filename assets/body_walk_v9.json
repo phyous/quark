@@ -1,0 +1,41 @@
+{
+ "gait": "swift",
+ "limits": {
+  "vx": [
+   -0.2,
+   0.3
+  ],
+  "vy": [
+   -0.15,
+   0.15
+  ],
+  "wz": [
+   -1.8,
+   1.8
+  ]
+ },
+ "env": {
+  "action_scale": 0.6,
+  "balance_obs": true,
+  "balance_tau": 0.7,
+  "balance_gain": 0.5,
+  "still_beat": false
+ },
+ "pace": true,
+ "rest": true,
+ "run": "metal-mjx runs/y1 at 40M steps (from runs/g1_ans at 50M); second: body_walk_v8",
+ "preset": "rugged-slim",
+ "servo_gain": 32,
+ "about": "Generation 20's legs. This network stands, goes ahead and turns; it turns left better than right, so right turns on the spot are shown to it in a mirror. Steps back and aside, alone or with something else, are left to generation 18's legs. quark/body.py Legs.",
+ "sides": {
+  "turn": 1
+ },
+ "second": {
+  "legs": "body_walk_v8.onnx",
+  "for": [
+   "back",
+   "aside"
+  ]
+ },
+ "turn_least": 0.8
+}

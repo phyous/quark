@@ -1,0 +1,5685 @@
+{
+ "about": "Per-body mass properties computed from hardware/parts.json by hardware/inertials.py. com is in the body frame (m); inertia is the full tensor about the centre of mass along the body's axes (kg m^2). 'model' is the simulation model's current value in the same form. 'bodies' is the build named in 'build'; 'builds' has mass, centre and inertia of every body for every build (stock, companion, home = companion plus cliff sensors and charging contacts, and the four-cell variants), printed as recommended.",
+ "parts_checked": "2026-12-19T22:41:09Z",
+ "build": "companion",
+ "printed": "as recommended per part in docs/build.md",
+ "bodies": {
+  "trunk_assembly": {
+   "mass_kg": 0.8883,
+   "com_m": [
+    -0.054284227617160896,
+    -0.0004473811752764941,
+    0.04173562139518303
+   ],
+   "inertia_kgm2": [
+    [
+     0.001752423427830704,
+     -2.847205000903688e-05,
+     -9.773952463088654e-05
+    ],
+    [
+     -2.847205000903688e-05,
+     0.0036873848754400427,
+     8.543453514039185e-06
+    ],
+    [
+     -9.773952463088654e-05,
+     8.543453514039185e-06,
+     0.003252275349131355
+    ]
+   ],
+   "n_parts": 42,
+   "mass_by_source_kg": {
+    "cad": 0.3808,
+    "estimate": 0.14909999999999998,
+    "datasheet": 0.35840000000000005
+   },
+   "mass_by_method_kg": {
+    "mesh": 0.3808,
+    "box": 0.4679,
+    "point": 0.0396
+   },
+   "model": {
+    "mass_kg": 0.698526,
+    "com_m": [
+     -0.0483259,
+     -9.97823e-05,
+     0.0384971
+    ],
+    "inertia_kgm2": [
+     [
+      0.001677010000699316,
+      -1.3166247421943828e-05,
+      -3.249529980350123e-05
+     ],
+     [
+      -1.3166247421943826e-05,
+      0.0034447899992909614,
+      -2.15581123127374e-06
+     ],
+     [
+      -3.249529980350124e-05,
+      -2.1558112312737385e-06,
+      0.002926350000009754
+     ]
+    ]
+   },
+   "diff": {
+    "mass_kg": 0.189774,
+    "com_m": [
+     -0.005958327617160898,
+     -0.00034759887527649415,
+     0.0032385213951830333
+    ],
+    "principal_inertia_ratio": [
+     1.041534520614389,
+     1.113139025131256,
+     1.0705797397225927
+    ]
+   }
+  },
+  "hip_roll_assembly": {
+   "mass_kg": 0.0764,
+   "com_m": [
+    -0.0004952865154243114,
+    2.7397835098890926e-08,
+    -0.033142769139168
+   ],
+   "inertia_kgm2": [
+    [
+     2.3058853458442514e-05,
+     -5.178596495086396e-10,
+     5.306251175139467e-08
+    ],
+    [
+     -5.178596495086396e-10,
+     2.6898777558092802e-05,
+     -6.865690728094527e-10
+    ],
+    [
+     5.306251175139467e-08,
+     -6.865690728094527e-10,
+     1.2883116815893879e-05
+    ]
+   ],
+   "n_parts": 6,
+   "mass_by_source_kg": {
+    "cad": 0.015899999999999997,
+    "estimate": 0.0055,
+    "datasheet": 0.055
+   },
+   "mass_by_method_kg": {
+    "mesh": 0.015899999999999997,
+    "box": 0.0575,
+    "point": 0.003
+   },
+   "model": {
+    "mass_kg": 0.06648,
+    "com_m": [
+     0.000795081,
+     -5.46541e-06,
+     -0.03306
+    ],
+    "inertia_kgm2": [
+     [
+      2.444109989528971e-05,
+      2.356579255772795e-09,
+      -3.810603976256276e-07
+     ],
+     [
+      2.3565792557727937e-09,
+      2.8181800000000083e-05,
+      -7.500359968932034e-09
+     ],
+     [
+      -3.810603976256275e-07,
+      -7.500359968932039e-09,
+      1.4268700104710395e-05
+     ]
+    ]
+   },
+   "diff": {
+    "mass_kg": 0.009919999999999998,
+    "com_m": [
+     -0.0012903675154243115,
+     5.492807835098891e-06,
+     -8.276913916799994e-05
+    ],
+    "principal_inertia_ratio": [
+     0.9037772585437955,
+     0.9429072807136601,
+     0.9544731750101485
+    ]
+   }
+  },
+  "left_roll_to_pitch_assembly": {
+   "mass_kg": 0.0862,
+   "com_m": [
+    0.04848018213537906,
+    -0.0005395650828967125,
+    0.019794066776840324
+   ],
+   "inertia_kgm2": [
+    [
+     2.3347805591076332e-05,
+     3.5083704463742766e-07,
+     -7.828396642829229e-07
+    ],
+    [
+     3.5083704463742766e-07,
+     4.306629059768203e-05,
+     -9.720774395069484e-08
+    ],
+    [
+     -7.828396642829229e-07,
+     -9.720774395069484e-08,
+     3.021297954102745e-05
+    ]
+   ],
+   "n_parts": 6,
+   "mass_by_source_kg": {
+    "cad": 0.0247,
+    "estimate": 0.006500000000000001,
+    "datasheet": 0.055
+   },
+   "mass_by_method_kg": {
+    "mesh": 0.0247,
+    "box": 0.0575,
+    "point": 0.004
+   },
+   "model": {
+    "mass_kg": 0.07516,
+    "com_m": [
+     0.0508042,
+     -0.00041105,
+     0.0204704
+    ],
+    "inertia_kgm2": [
+     [
+      2.523350001797186e-05,
+      1.2213414133212258e-07,
+      -5.904990554555425e-07
+     ],
+     [
+      1.2213414133212253e-07,
+      4.138549988355986e-05,
+      -1.075498184266199e-07
+     ],
+     [
+      -5.904990554555421e-07,
+      -1.0754981842661998e-07,
+      2.8127000098468766e-05
+     ]
+    ]
+   },
+   "diff": {
+    "mass_kg": 0.011039999999999994,
+    "com_m": [
+     -0.002324017864620942,
+     -0.0001285150828967125,
+     -0.000676333223159676
+    ],
+    "principal_inertia_ratio": [
+     0.9258225467718243,
+     1.0728737290095132,
+     1.040740014356235
+    ]
+   }
+  },
+  "knee_and_ankle_assembly": {
+   "mass_kg": 0.127,
+   "com_m": [
+    0.0024721550994665294,
+    -0.040429394330360385,
+    0.011658865334300609
+   ],
+   "inertia_kgm2": [
+    [
+     0.00019466808242564167,
+     -2.378700949260318e-05,
+     3.8744246070366195e-06
+    ],
+    [
+     -2.378700949260318e-05,
+     7.138053080958063e-05,
+     2.1385240653713448e-05
+    ],
+    [
+     3.8744246070366195e-06,
+     2.1385240653713448e-05,
+     0.0002027342882049364
+    ]
+   ],
+   "n_parts": 9,
+   "mass_by_source_kg": {
+    "cad": 0.0641,
+    "estimate": 0.0079,
+    "datasheet": 0.055
+   },
+   "mass_by_method_kg": {
+    "mesh": 0.0641,
+    "box": 0.0575,
+    "point": 0.0054
+   },
+   "model": {
+    "mass_kg": 0.12407,
+    "com_m": [
+     0.00253369,
+     -0.0390636,
+     0.0102776
+    ],
+    "inertia_kgm2": [
+     [
+      0.0002114060000016876,
+      -2.6870599985332564e-05,
+      3.81906010781681e-06
+     ],
+     [
+      -2.6870599985332564e-05,
+      7.837589999559008e-05,
+      2.0800899984119284e-05
+     ],
+     [
+      3.819060107816809e-06,
+      2.0800899984119284e-05,
+      0.0002256190000027244
+     ]
+    ]
+   },
+   "diff": {
+    "mass_kg": 0.002930000000000002,
+    "com_m": [
+     -6.153490053347052e-05,
+     -0.0013657943303603884,
+     0.0013812653343006093
+    ],
+    "principal_inertia_ratio": [
+     0.9044044262446856,
+     0.9190867540979148,
+     0.9020915062840847
+    ]
+   }
+  },
+  "knee_and_ankle_assembly_2": {
+   "mass_kg": 0.0819,
+   "com_m": [
+    3.742983503076256e-06,
+    -0.054782825443741204,
+    0.019150828875529442
+   ],
+   "inertia_kgm2": [
+    [
+     5.542042089595905e-05,
+     -6.015135211471686e-10,
+     -9.071434002641331e-10
+    ],
+    [
+     -6.015135211471686e-10,
+     1.7112686342199293e-05,
+     8.413859792998923e-07
+    ],
+    [
+     -9.071434002641331e-10,
+     8.413859792998923e-07,
+     4.7115835278366214e-05
+    ]
+   ],
+   "n_parts": 8,
+   "mass_by_source_kg": {
+    "cad": 0.0194,
+    "estimate": 0.007500000000000001,
+    "datasheet": 0.055
+   },
+   "mass_by_method_kg": {
+    "mesh": 0.0194,
+    "box": 0.0575,
+    "point": 0.005
+   },
+   "model": {
+    "mass_kg": 0.07259,
+    "com_m": [
+     5.01859e-06,
+     -0.0577465,
+     0.0181136
+    ],
+    "inertia_kgm2": [
+     [
+      4.995750000000006e-05,
+      1.0381700010781932e-08,
+      2.251749746945551e-09
+     ],
+     [
+      1.0381700010781932e-08,
+      1.872730000566423e-05,
+      8.81056607303463e-08
+     ],
+     [
+      2.25174974694555e-09,
+      8.810566073034633e-08,
+      4.239319999433589e-05
+     ]
+    ]
+   },
+   "diff": {
+    "mass_kg": 0.009309999999999999,
+    "com_m": [
+     -1.275606496923744e-06,
+     0.0029636745562587954,
+     0.0010372288755294415
+    ],
+    "principal_inertia_ratio": [
+     0.9125400945908813,
+     1.1119483291020495,
+     1.1093512769055813
+    ]
+   }
+  },
+  "foot_assembly": {
+   "mass_kg": 0.0716,
+   "com_m": [
+    0.010766272991137074,
+    -0.02347757103882521,
+    0.019144200398906436
+   ],
+   "inertia_kgm2": [
+    [
+     1.96784226808038e-05,
+     1.7507547969051461e-06,
+     -6.019644947962908e-08
+    ],
+    [
+     1.7507547969051461e-06,
+     6.663874422072114e-05,
+     1.2485811488072636e-07
+    ],
+    [
+     -6.019644947962908e-08,
+     1.2485811488072636e-07,
+     6.082772709580511e-05
+    ]
+   ],
+   "n_parts": 7,
+   "mass_by_source_kg": {
+    "cad": 0.066,
+    "datasheet": 0.0032,
+    "estimate": 0.0024
+   },
+   "mass_by_method_kg": {
+    "mesh": 0.066,
+    "box": 0.0032,
+    "point": 0.0024
+   },
+   "model": {
+    "mass_kg": 0.07524,
+    "com_m": [
+     0.0110718,
+     -0.0246608,
+     0.0190626
+    ],
+    "inertia_kgm2": [
+     [
+      1.8748204469891204e-05,
+      1.5884585156389283e-06,
+      -6.522976868122828e-09
+     ],
+     [
+      1.5884585156389283e-06,
+      6.744269553010936e-05,
+      5.673908165037884e-08
+     ],
+     [
+      -6.522976868122831e-09,
+      5.673908165037882e-08,
+      6.0610000000000384e-05
+     ]
+    ]
+   },
+   "diff": {
+    "mass_kg": -0.0036400000000000043,
+    "com_m": [
+     -0.0003055270088629259,
+     0.0011832289611747905,
+     8.160039890643678e-05
+    ],
+    "principal_inertia_ratio": [
+     1.0490306959044138,
+     1.0035594547342512,
+     0.9883184926531219
+    ]
+   }
+  },
+  "neck_pitch_assembly": {
+   "mass_kg": 0.0839,
+   "com_m": [
+    -1.2443839871122348e-06,
+    0.04459151032442367,
+    0.017361729556792632
+   ],
+   "inertia_kgm2": [
+    [
+     4.546783858388562e-05,
+     -3.556833093587688e-09,
+     2.0150015559196468e-09
+    ],
+    [
+     -3.556833093587688e-09,
+     1.757006236485911e-05,
+     -2.800433381984439e-06
+    ],
+    [
+     2.0150015559196468e-09,
+     -2.800433381984439e-06,
+     3.5547653107796526e-05
+    ]
+   ],
+   "n_parts": 8,
+   "mass_by_source_kg": {
+    "cad": 0.0116,
+    "estimate": 0.0173,
+    "datasheet": 0.055
+   },
+   "mass_by_method_kg": {
+    "mesh": 0.0116,
+    "box": 0.0655,
+    "point": 0.0068000000000000005
+   },
+   "model": {
+    "mass_kg": 0.06618,
+    "com_m": [
+     -5.63137e-06,
+     0.0492968,
+     0.0181786
+    ],
+    "inertia_kgm2": [
+     [
+      3.494560000000007e-05,
+      8.75632999735496e-09,
+      -2.1559194815382274e-09
+     ],
+     [
+      8.75632999735496e-09,
+      1.702310000357546e-05,
+      -1.8519860073115733e-08
+     ],
+     [
+      -2.1559194815382287e-09,
+      -1.8519860073115723e-08,
+      2.8004299996424615e-05
+     ]
+    ]
+   },
+   "diff": {
+    "mass_kg": 0.01772,
+    "com_m": [
+     4.386986012887764e-06,
+     -0.004705289675576332,
+     -0.0008168704432073674
+    ],
+    "principal_inertia_ratio": [
+     1.0071000653588826,
+     1.2845793618811323,
+     1.3011032340650874
+    ]
+   }
+  },
+  "head_pitch_to_yaw": {
+   "mass_kg": 0.016300000000000002,
+   "com_m": [
+    -0.006480338508823205,
+    0.025327272007217683,
+    0.018569133530628508
+   ],
+   "inertia_kgm2": [
+    [
+     7.174118537292699e-06,
+     9.671077503680775e-07,
+     2.268067471958838e-08
+    ],
+    [
+     9.671077503680775e-07,
+     3.4832852793683825e-06,
+     -7.000514212354892e-08
+    ],
+    [
+     2.268067471958838e-08,
+     -7.000514212354892e-08,
+     6.109184211496726e-06
+    ]
+   ],
+   "n_parts": 3,
+   "mass_by_source_kg": {
+    "cad": 0.0123,
+    "estimate": 0.004
+   },
+   "mass_by_method_kg": {
+    "mesh": 0.0123,
+    "box": 0,
+    "point": 0.004
+   },
+   "model": {
+    "mass_kg": 0.0169378,
+    "com_m": [
+     -0.00766247,
+     0.026015,
+     0.0186681
+    ],
+    "inertia_kgm2": [
+     [
+      9.430359999277277e-06,
+      1.3519500069339742e-06,
+      3.058967098103446e-08
+     ],
+     [
+      1.3519500069339744e-06,
+      4.647629957732013e-06,
+      -8.42793299473782e-08
+     ],
+     [
+      3.0589670981034465e-08,
+      -8.427932994737823e-08,
+      8.029150042990775e-06
+     ]
+    ]
+   },
+   "diff": {
+    "mass_kg": -0.0006377999999999974,
+    "com_m": [
+     0.0011821314911767949,
+     -0.0006877279927823172,
+     -9.8966469371492e-05
+    ],
+    "principal_inertia_ratio": [
+     0.7560619821017154,
+     0.7609085477969787,
+     0.757420642195692
+    ]
+   }
+  },
+  "neck_yaw_assembly": {
+   "mass_kg": 0.0811,
+   "com_m": [
+    0.00803093998512481,
+    -3.1230019627001766e-06,
+    -0.021868174417776973
+   ],
+   "inertia_kgm2": [
+    [
+     2.0640435316514043e-05,
+     -1.005717567275196e-08,
+     -2.263535043292127e-06
+    ],
+    [
+     -1.005717567275196e-08,
+     4.224450025339276e-05,
+     -3.167327767018647e-09
+    ],
+    [
+     -2.263535043292127e-06,
+     -3.167327767018647e-09,
+     4.13205527539299e-05
+    ]
+   ],
+   "n_parts": 6,
+   "mass_by_source_kg": {
+    "cad": 0.019600000000000003,
+    "estimate": 0.006500000000000001,
+    "datasheet": 0.055
+   },
+   "mass_by_method_kg": {
+    "mesh": 0.019600000000000003,
+    "box": 0.0575,
+    "point": 0.004
+   },
+   "model": {
+    "mass_kg": 0.0918099,
+    "com_m": [
+     0.00412907,
+     3.95745e-06,
+     -0.0222828
+    ],
+    "inertia_kgm2": [
+     [
+      3.117059742336257e-05,
+      4.294254406833194e-09,
+      -4.4124985454774265e-06
+     ],
+     [
+      4.294254406833199e-09,
+      6.94935000000005e-05,
+      -3.8202839538090286e-09
+     ],
+     [
+      -4.412498545477428e-06,
+      -3.820283953809012e-09,
+      7.040250257663818e-05
+     ]
+    ]
+   },
+   "diff": {
+    "mass_kg": -0.010709899999999994,
+    "com_m": [
+     0.0039018699851248104,
+     -7.080451962700176e-06,
+     0.000414625582223025
+    ],
+    "principal_inertia_ratio": [
+     0.6647745818771003,
+     0.5981193831091796,
+     0.5958938836778293
+    ]
+   }
+  },
+  "head_assembly": {
+   "mass_kg": 0.4092,
+   "com_m": [
+    0.0092222820755683,
+    -0.000930225706490927,
+    0.02101313526326827
+   ],
+   "inertia_kgm2": [
+    [
+     0.002279180399039661,
+     -2.0981521032037886e-05,
+     8.105955825937064e-05
+    ],
+    [
+     -2.0981521032037886e-05,
+     0.0015066482657050725,
+     5.325332009718692e-05
+    ],
+    [
+     8.105955825937064e-05,
+     5.325332009718692e-05,
+     0.0010654438575032903
+    ]
+   ],
+   "n_parts": 27,
+   "mass_by_source_kg": {
+    "cad": 0.23739999999999997,
+    "datasheet": 0.10930000000000001,
+    "estimate": 0.0625
+   },
+   "mass_by_method_kg": {
+    "mesh": 0.23739999999999997,
+    "box": 0.1478,
+    "point": 0.024
+   },
+   "model": {
+    "mass_kg": 0.406607,
+    "com_m": [
+     0.00815416,
+     -0.00390754,
+     0.0227726
+    ],
+    "inertia_kgm2": [
+     [
+      0.0024462699996518,
+      -2.024067749920357e-06,
+      9.238200340795253e-05
+     ],
+     [
+      -2.0240677499203564e-06,
+      0.0016864000247561188,
+      -1.8493986949691953e-05
+     ],
+     [
+      9.238200340795252e-05,
+      -1.849398694969195e-05,
+      0.0010800199755920772
+     ]
+    ]
+   },
+   "diff": {
+    "mass_kg": 0.002593000000000012,
+    "com_m": [
+     0.0010681220755682994,
+     0.002977314293509073,
+     -0.00175946473673173
+    ],
+    "principal_inertia_ratio": [
+     0.9815839354868283,
+     0.8967887416952295,
+     0.9316853435772054
+    ]
+   }
+  },
+  "hip_roll_assembly_2": {
+   "mass_kg": 0.0764,
+   "com_m": [
+    -0.0004952865154243114,
+    2.7397835098890926e-08,
+    -0.033142769139168
+   ],
+   "inertia_kgm2": [
+    [
+     2.3058853458442514e-05,
+     -5.178596495086396e-10,
+     5.306251175139467e-08
+    ],
+    [
+     -5.178596495086396e-10,
+     2.6898777558092802e-05,
+     -6.865690728094527e-10
+    ],
+    [
+     5.306251175139467e-08,
+     -6.865690728094527e-10,
+     1.2883116815893879e-05
+    ]
+   ],
+   "n_parts": 6,
+   "mass_by_source_kg": {
+    "cad": 0.015899999999999997,
+    "estimate": 0.0055,
+    "datasheet": 0.055
+   },
+   "mass_by_method_kg": {
+    "mesh": 0.015899999999999997,
+    "box": 0.0575,
+    "point": 0.003
+   },
+   "model": {
+    "mass_kg": 0.06648,
+    "com_m": [
+     0.000795081,
+     -5.46541e-06,
+     -0.03306
+    ],
+    "inertia_kgm2": [
+     [
+      2.444109989528971e-05,
+      2.356579255772795e-09,
+      -3.810603976256276e-07
+     ],
+     [
+      2.3565792557727937e-09,
+      2.8181800000000083e-05,
+      -7.500359968932034e-09
+     ],
+     [
+      -3.810603976256275e-07,
+      -7.500359968932039e-09,
+      1.4268700104710395e-05
+     ]
+    ]
+   },
+   "diff": {
+    "mass_kg": 0.009919999999999998,
+    "com_m": [
+     -0.0012903675154243115,
+     5.492807835098891e-06,
+     -8.276913916799994e-05
+    ],
+    "principal_inertia_ratio": [
+     0.9037772585437955,
+     0.9429072807136601,
+     0.9544731750101485
+    ]
+   }
+  },
+  "right_roll_to_pitch_assembly": {
+   "mass_kg": 0.0862,
+   "com_m": [
+    -0.048494170742396266,
+    -0.0005397277739134865,
+    0.019792300280416706
+   ],
+   "inertia_kgm2": [
+    [
+     2.3348281994341975e-05,
+     -3.5135463997764694e-07,
+     7.764722963884528e-07
+    ],
+    [
+     -3.5135463997764694e-07,
+     4.305046450401112e-05,
+     -9.698491507802175e-08
+    ],
+    [
+     7.764722963884528e-07,
+     -9.698491507802175e-08,
+     3.0197343663537507e-05
+    ]
+   ],
+   "n_parts": 6,
+   "mass_by_source_kg": {
+    "cad": 0.0247,
+    "estimate": 0.006500000000000001,
+    "datasheet": 0.055
+   },
+   "mass_by_method_kg": {
+    "mesh": 0.0247,
+    "box": 0.0575,
+    "point": 0.004
+   },
+   "model": {
+    "mass_kg": 0.07516,
+    "com_m": [
+     -0.0508042,
+     -0.000420742,
+     0.0204704
+    ],
+    "inertia_kgm2": [
+     [
+      2.5232900021053617e-05,
+      -1.3052926090182926e-07,
+      5.904990628055644e-07
+     ],
+     [
+      -1.3052926090182924e-07,
+      4.13854998856031e-05,
+      -9.134912796696931e-08
+     ],
+     [
+      5.904990628055638e-07,
+      -9.134912796696931e-08,
+      2.8126400093343717e-05
+     ]
+    ]
+   },
+   "diff": {
+    "mass_kg": 0.011039999999999994,
+    "com_m": [
+     0.0023100292576037347,
+     -0.00011898577391348653,
+     -0.0006780997195832937
+    ],
+    "principal_inertia_ratio": [
+     0.9259162024757172,
+     1.0722901987411406,
+     1.0403610491829927
+    ]
+   }
+  },
+  "knee_and_ankle_assembly_3": {
+   "mass_kg": 0.127,
+   "com_m": [
+    0.0024640884818588646,
+    0.04041479974947821,
+    0.010861733466622774
+   ],
+   "inertia_kgm2": [
+    [
+     0.0001931734001054737,
+     2.3787306771538342e-05,
+     3.5907980793215726e-06
+    ],
+    [
+     2.3787306771538342e-05,
+     6.976081309384846e-05,
+     -1.8293736225985133e-05
+    ],
+    [
+     3.5907980793215726e-06,
+     -1.8293736225985133e-05,
+     0.00020281658746995664
+    ]
+   ],
+   "n_parts": 9,
+   "mass_by_source_kg": {
+    "cad": 0.0641,
+    "estimate": 0.0079,
+    "datasheet": 0.055
+   },
+   "mass_by_method_kg": {
+    "mesh": 0.0641,
+    "box": 0.0575,
+    "point": 0.0054
+   },
+   "model": {
+    "mass_kg": 0.12407,
+    "com_m": [
+     0.00253369,
+     0.0390636,
+     0.010809
+    ],
+    "inertia_kgm2": [
+     [
+      0.00021236300000189,
+      2.6870599972075187e-05,
+      3.965600194657124e-06
+     ],
+     [
+      2.6870599972075187e-05,
+      7.933239998940704e-05,
+      -2.1740699963943935e-05
+     ],
+     [
+      3.965600194657125e-06,
+      -2.1740699963943935e-05,
+      0.0002256190000087055
+     ]
+    ]
+   },
+   "diff": {
+    "mass_kg": 0.002930000000000002,
+    "com_m": [
+     -6.960151814113533e-05,
+     0.0013511997494782132,
+     5.2733466622774394e-05
+    ],
+    "principal_inertia_ratio": [
+     0.885826512071021,
+     0.9081506855372987,
+     0.8973776872365063
+    ]
+   }
+  },
+  "knee_and_ankle_assembly_4": {
+   "mass_kg": 0.0819,
+   "com_m": [
+    3.742983503076256e-06,
+    -0.054782825443741204,
+    0.019150828875529442
+   ],
+   "inertia_kgm2": [
+    [
+     5.542042089595905e-05,
+     -6.015135211471686e-10,
+     -9.071434002641331e-10
+    ],
+    [
+     -6.015135211471686e-10,
+     1.7112686342199293e-05,
+     8.413859792998923e-07
+    ],
+    [
+     -9.071434002641331e-10,
+     8.413859792998923e-07,
+     4.7115835278366214e-05
+    ]
+   ],
+   "n_parts": 8,
+   "mass_by_source_kg": {
+    "cad": 0.0194,
+    "estimate": 0.007500000000000001,
+    "datasheet": 0.055
+   },
+   "mass_by_method_kg": {
+    "mesh": 0.0194,
+    "box": 0.0575,
+    "point": 0.005
+   },
+   "model": {
+    "mass_kg": 0.07259,
+    "com_m": [
+     5.01859e-06,
+     -0.0577465,
+     0.0181136
+    ],
+    "inertia_kgm2": [
+     [
+      4.995750000000006e-05,
+      1.0381700010781932e-08,
+      2.251749746945551e-09
+     ],
+     [
+      1.0381700010781932e-08,
+      1.872730000566423e-05,
+      8.81056607303463e-08
+     ],
+     [
+      2.25174974694555e-09,
+      8.810566073034633e-08,
+      4.239319999433589e-05
+     ]
+    ]
+   },
+   "diff": {
+    "mass_kg": 0.009309999999999999,
+    "com_m": [
+     -1.275606496923744e-06,
+     0.0029636745562587954,
+     0.0010372288755294415
+    ],
+    "principal_inertia_ratio": [
+     0.9125400945908813,
+     1.1119483291020495,
+     1.1093512769055813
+    ]
+   }
+  },
+  "foot_assembly_2": {
+   "mass_kg": 0.0716,
+   "com_m": [
+    0.010766272991137074,
+    -0.02347757103882521,
+    0.019144200398906436
+   ],
+   "inertia_kgm2": [
+    [
+     1.96784226808038e-05,
+     1.7507547969051461e-06,
+     -6.019644947962908e-08
+    ],
+    [
+     1.7507547969051461e-06,
+     6.663874422072114e-05,
+     1.2485811488072636e-07
+    ],
+    [
+     -6.019644947962908e-08,
+     1.2485811488072636e-07,
+     6.082772709580511e-05
+    ]
+   ],
+   "n_parts": 7,
+   "mass_by_source_kg": {
+    "cad": 0.066,
+    "datasheet": 0.0032,
+    "estimate": 0.0024
+   },
+   "mass_by_method_kg": {
+    "mesh": 0.066,
+    "box": 0.0032,
+    "point": 0.0024
+   },
+   "model": {
+    "mass_kg": 0.07524,
+    "com_m": [
+     0.0110718,
+     -0.0246608,
+     0.0190626
+    ],
+    "inertia_kgm2": [
+     [
+      1.8748204469891204e-05,
+      1.5884585156389283e-06,
+      -6.522976868122828e-09
+     ],
+     [
+      1.5884585156389283e-06,
+      6.744269553010936e-05,
+      5.673908165037884e-08
+     ],
+     [
+      -6.522976868122831e-09,
+      5.673908165037882e-08,
+      6.0610000000000384e-05
+     ]
+    ]
+   },
+   "diff": {
+    "mass_kg": -0.0036400000000000043,
+    "com_m": [
+     -0.0003055270088629259,
+     0.0011832289611747905,
+     8.160039890643678e-05
+    ],
+    "principal_inertia_ratio": [
+     1.0490306959044138,
+     1.0035594547342512,
+     0.9883184926531219
+    ]
+   }
+  }
+ },
+ "totals": {
+  "built_mass_kg": 2.3649999999999998,
+  "model_mass_kg": 2.1071407,
+  "mass_by_source_kg": {
+   "cad": 1.0418999999999998,
+   "estimate": 0.29900000000000004,
+   "datasheet": 1.0241000000000005
+  },
+  "mass_by_method_kg": {
+   "mesh": 1.0418999999999998,
+   "box": 1.2051000000000005,
+   "point": 0.11800000000000002
+  },
+  "whole_robot": {
+   "joints at zero": {
+    "built_com_in_trunk_m": [
+     -0.02655748724008654,
+     -0.0003808621414659993,
+     0.03970549764757976
+    ],
+    "model_com_in_trunk_m": [
+     -0.022682680404295056,
+     -0.0007256603347176433,
+     0.0397156003834719
+    ]
+   }
+  }
+ },
+ "mass_g_by_build_and_walls": {
+  "stock, walls guide": {
+   "trunk_assembly": 752.3,
+   "hip_roll_assembly": 76.4,
+   "left_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly": 127.0,
+   "knee_and_ankle_assembly_2": 81.9,
+   "foot_assembly": 71.6,
+   "neck_pitch_assembly": 90.9,
+   "head_pitch_to_yaw": 16.3,
+   "neck_yaw_assembly": 81.1,
+   "head_assembly": 421.4,
+   "hip_roll_assembly_2": 76.4,
+   "right_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly_3": 127.0,
+   "knee_and_ankle_assembly_4": 81.9,
+   "foot_assembly_2": 71.6,
+   "total": 2248.2
+  },
+  "stock, walls 2": {
+   "trunk_assembly": 732.0,
+   "hip_roll_assembly": 73.4,
+   "left_roll_to_pitch_assembly": 81.4,
+   "knee_and_ankle_assembly": 122.5,
+   "knee_and_ankle_assembly_2": 77.4,
+   "foot_assembly": 60.9,
+   "neck_pitch_assembly": 88.4,
+   "head_pitch_to_yaw": 13.5,
+   "neck_yaw_assembly": 76.8,
+   "head_assembly": 421.4,
+   "hip_roll_assembly_2": 73.4,
+   "right_roll_to_pitch_assembly": 81.4,
+   "knee_and_ankle_assembly_3": 122.5,
+   "knee_and_ankle_assembly_4": 77.4,
+   "foot_assembly_2": 60.9,
+   "total": 2163.3
+  },
+  "stock, walls 3": {
+   "trunk_assembly": 824.8,
+   "hip_roll_assembly": 76.4,
+   "left_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly": 141.8,
+   "knee_and_ankle_assembly_2": 81.9,
+   "foot_assembly": 73.8,
+   "neck_pitch_assembly": 90.9,
+   "head_pitch_to_yaw": 16.3,
+   "neck_yaw_assembly": 81.1,
+   "head_assembly": 500.7,
+   "hip_roll_assembly_2": 76.4,
+   "right_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly_3": 141.8,
+   "knee_and_ankle_assembly_4": 81.9,
+   "foot_assembly_2": 73.8,
+   "total": 2434.0
+  },
+  "companion, walls guide": {
+   "trunk_assembly": 888.3,
+   "hip_roll_assembly": 76.4,
+   "left_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly": 127.0,
+   "knee_and_ankle_assembly_2": 81.9,
+   "foot_assembly": 71.6,
+   "neck_pitch_assembly": 83.9,
+   "head_pitch_to_yaw": 16.3,
+   "neck_yaw_assembly": 81.1,
+   "head_assembly": 409.2,
+   "hip_roll_assembly_2": 76.4,
+   "right_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly_3": 127.0,
+   "knee_and_ankle_assembly_4": 81.9,
+   "foot_assembly_2": 71.6,
+   "total": 2365.0
+  },
+  "companion, walls 2": {
+   "trunk_assembly": 863.6,
+   "hip_roll_assembly": 73.4,
+   "left_roll_to_pitch_assembly": 81.4,
+   "knee_and_ankle_assembly": 122.5,
+   "knee_and_ankle_assembly_2": 77.4,
+   "foot_assembly": 60.9,
+   "neck_pitch_assembly": 81.4,
+   "head_pitch_to_yaw": 13.5,
+   "neck_yaw_assembly": 76.8,
+   "head_assembly": 409.2,
+   "hip_roll_assembly_2": 73.4,
+   "right_roll_to_pitch_assembly": 81.4,
+   "knee_and_ankle_assembly_3": 122.5,
+   "knee_and_ankle_assembly_4": 77.4,
+   "foot_assembly_2": 60.9,
+   "total": 2275.7
+  },
+  "companion, walls 3": {
+   "trunk_assembly": 960.8,
+   "hip_roll_assembly": 76.4,
+   "left_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly": 141.8,
+   "knee_and_ankle_assembly_2": 81.9,
+   "foot_assembly": 73.8,
+   "neck_pitch_assembly": 83.9,
+   "head_pitch_to_yaw": 16.3,
+   "neck_yaw_assembly": 81.1,
+   "head_assembly": 488.5,
+   "hip_roll_assembly_2": 76.4,
+   "right_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly_3": 141.8,
+   "knee_and_ankle_assembly_4": 81.9,
+   "foot_assembly_2": 73.8,
+   "total": 2550.8
+  },
+  "home, walls guide": {
+   "trunk_assembly": 937.8,
+   "hip_roll_assembly": 76.4,
+   "left_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly": 127.0,
+   "knee_and_ankle_assembly_2": 81.9,
+   "foot_assembly": 71.6,
+   "neck_pitch_assembly": 83.9,
+   "head_pitch_to_yaw": 16.3,
+   "neck_yaw_assembly": 81.1,
+   "head_assembly": 409.2,
+   "hip_roll_assembly_2": 76.4,
+   "right_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly_3": 127.0,
+   "knee_and_ankle_assembly_4": 81.9,
+   "foot_assembly_2": 71.6,
+   "total": 2414.5
+  },
+  "home, walls 2": {
+   "trunk_assembly": 910.7,
+   "hip_roll_assembly": 73.4,
+   "left_roll_to_pitch_assembly": 81.4,
+   "knee_and_ankle_assembly": 122.5,
+   "knee_and_ankle_assembly_2": 77.4,
+   "foot_assembly": 60.9,
+   "neck_pitch_assembly": 81.4,
+   "head_pitch_to_yaw": 13.5,
+   "neck_yaw_assembly": 76.8,
+   "head_assembly": 409.2,
+   "hip_roll_assembly_2": 73.4,
+   "right_roll_to_pitch_assembly": 81.4,
+   "knee_and_ankle_assembly_3": 122.5,
+   "knee_and_ankle_assembly_4": 77.4,
+   "foot_assembly_2": 60.9,
+   "total": 2322.8
+  },
+  "home, walls 3": {
+   "trunk_assembly": 1010.3,
+   "hip_roll_assembly": 76.4,
+   "left_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly": 141.8,
+   "knee_and_ankle_assembly_2": 81.9,
+   "foot_assembly": 73.8,
+   "neck_pitch_assembly": 83.9,
+   "head_pitch_to_yaw": 16.3,
+   "neck_yaw_assembly": 81.1,
+   "head_assembly": 488.5,
+   "hip_roll_assembly_2": 76.4,
+   "right_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly_3": 141.8,
+   "knee_and_ankle_assembly_4": 81.9,
+   "foot_assembly_2": 73.8,
+   "total": 2600.3
+  },
+  "companion-4-cells, walls guide": {
+   "trunk_assembly": 1006.3,
+   "hip_roll_assembly": 76.4,
+   "left_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly": 127.0,
+   "knee_and_ankle_assembly_2": 81.9,
+   "foot_assembly": 71.6,
+   "neck_pitch_assembly": 83.9,
+   "head_pitch_to_yaw": 16.3,
+   "neck_yaw_assembly": 81.1,
+   "head_assembly": 409.2,
+   "hip_roll_assembly_2": 76.4,
+   "right_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly_3": 127.0,
+   "knee_and_ankle_assembly_4": 81.9,
+   "foot_assembly_2": 71.6,
+   "total": 2483.0
+  },
+  "companion-4-cells, walls 2": {
+   "trunk_assembly": 981.6,
+   "hip_roll_assembly": 73.4,
+   "left_roll_to_pitch_assembly": 81.4,
+   "knee_and_ankle_assembly": 122.5,
+   "knee_and_ankle_assembly_2": 77.4,
+   "foot_assembly": 60.9,
+   "neck_pitch_assembly": 81.4,
+   "head_pitch_to_yaw": 13.5,
+   "neck_yaw_assembly": 76.8,
+   "head_assembly": 409.2,
+   "hip_roll_assembly_2": 73.4,
+   "right_roll_to_pitch_assembly": 81.4,
+   "knee_and_ankle_assembly_3": 122.5,
+   "knee_and_ankle_assembly_4": 77.4,
+   "foot_assembly_2": 60.9,
+   "total": 2393.7
+  },
+  "companion-4-cells, walls 3": {
+   "trunk_assembly": 1078.8,
+   "hip_roll_assembly": 76.4,
+   "left_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly": 141.8,
+   "knee_and_ankle_assembly_2": 81.9,
+   "foot_assembly": 73.8,
+   "neck_pitch_assembly": 83.9,
+   "head_pitch_to_yaw": 16.3,
+   "neck_yaw_assembly": 81.1,
+   "head_assembly": 488.5,
+   "hip_roll_assembly_2": 76.4,
+   "right_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly_3": 141.8,
+   "knee_and_ankle_assembly_4": 81.9,
+   "foot_assembly_2": 73.8,
+   "total": 2668.8
+  },
+  "home-4-cells, walls guide": {
+   "trunk_assembly": 1055.8,
+   "hip_roll_assembly": 76.4,
+   "left_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly": 127.0,
+   "knee_and_ankle_assembly_2": 81.9,
+   "foot_assembly": 71.6,
+   "neck_pitch_assembly": 83.9,
+   "head_pitch_to_yaw": 16.3,
+   "neck_yaw_assembly": 81.1,
+   "head_assembly": 409.2,
+   "hip_roll_assembly_2": 76.4,
+   "right_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly_3": 127.0,
+   "knee_and_ankle_assembly_4": 81.9,
+   "foot_assembly_2": 71.6,
+   "total": 2532.5
+  },
+  "home-4-cells, walls 2": {
+   "trunk_assembly": 1028.7,
+   "hip_roll_assembly": 73.4,
+   "left_roll_to_pitch_assembly": 81.4,
+   "knee_and_ankle_assembly": 122.5,
+   "knee_and_ankle_assembly_2": 77.4,
+   "foot_assembly": 60.9,
+   "neck_pitch_assembly": 81.4,
+   "head_pitch_to_yaw": 13.5,
+   "neck_yaw_assembly": 76.8,
+   "head_assembly": 409.2,
+   "hip_roll_assembly_2": 73.4,
+   "right_roll_to_pitch_assembly": 81.4,
+   "knee_and_ankle_assembly_3": 122.5,
+   "knee_and_ankle_assembly_4": 77.4,
+   "foot_assembly_2": 60.9,
+   "total": 2440.8
+  },
+  "home-4-cells, walls 3": {
+   "trunk_assembly": 1128.3,
+   "hip_roll_assembly": 76.4,
+   "left_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly": 141.8,
+   "knee_and_ankle_assembly_2": 81.9,
+   "foot_assembly": 73.8,
+   "neck_pitch_assembly": 83.9,
+   "head_pitch_to_yaw": 16.3,
+   "neck_yaw_assembly": 81.1,
+   "head_assembly": 488.5,
+   "hip_roll_assembly_2": 76.4,
+   "right_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly_3": 141.8,
+   "knee_and_ankle_assembly_4": 81.9,
+   "foot_assembly_2": 73.8,
+   "total": 2718.3
+  },
+  "companion-12v, walls guide": {
+   "trunk_assembly": 940.3,
+   "hip_roll_assembly": 76.4,
+   "left_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly": 127.0,
+   "knee_and_ankle_assembly_2": 81.9,
+   "foot_assembly": 71.6,
+   "neck_pitch_assembly": 83.9,
+   "head_pitch_to_yaw": 16.3,
+   "neck_yaw_assembly": 81.1,
+   "head_assembly": 409.2,
+   "hip_roll_assembly_2": 76.4,
+   "right_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly_3": 127.0,
+   "knee_and_ankle_assembly_4": 81.9,
+   "foot_assembly_2": 71.6,
+   "total": 2417.0
+  },
+  "companion-12v, walls 2": {
+   "trunk_assembly": 915.6,
+   "hip_roll_assembly": 73.4,
+   "left_roll_to_pitch_assembly": 81.4,
+   "knee_and_ankle_assembly": 122.5,
+   "knee_and_ankle_assembly_2": 77.4,
+   "foot_assembly": 60.9,
+   "neck_pitch_assembly": 81.4,
+   "head_pitch_to_yaw": 13.5,
+   "neck_yaw_assembly": 76.8,
+   "head_assembly": 409.2,
+   "hip_roll_assembly_2": 73.4,
+   "right_roll_to_pitch_assembly": 81.4,
+   "knee_and_ankle_assembly_3": 122.5,
+   "knee_and_ankle_assembly_4": 77.4,
+   "foot_assembly_2": 60.9,
+   "total": 2327.7
+  },
+  "companion-12v, walls 3": {
+   "trunk_assembly": 1012.8,
+   "hip_roll_assembly": 76.4,
+   "left_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly": 141.8,
+   "knee_and_ankle_assembly_2": 81.9,
+   "foot_assembly": 73.8,
+   "neck_pitch_assembly": 83.9,
+   "head_pitch_to_yaw": 16.3,
+   "neck_yaw_assembly": 81.1,
+   "head_assembly": 488.5,
+   "hip_roll_assembly_2": 76.4,
+   "right_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly_3": 141.8,
+   "knee_and_ankle_assembly_4": 81.9,
+   "foot_assembly_2": 73.8,
+   "total": 2602.8
+  },
+  "home-12v, walls guide": {
+   "trunk_assembly": 986.8,
+   "hip_roll_assembly": 76.4,
+   "left_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly": 127.0,
+   "knee_and_ankle_assembly_2": 81.9,
+   "foot_assembly": 71.6,
+   "neck_pitch_assembly": 83.9,
+   "head_pitch_to_yaw": 16.3,
+   "neck_yaw_assembly": 81.1,
+   "head_assembly": 409.2,
+   "hip_roll_assembly_2": 76.4,
+   "right_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly_3": 127.0,
+   "knee_and_ankle_assembly_4": 81.9,
+   "foot_assembly_2": 71.6,
+   "total": 2463.5
+  },
+  "home-12v, walls 2": {
+   "trunk_assembly": 959.7,
+   "hip_roll_assembly": 73.4,
+   "left_roll_to_pitch_assembly": 81.4,
+   "knee_and_ankle_assembly": 122.5,
+   "knee_and_ankle_assembly_2": 77.4,
+   "foot_assembly": 60.9,
+   "neck_pitch_assembly": 81.4,
+   "head_pitch_to_yaw": 13.5,
+   "neck_yaw_assembly": 76.8,
+   "head_assembly": 409.2,
+   "hip_roll_assembly_2": 73.4,
+   "right_roll_to_pitch_assembly": 81.4,
+   "knee_and_ankle_assembly_3": 122.5,
+   "knee_and_ankle_assembly_4": 77.4,
+   "foot_assembly_2": 60.9,
+   "total": 2371.8
+  },
+  "home-12v, walls 3": {
+   "trunk_assembly": 1059.3,
+   "hip_roll_assembly": 76.4,
+   "left_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly": 141.8,
+   "knee_and_ankle_assembly_2": 81.9,
+   "foot_assembly": 73.8,
+   "neck_pitch_assembly": 83.9,
+   "head_pitch_to_yaw": 16.3,
+   "neck_yaw_assembly": 81.1,
+   "head_assembly": 488.5,
+   "hip_roll_assembly_2": 76.4,
+   "right_roll_to_pitch_assembly": 86.2,
+   "knee_and_ankle_assembly_3": 141.8,
+   "knee_and_ankle_assembly_4": 81.9,
+   "foot_assembly_2": 73.8,
+   "total": 2649.3
+  }
+ },
+ "builds": {
+  "stock": {
+   "trunk_assembly": {
+    "mass_kg": 0.7523,
+    "com_m": [
+     -0.05154350747457723,
+     -0.000236263243730725,
+     0.04147575281435484
+    ],
+    "inertia_kgm2": [
+     [
+      0.0016077311008176449,
+      -1.318795760021485e-05,
+      -7.785491478584018e-05
+     ],
+     [
+      -1.318795760021485e-05,
+      0.003359695012570803,
+      -2.6167750445040144e-06
+     ],
+     [
+      -7.785491478584018e-05,
+      -2.6167750445040144e-06,
+      0.002937652291196737
+     ]
+    ]
+   },
+   "hip_roll_assembly": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "left_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     0.04848018213537906,
+     -0.0005395650828967125,
+     0.019794066776840324
+    ],
+    "inertia_kgm2": [
+     [
+      2.3347805591076332e-05,
+      3.5083704463742766e-07,
+      -7.828396642829229e-07
+     ],
+     [
+      3.5083704463742766e-07,
+      4.306629059768203e-05,
+      -9.720774395069484e-08
+     ],
+     [
+      -7.828396642829229e-07,
+      -9.720774395069484e-08,
+      3.021297954102745e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024721550994665294,
+     -0.040429394330360385,
+     0.011658865334300609
+    ],
+    "inertia_kgm2": [
+     [
+      0.00019466808242564167,
+      -2.378700949260318e-05,
+      3.8744246070366195e-06
+     ],
+     [
+      -2.378700949260318e-05,
+      7.138053080958063e-05,
+      2.1385240653713448e-05
+     ],
+     [
+      3.8744246070366195e-06,
+      2.1385240653713448e-05,
+      0.0002027342882049364
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_2": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly": {
+    "mass_kg": 0.0716,
+    "com_m": [
+     0.010766272991137074,
+     -0.02347757103882521,
+     0.019144200398906436
+    ],
+    "inertia_kgm2": [
+     [
+      1.96784226808038e-05,
+      1.7507547969051461e-06,
+      -6.019644947962908e-08
+     ],
+     [
+      1.7507547969051461e-06,
+      6.663874422072114e-05,
+      1.2485811488072636e-07
+     ],
+     [
+      -6.019644947962908e-08,
+      1.2485811488072636e-07,
+      6.082772709580511e-05
+     ]
+    ]
+   },
+   "neck_pitch_assembly": {
+    "mass_kg": 0.0909,
+    "com_m": [
+     -1.1485568373896205e-06,
+     0.0434677746558762,
+     0.016036293837347657
+    ],
+    "inertia_kgm2": [
+     [
+      5.0915991373675795e-05,
+      -3.43951080103312e-09,
+      2.153382103579933e-09
+     ],
+     [
+      -3.43951080103312e-09,
+      1.9600743338257255e-05,
+      -4.4231797298527054e-06
+     ],
+     [
+      2.153382103579933e-09,
+      -4.4231797298527054e-06,
+      3.9081791755274245e-05
+     ]
+    ]
+   },
+   "head_pitch_to_yaw": {
+    "mass_kg": 0.016300000000000002,
+    "com_m": [
+     -0.006480338508823205,
+     0.025327272007217683,
+     0.018569133530628508
+    ],
+    "inertia_kgm2": [
+     [
+      7.174118537292699e-06,
+      9.671077503680775e-07,
+      2.268067471958838e-08
+     ],
+     [
+      9.671077503680775e-07,
+      3.4832852793683825e-06,
+      -7.000514212354892e-08
+     ],
+     [
+      2.268067471958838e-08,
+      -7.000514212354892e-08,
+      6.109184211496726e-06
+     ]
+    ]
+   },
+   "neck_yaw_assembly": {
+    "mass_kg": 0.0811,
+    "com_m": [
+     0.00803093998512481,
+     -3.1230019627001766e-06,
+     -0.021868174417776973
+    ],
+    "inertia_kgm2": [
+     [
+      2.0640435316514043e-05,
+      -1.005717567275196e-08,
+      -2.263535043292127e-06
+     ],
+     [
+      -1.005717567275196e-08,
+      4.224450025339276e-05,
+      -3.167327767018647e-09
+     ],
+     [
+      -2.263535043292127e-06,
+      -3.167327767018647e-09,
+      4.13205527539299e-05
+     ]
+    ]
+   },
+   "head_assembly": {
+    "mass_kg": 0.4214,
+    "com_m": [
+     0.00983477841794625,
+     -0.003170072043417388,
+     0.01994153998511954
+    ],
+    "inertia_kgm2": [
+     [
+      0.002335614454246838,
+      -5.0698360201070226e-06,
+      9.088183316077523e-05
+     ],
+     [
+      -5.0698360201070226e-06,
+      0.0015320502641767947,
+      1.615344225684349e-05
+     ],
+     [
+      9.088183316077523e-05,
+      1.615344225684349e-05,
+      0.0011061950937852193
+     ]
+    ]
+   },
+   "hip_roll_assembly_2": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "right_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     -0.048494170742396266,
+     -0.0005397277739134865,
+     0.019792300280416706
+    ],
+    "inertia_kgm2": [
+     [
+      2.3348281994341975e-05,
+      -3.5135463997764694e-07,
+      7.764722963884528e-07
+     ],
+     [
+      -3.5135463997764694e-07,
+      4.305046450401112e-05,
+      -9.698491507802175e-08
+     ],
+     [
+      7.764722963884528e-07,
+      -9.698491507802175e-08,
+      3.0197343663537507e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_3": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024640884818588646,
+     0.04041479974947821,
+     0.010861733466622774
+    ],
+    "inertia_kgm2": [
+     [
+      0.0001931734001054737,
+      2.3787306771538342e-05,
+      3.5907980793215726e-06
+     ],
+     [
+      2.3787306771538342e-05,
+      6.976081309384846e-05,
+      -1.8293736225985133e-05
+     ],
+     [
+      3.5907980793215726e-06,
+      -1.8293736225985133e-05,
+      0.00020281658746995664
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_4": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly_2": {
+    "mass_kg": 0.0716,
+    "com_m": [
+     0.010766272991137074,
+     -0.02347757103882521,
+     0.019144200398906436
+    ],
+    "inertia_kgm2": [
+     [
+      1.96784226808038e-05,
+      1.7507547969051461e-06,
+      -6.019644947962908e-08
+     ],
+     [
+      1.7507547969051461e-06,
+      6.663874422072114e-05,
+      1.2485811488072636e-07
+     ],
+     [
+      -6.019644947962908e-08,
+      1.2485811488072636e-07,
+      6.082772709580511e-05
+     ]
+    ]
+   },
+   "total_mass_kg": 2.2481999999999998
+  },
+  "companion": {
+   "trunk_assembly": {
+    "mass_kg": 0.8883,
+    "com_m": [
+     -0.054284227617160896,
+     -0.0004473811752764941,
+     0.04173562139518303
+    ],
+    "inertia_kgm2": [
+     [
+      0.001752423427830704,
+      -2.847205000903688e-05,
+      -9.773952463088654e-05
+     ],
+     [
+      -2.847205000903688e-05,
+      0.0036873848754400427,
+      8.543453514039185e-06
+     ],
+     [
+      -9.773952463088654e-05,
+      8.543453514039185e-06,
+      0.003252275349131355
+     ]
+    ]
+   },
+   "hip_roll_assembly": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "left_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     0.04848018213537906,
+     -0.0005395650828967125,
+     0.019794066776840324
+    ],
+    "inertia_kgm2": [
+     [
+      2.3347805591076332e-05,
+      3.5083704463742766e-07,
+      -7.828396642829229e-07
+     ],
+     [
+      3.5083704463742766e-07,
+      4.306629059768203e-05,
+      -9.720774395069484e-08
+     ],
+     [
+      -7.828396642829229e-07,
+      -9.720774395069484e-08,
+      3.021297954102745e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024721550994665294,
+     -0.040429394330360385,
+     0.011658865334300609
+    ],
+    "inertia_kgm2": [
+     [
+      0.00019466808242564167,
+      -2.378700949260318e-05,
+      3.8744246070366195e-06
+     ],
+     [
+      -2.378700949260318e-05,
+      7.138053080958063e-05,
+      2.1385240653713448e-05
+     ],
+     [
+      3.8744246070366195e-06,
+      2.1385240653713448e-05,
+      0.0002027342882049364
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_2": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly": {
+    "mass_kg": 0.0716,
+    "com_m": [
+     0.010766272991137074,
+     -0.02347757103882521,
+     0.019144200398906436
+    ],
+    "inertia_kgm2": [
+     [
+      1.96784226808038e-05,
+      1.7507547969051461e-06,
+      -6.019644947962908e-08
+     ],
+     [
+      1.7507547969051461e-06,
+      6.663874422072114e-05,
+      1.2485811488072636e-07
+     ],
+     [
+      -6.019644947962908e-08,
+      1.2485811488072636e-07,
+      6.082772709580511e-05
+     ]
+    ]
+   },
+   "neck_pitch_assembly": {
+    "mass_kg": 0.0839,
+    "com_m": [
+     -1.2443839871122348e-06,
+     0.04459151032442367,
+     0.017361729556792632
+    ],
+    "inertia_kgm2": [
+     [
+      4.546783858388562e-05,
+      -3.556833093587688e-09,
+      2.0150015559196468e-09
+     ],
+     [
+      -3.556833093587688e-09,
+      1.757006236485911e-05,
+      -2.800433381984439e-06
+     ],
+     [
+      2.0150015559196468e-09,
+      -2.800433381984439e-06,
+      3.5547653107796526e-05
+     ]
+    ]
+   },
+   "head_pitch_to_yaw": {
+    "mass_kg": 0.016300000000000002,
+    "com_m": [
+     -0.006480338508823205,
+     0.025327272007217683,
+     0.018569133530628508
+    ],
+    "inertia_kgm2": [
+     [
+      7.174118537292699e-06,
+      9.671077503680775e-07,
+      2.268067471958838e-08
+     ],
+     [
+      9.671077503680775e-07,
+      3.4832852793683825e-06,
+      -7.000514212354892e-08
+     ],
+     [
+      2.268067471958838e-08,
+      -7.000514212354892e-08,
+      6.109184211496726e-06
+     ]
+    ]
+   },
+   "neck_yaw_assembly": {
+    "mass_kg": 0.0811,
+    "com_m": [
+     0.00803093998512481,
+     -3.1230019627001766e-06,
+     -0.021868174417776973
+    ],
+    "inertia_kgm2": [
+     [
+      2.0640435316514043e-05,
+      -1.005717567275196e-08,
+      -2.263535043292127e-06
+     ],
+     [
+      -1.005717567275196e-08,
+      4.224450025339276e-05,
+      -3.167327767018647e-09
+     ],
+     [
+      -2.263535043292127e-06,
+      -3.167327767018647e-09,
+      4.13205527539299e-05
+     ]
+    ]
+   },
+   "head_assembly": {
+    "mass_kg": 0.4092,
+    "com_m": [
+     0.0092222820755683,
+     -0.000930225706490927,
+     0.02101313526326827
+    ],
+    "inertia_kgm2": [
+     [
+      0.002279180399039661,
+      -2.0981521032037886e-05,
+      8.105955825937064e-05
+     ],
+     [
+      -2.0981521032037886e-05,
+      0.0015066482657050725,
+      5.325332009718692e-05
+     ],
+     [
+      8.105955825937064e-05,
+      5.325332009718692e-05,
+      0.0010654438575032903
+     ]
+    ]
+   },
+   "hip_roll_assembly_2": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "right_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     -0.048494170742396266,
+     -0.0005397277739134865,
+     0.019792300280416706
+    ],
+    "inertia_kgm2": [
+     [
+      2.3348281994341975e-05,
+      -3.5135463997764694e-07,
+      7.764722963884528e-07
+     ],
+     [
+      -3.5135463997764694e-07,
+      4.305046450401112e-05,
+      -9.698491507802175e-08
+     ],
+     [
+      7.764722963884528e-07,
+      -9.698491507802175e-08,
+      3.0197343663537507e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_3": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024640884818588646,
+     0.04041479974947821,
+     0.010861733466622774
+    ],
+    "inertia_kgm2": [
+     [
+      0.0001931734001054737,
+      2.3787306771538342e-05,
+      3.5907980793215726e-06
+     ],
+     [
+      2.3787306771538342e-05,
+      6.976081309384846e-05,
+      -1.8293736225985133e-05
+     ],
+     [
+      3.5907980793215726e-06,
+      -1.8293736225985133e-05,
+      0.00020281658746995664
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_4": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly_2": {
+    "mass_kg": 0.0716,
+    "com_m": [
+     0.010766272991137074,
+     -0.02347757103882521,
+     0.019144200398906436
+    ],
+    "inertia_kgm2": [
+     [
+      1.96784226808038e-05,
+      1.7507547969051461e-06,
+      -6.019644947962908e-08
+     ],
+     [
+      1.7507547969051461e-06,
+      6.663874422072114e-05,
+      1.2485811488072636e-07
+     ],
+     [
+      -6.019644947962908e-08,
+      1.2485811488072636e-07,
+      6.082772709580511e-05
+     ]
+    ]
+   },
+   "total_mass_kg": 2.3649999999999998
+  },
+  "home": {
+   "trunk_assembly": {
+    "mass_kg": 0.9378,
+    "com_m": [
+     -0.05214212597923076,
+     -0.00013988031932370829,
+     0.038540619603042954
+    ],
+    "inertia_kgm2": [
+     [
+      0.0019495167737435695,
+      -2.3448322441141756e-05,
+      9.26700572979874e-06
+     ],
+     [
+      -2.3448322441141756e-05,
+      0.004103650473902656,
+      2.318047744593236e-05
+     ],
+     [
+      9.26700572979874e-06,
+      2.318047744593236e-05,
+      0.0035104911457595847
+     ]
+    ]
+   },
+   "hip_roll_assembly": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "left_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     0.04848018213537906,
+     -0.0005395650828967125,
+     0.019794066776840324
+    ],
+    "inertia_kgm2": [
+     [
+      2.3347805591076332e-05,
+      3.5083704463742766e-07,
+      -7.828396642829229e-07
+     ],
+     [
+      3.5083704463742766e-07,
+      4.306629059768203e-05,
+      -9.720774395069484e-08
+     ],
+     [
+      -7.828396642829229e-07,
+      -9.720774395069484e-08,
+      3.021297954102745e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024721550994665294,
+     -0.040429394330360385,
+     0.011658865334300609
+    ],
+    "inertia_kgm2": [
+     [
+      0.00019466808242564167,
+      -2.378700949260318e-05,
+      3.8744246070366195e-06
+     ],
+     [
+      -2.378700949260318e-05,
+      7.138053080958063e-05,
+      2.1385240653713448e-05
+     ],
+     [
+      3.8744246070366195e-06,
+      2.1385240653713448e-05,
+      0.0002027342882049364
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_2": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly": {
+    "mass_kg": 0.0716,
+    "com_m": [
+     0.010766272991137074,
+     -0.02347757103882521,
+     0.019144200398906436
+    ],
+    "inertia_kgm2": [
+     [
+      1.96784226808038e-05,
+      1.7507547969051461e-06,
+      -6.019644947962908e-08
+     ],
+     [
+      1.7507547969051461e-06,
+      6.663874422072114e-05,
+      1.2485811488072636e-07
+     ],
+     [
+      -6.019644947962908e-08,
+      1.2485811488072636e-07,
+      6.082772709580511e-05
+     ]
+    ]
+   },
+   "neck_pitch_assembly": {
+    "mass_kg": 0.0839,
+    "com_m": [
+     -1.2443839871122348e-06,
+     0.04459151032442367,
+     0.017361729556792632
+    ],
+    "inertia_kgm2": [
+     [
+      4.546783858388562e-05,
+      -3.556833093587688e-09,
+      2.0150015559196468e-09
+     ],
+     [
+      -3.556833093587688e-09,
+      1.757006236485911e-05,
+      -2.800433381984439e-06
+     ],
+     [
+      2.0150015559196468e-09,
+      -2.800433381984439e-06,
+      3.5547653107796526e-05
+     ]
+    ]
+   },
+   "head_pitch_to_yaw": {
+    "mass_kg": 0.016300000000000002,
+    "com_m": [
+     -0.006480338508823205,
+     0.025327272007217683,
+     0.018569133530628508
+    ],
+    "inertia_kgm2": [
+     [
+      7.174118537292699e-06,
+      9.671077503680775e-07,
+      2.268067471958838e-08
+     ],
+     [
+      9.671077503680775e-07,
+      3.4832852793683825e-06,
+      -7.000514212354892e-08
+     ],
+     [
+      2.268067471958838e-08,
+      -7.000514212354892e-08,
+      6.109184211496726e-06
+     ]
+    ]
+   },
+   "neck_yaw_assembly": {
+    "mass_kg": 0.0811,
+    "com_m": [
+     0.00803093998512481,
+     -3.1230019627001766e-06,
+     -0.021868174417776973
+    ],
+    "inertia_kgm2": [
+     [
+      2.0640435316514043e-05,
+      -1.005717567275196e-08,
+      -2.263535043292127e-06
+     ],
+     [
+      -1.005717567275196e-08,
+      4.224450025339276e-05,
+      -3.167327767018647e-09
+     ],
+     [
+      -2.263535043292127e-06,
+      -3.167327767018647e-09,
+      4.13205527539299e-05
+     ]
+    ]
+   },
+   "head_assembly": {
+    "mass_kg": 0.4092,
+    "com_m": [
+     0.0092222820755683,
+     -0.000930225706490927,
+     0.02101313526326827
+    ],
+    "inertia_kgm2": [
+     [
+      0.002279180399039661,
+      -2.0981521032037886e-05,
+      8.105955825937064e-05
+     ],
+     [
+      -2.0981521032037886e-05,
+      0.0015066482657050725,
+      5.325332009718692e-05
+     ],
+     [
+      8.105955825937064e-05,
+      5.325332009718692e-05,
+      0.0010654438575032903
+     ]
+    ]
+   },
+   "hip_roll_assembly_2": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "right_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     -0.048494170742396266,
+     -0.0005397277739134865,
+     0.019792300280416706
+    ],
+    "inertia_kgm2": [
+     [
+      2.3348281994341975e-05,
+      -3.5135463997764694e-07,
+      7.764722963884528e-07
+     ],
+     [
+      -3.5135463997764694e-07,
+      4.305046450401112e-05,
+      -9.698491507802175e-08
+     ],
+     [
+      7.764722963884528e-07,
+      -9.698491507802175e-08,
+      3.0197343663537507e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_3": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024640884818588646,
+     0.04041479974947821,
+     0.010861733466622774
+    ],
+    "inertia_kgm2": [
+     [
+      0.0001931734001054737,
+      2.3787306771538342e-05,
+      3.5907980793215726e-06
+     ],
+     [
+      2.3787306771538342e-05,
+      6.976081309384846e-05,
+      -1.8293736225985133e-05
+     ],
+     [
+      3.5907980793215726e-06,
+      -1.8293736225985133e-05,
+      0.00020281658746995664
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_4": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly_2": {
+    "mass_kg": 0.0716,
+    "com_m": [
+     0.010766272991137074,
+     -0.02347757103882521,
+     0.019144200398906436
+    ],
+    "inertia_kgm2": [
+     [
+      1.96784226808038e-05,
+      1.7507547969051461e-06,
+      -6.019644947962908e-08
+     ],
+     [
+      1.7507547969051461e-06,
+      6.663874422072114e-05,
+      1.2485811488072636e-07
+     ],
+     [
+      -6.019644947962908e-08,
+      1.2485811488072636e-07,
+      6.082772709580511e-05
+     ]
+    ]
+   },
+   "total_mass_kg": 2.4145
+  },
+  "companion-4-cells": {
+   "trunk_assembly": {
+    "mass_kg": 1.0063,
+    "com_m": [
+     -0.05800325886149659,
+     -0.0003949206976032095,
+     0.03654849695452757
+    ],
+    "inertia_kgm2": [
+     [
+      0.002018908083639276,
+      -2.6994074644411145e-05,
+      -0.00024387700710449677
+     ],
+     [
+      -2.6994074644411145e-05,
+      0.00401766956545554,
+      1.0604861884354255e-05
+     ],
+     [
+      -0.00024387700710449677,
+      1.0604861884354255e-05,
+      0.0034327207465052016
+     ]
+    ]
+   },
+   "hip_roll_assembly": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "left_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     0.04848018213537906,
+     -0.0005395650828967125,
+     0.019794066776840324
+    ],
+    "inertia_kgm2": [
+     [
+      2.3347805591076332e-05,
+      3.5083704463742766e-07,
+      -7.828396642829229e-07
+     ],
+     [
+      3.5083704463742766e-07,
+      4.306629059768203e-05,
+      -9.720774395069484e-08
+     ],
+     [
+      -7.828396642829229e-07,
+      -9.720774395069484e-08,
+      3.021297954102745e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024721550994665294,
+     -0.040429394330360385,
+     0.011658865334300609
+    ],
+    "inertia_kgm2": [
+     [
+      0.00019466808242564167,
+      -2.378700949260318e-05,
+      3.8744246070366195e-06
+     ],
+     [
+      -2.378700949260318e-05,
+      7.138053080958063e-05,
+      2.1385240653713448e-05
+     ],
+     [
+      3.8744246070366195e-06,
+      2.1385240653713448e-05,
+      0.0002027342882049364
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_2": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly": {
+    "mass_kg": 0.0716,
+    "com_m": [
+     0.010766272991137074,
+     -0.02347757103882521,
+     0.019144200398906436
+    ],
+    "inertia_kgm2": [
+     [
+      1.96784226808038e-05,
+      1.7507547969051461e-06,
+      -6.019644947962908e-08
+     ],
+     [
+      1.7507547969051461e-06,
+      6.663874422072114e-05,
+      1.2485811488072636e-07
+     ],
+     [
+      -6.019644947962908e-08,
+      1.2485811488072636e-07,
+      6.082772709580511e-05
+     ]
+    ]
+   },
+   "neck_pitch_assembly": {
+    "mass_kg": 0.0839,
+    "com_m": [
+     -1.2443839871122348e-06,
+     0.04459151032442367,
+     0.017361729556792632
+    ],
+    "inertia_kgm2": [
+     [
+      4.546783858388562e-05,
+      -3.556833093587688e-09,
+      2.0150015559196468e-09
+     ],
+     [
+      -3.556833093587688e-09,
+      1.757006236485911e-05,
+      -2.800433381984439e-06
+     ],
+     [
+      2.0150015559196468e-09,
+      -2.800433381984439e-06,
+      3.5547653107796526e-05
+     ]
+    ]
+   },
+   "head_pitch_to_yaw": {
+    "mass_kg": 0.016300000000000002,
+    "com_m": [
+     -0.006480338508823205,
+     0.025327272007217683,
+     0.018569133530628508
+    ],
+    "inertia_kgm2": [
+     [
+      7.174118537292699e-06,
+      9.671077503680775e-07,
+      2.268067471958838e-08
+     ],
+     [
+      9.671077503680775e-07,
+      3.4832852793683825e-06,
+      -7.000514212354892e-08
+     ],
+     [
+      2.268067471958838e-08,
+      -7.000514212354892e-08,
+      6.109184211496726e-06
+     ]
+    ]
+   },
+   "neck_yaw_assembly": {
+    "mass_kg": 0.0811,
+    "com_m": [
+     0.00803093998512481,
+     -3.1230019627001766e-06,
+     -0.021868174417776973
+    ],
+    "inertia_kgm2": [
+     [
+      2.0640435316514043e-05,
+      -1.005717567275196e-08,
+      -2.263535043292127e-06
+     ],
+     [
+      -1.005717567275196e-08,
+      4.224450025339276e-05,
+      -3.167327767018647e-09
+     ],
+     [
+      -2.263535043292127e-06,
+      -3.167327767018647e-09,
+      4.13205527539299e-05
+     ]
+    ]
+   },
+   "head_assembly": {
+    "mass_kg": 0.4092,
+    "com_m": [
+     0.0092222820755683,
+     -0.000930225706490927,
+     0.02101313526326827
+    ],
+    "inertia_kgm2": [
+     [
+      0.002279180399039661,
+      -2.0981521032037886e-05,
+      8.105955825937064e-05
+     ],
+     [
+      -2.0981521032037886e-05,
+      0.0015066482657050725,
+      5.325332009718692e-05
+     ],
+     [
+      8.105955825937064e-05,
+      5.325332009718692e-05,
+      0.0010654438575032903
+     ]
+    ]
+   },
+   "hip_roll_assembly_2": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "right_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     -0.048494170742396266,
+     -0.0005397277739134865,
+     0.019792300280416706
+    ],
+    "inertia_kgm2": [
+     [
+      2.3348281994341975e-05,
+      -3.5135463997764694e-07,
+      7.764722963884528e-07
+     ],
+     [
+      -3.5135463997764694e-07,
+      4.305046450401112e-05,
+      -9.698491507802175e-08
+     ],
+     [
+      7.764722963884528e-07,
+      -9.698491507802175e-08,
+      3.0197343663537507e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_3": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024640884818588646,
+     0.04041479974947821,
+     0.010861733466622774
+    ],
+    "inertia_kgm2": [
+     [
+      0.0001931734001054737,
+      2.3787306771538342e-05,
+      3.5907980793215726e-06
+     ],
+     [
+      2.3787306771538342e-05,
+      6.976081309384846e-05,
+      -1.8293736225985133e-05
+     ],
+     [
+      3.5907980793215726e-06,
+      -1.8293736225985133e-05,
+      0.00020281658746995664
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_4": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly_2": {
+    "mass_kg": 0.0716,
+    "com_m": [
+     0.010766272991137074,
+     -0.02347757103882521,
+     0.019144200398906436
+    ],
+    "inertia_kgm2": [
+     [
+      1.96784226808038e-05,
+      1.7507547969051461e-06,
+      -6.019644947962908e-08
+     ],
+     [
+      1.7507547969051461e-06,
+      6.663874422072114e-05,
+      1.2485811488072636e-07
+     ],
+     [
+      -6.019644947962908e-08,
+      1.2485811488072636e-07,
+      6.082772709580511e-05
+     ]
+    ]
+   },
+   "total_mass_kg": 2.483
+  },
+  "home-4-cells": {
+   "trunk_assembly": {
+    "mass_kg": 1.0558,
+    "com_m": [
+     -0.055926203583370526,
+     -0.00012424679244343021,
+     0.03395377255515598
+    ],
+    "inertia_kgm2": [
+     [
+      0.0021886952365580367,
+      -2.295192803610971e-05,
+      -0.00013637416844320218
+     ],
+     [
+      -2.295192803610971e-05,
+      0.004422022760208692,
+      2.378217895670951e-05
+     ],
+     [
+      -0.00013637416844320218,
+      2.378217895670951e-05,
+      0.0037062927375225347
+     ]
+    ]
+   },
+   "hip_roll_assembly": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "left_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     0.04848018213537906,
+     -0.0005395650828967125,
+     0.019794066776840324
+    ],
+    "inertia_kgm2": [
+     [
+      2.3347805591076332e-05,
+      3.5083704463742766e-07,
+      -7.828396642829229e-07
+     ],
+     [
+      3.5083704463742766e-07,
+      4.306629059768203e-05,
+      -9.720774395069484e-08
+     ],
+     [
+      -7.828396642829229e-07,
+      -9.720774395069484e-08,
+      3.021297954102745e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024721550994665294,
+     -0.040429394330360385,
+     0.011658865334300609
+    ],
+    "inertia_kgm2": [
+     [
+      0.00019466808242564167,
+      -2.378700949260318e-05,
+      3.8744246070366195e-06
+     ],
+     [
+      -2.378700949260318e-05,
+      7.138053080958063e-05,
+      2.1385240653713448e-05
+     ],
+     [
+      3.8744246070366195e-06,
+      2.1385240653713448e-05,
+      0.0002027342882049364
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_2": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly": {
+    "mass_kg": 0.0716,
+    "com_m": [
+     0.010766272991137074,
+     -0.02347757103882521,
+     0.019144200398906436
+    ],
+    "inertia_kgm2": [
+     [
+      1.96784226808038e-05,
+      1.7507547969051461e-06,
+      -6.019644947962908e-08
+     ],
+     [
+      1.7507547969051461e-06,
+      6.663874422072114e-05,
+      1.2485811488072636e-07
+     ],
+     [
+      -6.019644947962908e-08,
+      1.2485811488072636e-07,
+      6.082772709580511e-05
+     ]
+    ]
+   },
+   "neck_pitch_assembly": {
+    "mass_kg": 0.0839,
+    "com_m": [
+     -1.2443839871122348e-06,
+     0.04459151032442367,
+     0.017361729556792632
+    ],
+    "inertia_kgm2": [
+     [
+      4.546783858388562e-05,
+      -3.556833093587688e-09,
+      2.0150015559196468e-09
+     ],
+     [
+      -3.556833093587688e-09,
+      1.757006236485911e-05,
+      -2.800433381984439e-06
+     ],
+     [
+      2.0150015559196468e-09,
+      -2.800433381984439e-06,
+      3.5547653107796526e-05
+     ]
+    ]
+   },
+   "head_pitch_to_yaw": {
+    "mass_kg": 0.016300000000000002,
+    "com_m": [
+     -0.006480338508823205,
+     0.025327272007217683,
+     0.018569133530628508
+    ],
+    "inertia_kgm2": [
+     [
+      7.174118537292699e-06,
+      9.671077503680775e-07,
+      2.268067471958838e-08
+     ],
+     [
+      9.671077503680775e-07,
+      3.4832852793683825e-06,
+      -7.000514212354892e-08
+     ],
+     [
+      2.268067471958838e-08,
+      -7.000514212354892e-08,
+      6.109184211496726e-06
+     ]
+    ]
+   },
+   "neck_yaw_assembly": {
+    "mass_kg": 0.0811,
+    "com_m": [
+     0.00803093998512481,
+     -3.1230019627001766e-06,
+     -0.021868174417776973
+    ],
+    "inertia_kgm2": [
+     [
+      2.0640435316514043e-05,
+      -1.005717567275196e-08,
+      -2.263535043292127e-06
+     ],
+     [
+      -1.005717567275196e-08,
+      4.224450025339276e-05,
+      -3.167327767018647e-09
+     ],
+     [
+      -2.263535043292127e-06,
+      -3.167327767018647e-09,
+      4.13205527539299e-05
+     ]
+    ]
+   },
+   "head_assembly": {
+    "mass_kg": 0.4092,
+    "com_m": [
+     0.0092222820755683,
+     -0.000930225706490927,
+     0.02101313526326827
+    ],
+    "inertia_kgm2": [
+     [
+      0.002279180399039661,
+      -2.0981521032037886e-05,
+      8.105955825937064e-05
+     ],
+     [
+      -2.0981521032037886e-05,
+      0.0015066482657050725,
+      5.325332009718692e-05
+     ],
+     [
+      8.105955825937064e-05,
+      5.325332009718692e-05,
+      0.0010654438575032903
+     ]
+    ]
+   },
+   "hip_roll_assembly_2": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "right_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     -0.048494170742396266,
+     -0.0005397277739134865,
+     0.019792300280416706
+    ],
+    "inertia_kgm2": [
+     [
+      2.3348281994341975e-05,
+      -3.5135463997764694e-07,
+      7.764722963884528e-07
+     ],
+     [
+      -3.5135463997764694e-07,
+      4.305046450401112e-05,
+      -9.698491507802175e-08
+     ],
+     [
+      7.764722963884528e-07,
+      -9.698491507802175e-08,
+      3.0197343663537507e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_3": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024640884818588646,
+     0.04041479974947821,
+     0.010861733466622774
+    ],
+    "inertia_kgm2": [
+     [
+      0.0001931734001054737,
+      2.3787306771538342e-05,
+      3.5907980793215726e-06
+     ],
+     [
+      2.3787306771538342e-05,
+      6.976081309384846e-05,
+      -1.8293736225985133e-05
+     ],
+     [
+      3.5907980793215726e-06,
+      -1.8293736225985133e-05,
+      0.00020281658746995664
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_4": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly_2": {
+    "mass_kg": 0.0716,
+    "com_m": [
+     0.010766272991137074,
+     -0.02347757103882521,
+     0.019144200398906436
+    ],
+    "inertia_kgm2": [
+     [
+      1.96784226808038e-05,
+      1.7507547969051461e-06,
+      -6.019644947962908e-08
+     ],
+     [
+      1.7507547969051461e-06,
+      6.663874422072114e-05,
+      1.2485811488072636e-07
+     ],
+     [
+      -6.019644947962908e-08,
+      1.2485811488072636e-07,
+      6.082772709580511e-05
+     ]
+    ]
+   },
+   "total_mass_kg": 2.5325
+  },
+  "companion-12v": {
+   "trunk_assembly": {
+    "mass_kg": 0.9403,
+    "com_m": [
+     -0.050396739755741826,
+     -0.00020409305327885753,
+     0.03587577739587482
+    ],
+    "inertia_kgm2": [
+     [
+      0.002030349559491555,
+      -1.613245151833184e-05,
+      -0.00022413585532197084
+     ],
+     [
+      -1.613245151833184e-05,
+      0.0034445769442838104,
+      9.967135743128585e-06
+     ],
+     [
+      -0.00022413585532197084,
+      9.967135743128585e-06,
+      0.0028161955048574367
+     ]
+    ]
+   },
+   "hip_roll_assembly": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "left_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     0.04848018213537906,
+     -0.0005395650828967125,
+     0.019794066776840324
+    ],
+    "inertia_kgm2": [
+     [
+      2.3347805591076332e-05,
+      3.5083704463742766e-07,
+      -7.828396642829229e-07
+     ],
+     [
+      3.5083704463742766e-07,
+      4.306629059768203e-05,
+      -9.720774395069484e-08
+     ],
+     [
+      -7.828396642829229e-07,
+      -9.720774395069484e-08,
+      3.021297954102745e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024721550994665294,
+     -0.040429394330360385,
+     0.011658865334300609
+    ],
+    "inertia_kgm2": [
+     [
+      0.00019466808242564167,
+      -2.378700949260318e-05,
+      3.8744246070366195e-06
+     ],
+     [
+      -2.378700949260318e-05,
+      7.138053080958063e-05,
+      2.1385240653713448e-05
+     ],
+     [
+      3.8744246070366195e-06,
+      2.1385240653713448e-05,
+      0.0002027342882049364
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_2": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly": {
+    "mass_kg": 0.0716,
+    "com_m": [
+     0.010766272991137074,
+     -0.02347757103882521,
+     0.019144200398906436
+    ],
+    "inertia_kgm2": [
+     [
+      1.96784226808038e-05,
+      1.7507547969051461e-06,
+      -6.019644947962908e-08
+     ],
+     [
+      1.7507547969051461e-06,
+      6.663874422072114e-05,
+      1.2485811488072636e-07
+     ],
+     [
+      -6.019644947962908e-08,
+      1.2485811488072636e-07,
+      6.082772709580511e-05
+     ]
+    ]
+   },
+   "neck_pitch_assembly": {
+    "mass_kg": 0.0839,
+    "com_m": [
+     -1.2443839871122348e-06,
+     0.04459151032442367,
+     0.017361729556792632
+    ],
+    "inertia_kgm2": [
+     [
+      4.546783858388562e-05,
+      -3.556833093587688e-09,
+      2.0150015559196468e-09
+     ],
+     [
+      -3.556833093587688e-09,
+      1.757006236485911e-05,
+      -2.800433381984439e-06
+     ],
+     [
+      2.0150015559196468e-09,
+      -2.800433381984439e-06,
+      3.5547653107796526e-05
+     ]
+    ]
+   },
+   "head_pitch_to_yaw": {
+    "mass_kg": 0.016300000000000002,
+    "com_m": [
+     -0.006480338508823205,
+     0.025327272007217683,
+     0.018569133530628508
+    ],
+    "inertia_kgm2": [
+     [
+      7.174118537292699e-06,
+      9.671077503680775e-07,
+      2.268067471958838e-08
+     ],
+     [
+      9.671077503680775e-07,
+      3.4832852793683825e-06,
+      -7.000514212354892e-08
+     ],
+     [
+      2.268067471958838e-08,
+      -7.000514212354892e-08,
+      6.109184211496726e-06
+     ]
+    ]
+   },
+   "neck_yaw_assembly": {
+    "mass_kg": 0.0811,
+    "com_m": [
+     0.00803093998512481,
+     -3.1230019627001766e-06,
+     -0.021868174417776973
+    ],
+    "inertia_kgm2": [
+     [
+      2.0640435316514043e-05,
+      -1.005717567275196e-08,
+      -2.263535043292127e-06
+     ],
+     [
+      -1.005717567275196e-08,
+      4.224450025339276e-05,
+      -3.167327767018647e-09
+     ],
+     [
+      -2.263535043292127e-06,
+      -3.167327767018647e-09,
+      4.13205527539299e-05
+     ]
+    ]
+   },
+   "head_assembly": {
+    "mass_kg": 0.4092,
+    "com_m": [
+     0.0092222820755683,
+     -0.000930225706490927,
+     0.02101313526326827
+    ],
+    "inertia_kgm2": [
+     [
+      0.002279180399039661,
+      -2.0981521032037886e-05,
+      8.105955825937064e-05
+     ],
+     [
+      -2.0981521032037886e-05,
+      0.0015066482657050725,
+      5.325332009718692e-05
+     ],
+     [
+      8.105955825937064e-05,
+      5.325332009718692e-05,
+      0.0010654438575032903
+     ]
+    ]
+   },
+   "hip_roll_assembly_2": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "right_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     -0.048494170742396266,
+     -0.0005397277739134865,
+     0.019792300280416706
+    ],
+    "inertia_kgm2": [
+     [
+      2.3348281994341975e-05,
+      -3.5135463997764694e-07,
+      7.764722963884528e-07
+     ],
+     [
+      -3.5135463997764694e-07,
+      4.305046450401112e-05,
+      -9.698491507802175e-08
+     ],
+     [
+      7.764722963884528e-07,
+      -9.698491507802175e-08,
+      3.0197343663537507e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_3": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024640884818588646,
+     0.04041479974947821,
+     0.010861733466622774
+    ],
+    "inertia_kgm2": [
+     [
+      0.0001931734001054737,
+      2.3787306771538342e-05,
+      3.5907980793215726e-06
+     ],
+     [
+      2.3787306771538342e-05,
+      6.976081309384846e-05,
+      -1.8293736225985133e-05
+     ],
+     [
+      3.5907980793215726e-06,
+      -1.8293736225985133e-05,
+      0.00020281658746995664
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_4": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly_2": {
+    "mass_kg": 0.0716,
+    "com_m": [
+     0.010766272991137074,
+     -0.02347757103882521,
+     0.019144200398906436
+    ],
+    "inertia_kgm2": [
+     [
+      1.96784226808038e-05,
+      1.7507547969051461e-06,
+      -6.019644947962908e-08
+     ],
+     [
+      1.7507547969051461e-06,
+      6.663874422072114e-05,
+      1.2485811488072636e-07
+     ],
+     [
+      -6.019644947962908e-08,
+      1.2485811488072636e-07,
+      6.082772709580511e-05
+     ]
+    ]
+   },
+   "total_mass_kg": 2.417
+  },
+  "home-12v": {
+   "trunk_assembly": {
+    "mass_kg": 0.9868,
+    "com_m": [
+     -0.048405209508839316,
+     -2.805002377561186e-05,
+     0.03324243419510913
+    ],
+    "inertia_kgm2": [
+     [
+      0.0021892286125509298,
+      -1.4907419443968993e-05,
+      -0.0001328394779554701
+     ],
+     [
+      -1.4907419443968993e-05,
+      0.003804270413473799,
+      1.903854109371555e-05
+     ],
+     [
+      -0.0001328394779554701,
+      1.903854109371555e-05,
+      0.003048730859288393
+     ]
+    ]
+   },
+   "hip_roll_assembly": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "left_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     0.04848018213537906,
+     -0.0005395650828967125,
+     0.019794066776840324
+    ],
+    "inertia_kgm2": [
+     [
+      2.3347805591076332e-05,
+      3.5083704463742766e-07,
+      -7.828396642829229e-07
+     ],
+     [
+      3.5083704463742766e-07,
+      4.306629059768203e-05,
+      -9.720774395069484e-08
+     ],
+     [
+      -7.828396642829229e-07,
+      -9.720774395069484e-08,
+      3.021297954102745e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024721550994665294,
+     -0.040429394330360385,
+     0.011658865334300609
+    ],
+    "inertia_kgm2": [
+     [
+      0.00019466808242564167,
+      -2.378700949260318e-05,
+      3.8744246070366195e-06
+     ],
+     [
+      -2.378700949260318e-05,
+      7.138053080958063e-05,
+      2.1385240653713448e-05
+     ],
+     [
+      3.8744246070366195e-06,
+      2.1385240653713448e-05,
+      0.0002027342882049364
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_2": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly": {
+    "mass_kg": 0.0716,
+    "com_m": [
+     0.010766272991137074,
+     -0.02347757103882521,
+     0.019144200398906436
+    ],
+    "inertia_kgm2": [
+     [
+      1.96784226808038e-05,
+      1.7507547969051461e-06,
+      -6.019644947962908e-08
+     ],
+     [
+      1.7507547969051461e-06,
+      6.663874422072114e-05,
+      1.2485811488072636e-07
+     ],
+     [
+      -6.019644947962908e-08,
+      1.2485811488072636e-07,
+      6.082772709580511e-05
+     ]
+    ]
+   },
+   "neck_pitch_assembly": {
+    "mass_kg": 0.0839,
+    "com_m": [
+     -1.2443839871122348e-06,
+     0.04459151032442367,
+     0.017361729556792632
+    ],
+    "inertia_kgm2": [
+     [
+      4.546783858388562e-05,
+      -3.556833093587688e-09,
+      2.0150015559196468e-09
+     ],
+     [
+      -3.556833093587688e-09,
+      1.757006236485911e-05,
+      -2.800433381984439e-06
+     ],
+     [
+      2.0150015559196468e-09,
+      -2.800433381984439e-06,
+      3.5547653107796526e-05
+     ]
+    ]
+   },
+   "head_pitch_to_yaw": {
+    "mass_kg": 0.016300000000000002,
+    "com_m": [
+     -0.006480338508823205,
+     0.025327272007217683,
+     0.018569133530628508
+    ],
+    "inertia_kgm2": [
+     [
+      7.174118537292699e-06,
+      9.671077503680775e-07,
+      2.268067471958838e-08
+     ],
+     [
+      9.671077503680775e-07,
+      3.4832852793683825e-06,
+      -7.000514212354892e-08
+     ],
+     [
+      2.268067471958838e-08,
+      -7.000514212354892e-08,
+      6.109184211496726e-06
+     ]
+    ]
+   },
+   "neck_yaw_assembly": {
+    "mass_kg": 0.0811,
+    "com_m": [
+     0.00803093998512481,
+     -3.1230019627001766e-06,
+     -0.021868174417776973
+    ],
+    "inertia_kgm2": [
+     [
+      2.0640435316514043e-05,
+      -1.005717567275196e-08,
+      -2.263535043292127e-06
+     ],
+     [
+      -1.005717567275196e-08,
+      4.224450025339276e-05,
+      -3.167327767018647e-09
+     ],
+     [
+      -2.263535043292127e-06,
+      -3.167327767018647e-09,
+      4.13205527539299e-05
+     ]
+    ]
+   },
+   "head_assembly": {
+    "mass_kg": 0.4092,
+    "com_m": [
+     0.0092222820755683,
+     -0.000930225706490927,
+     0.02101313526326827
+    ],
+    "inertia_kgm2": [
+     [
+      0.002279180399039661,
+      -2.0981521032037886e-05,
+      8.105955825937064e-05
+     ],
+     [
+      -2.0981521032037886e-05,
+      0.0015066482657050725,
+      5.325332009718692e-05
+     ],
+     [
+      8.105955825937064e-05,
+      5.325332009718692e-05,
+      0.0010654438575032903
+     ]
+    ]
+   },
+   "hip_roll_assembly_2": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "right_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     -0.048494170742396266,
+     -0.0005397277739134865,
+     0.019792300280416706
+    ],
+    "inertia_kgm2": [
+     [
+      2.3348281994341975e-05,
+      -3.5135463997764694e-07,
+      7.764722963884528e-07
+     ],
+     [
+      -3.5135463997764694e-07,
+      4.305046450401112e-05,
+      -9.698491507802175e-08
+     ],
+     [
+      7.764722963884528e-07,
+      -9.698491507802175e-08,
+      3.0197343663537507e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_3": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024640884818588646,
+     0.04041479974947821,
+     0.010861733466622774
+    ],
+    "inertia_kgm2": [
+     [
+      0.0001931734001054737,
+      2.3787306771538342e-05,
+      3.5907980793215726e-06
+     ],
+     [
+      2.3787306771538342e-05,
+      6.976081309384846e-05,
+      -1.8293736225985133e-05
+     ],
+     [
+      3.5907980793215726e-06,
+      -1.8293736225985133e-05,
+      0.00020281658746995664
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_4": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly_2": {
+    "mass_kg": 0.0716,
+    "com_m": [
+     0.010766272991137074,
+     -0.02347757103882521,
+     0.019144200398906436
+    ],
+    "inertia_kgm2": [
+     [
+      1.96784226808038e-05,
+      1.7507547969051461e-06,
+      -6.019644947962908e-08
+     ],
+     [
+      1.7507547969051461e-06,
+      6.663874422072114e-05,
+      1.2485811488072636e-07
+     ],
+     [
+      -6.019644947962908e-08,
+      1.2485811488072636e-07,
+      6.082772709580511e-05
+     ]
+    ]
+   },
+   "total_mass_kg": 2.4635
+  },
+  "slim": {
+   "trunk_assembly": {
+    "mass_kg": 0.9285,
+    "com_m": [
+     -0.04681273931320265,
+     -0.00010911848014823166,
+     0.03947852946583833
+    ],
+    "inertia_kgm2": [
+     [
+      0.0019878000729462303,
+      1.4861749847537426e-05,
+      0.00011384220853046819
+     ],
+     [
+      1.4861749847537426e-05,
+      0.0045975761338962985,
+      1.5420278093777442e-05
+     ],
+     [
+      0.00011384220853046819,
+      1.5420278093777442e-05,
+      0.004026875696595854
+     ]
+    ]
+   },
+   "hip_roll_assembly": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "left_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     0.04848018213537906,
+     -0.0005395650828967125,
+     0.019794066776840324
+    ],
+    "inertia_kgm2": [
+     [
+      2.3347805591076332e-05,
+      3.5083704463742766e-07,
+      -7.828396642829229e-07
+     ],
+     [
+      3.5083704463742766e-07,
+      4.306629059768203e-05,
+      -9.720774395069484e-08
+     ],
+     [
+      -7.828396642829229e-07,
+      -9.720774395069484e-08,
+      3.021297954102745e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024721550994665294,
+     -0.040429394330360385,
+     0.011658865334300609
+    ],
+    "inertia_kgm2": [
+     [
+      0.00019466808242564167,
+      -2.378700949260318e-05,
+      3.8744246070366195e-06
+     ],
+     [
+      -2.378700949260318e-05,
+      7.138053080958063e-05,
+      2.1385240653713448e-05
+     ],
+     [
+      3.8744246070366195e-06,
+      2.1385240653713448e-05,
+      0.0002027342882049364
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_2": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly": {
+    "mass_kg": 0.0684,
+    "com_m": [
+     0.01081161909598559,
+     -0.023320966175144515,
+     0.019125215622247085
+    ],
+    "inertia_kgm2": [
+     [
+      1.9601669945036317e-05,
+      1.7616231660138282e-06,
+      -6.15139919577503e-08
+     ],
+     [
+      1.7616231660138282e-06,
+      6.401077878643563e-05,
+      1.2030792119002281e-07
+     ],
+     [
+      -6.15139919577503e-08,
+      1.2030792119002281e-07,
+      5.8145957501044184e-05
+     ]
+    ]
+   },
+   "neck_pitch_assembly": {
+    "mass_kg": 0.0959,
+    "com_m": [
+     -1.0886737906018405e-06,
+     0.042765544486122485,
+     0.015208019914649654
+    ],
+    "inertia_kgm2": [
+     [
+      5.451348914756468e-05,
+      -3.366195291236247e-09,
+      2.239857062232533e-09
+     ],
+     [
+      -3.366195291236247e-09,
+      2.088015742585609e-05,
+      -5.437245114823267e-06
+     ],
+     [
+      2.239857062232533e-09,
+      -5.437245114823267e-06,
+      4.1483208890551364e-05
+     ]
+    ]
+   },
+   "head_pitch_to_yaw": {
+    "mass_kg": 0.0289,
+    "com_m": [
+     -0.01023816961647458,
+     0.029070210865992853,
+     0.01873961700489221
+    ],
+    "inertia_kgm2": [
+     [
+      1.2424571043532061e-05,
+      2.244806545900441e-06,
+      5.8776922120410735e-08
+     ],
+     [
+      2.244806545900441e-06,
+      6.41904560034906e-06,
+      -1.2118835715004613e-07
+     ],
+     [
+      5.8776922120410735e-08,
+      -1.2118835715004613e-07,
+      1.117566569838182e-05
+     ]
+    ]
+   },
+   "neck_yaw_assembly": {
+    "mass_kg": 0.0811,
+    "com_m": [
+     0.00803093998512481,
+     -3.1230019627001766e-06,
+     -0.021868174417776973
+    ],
+    "inertia_kgm2": [
+     [
+      2.0640435316514043e-05,
+      -1.005717567275196e-08,
+      -2.263535043292127e-06
+     ],
+     [
+      -1.005717567275196e-08,
+      4.224450025339276e-05,
+      -3.167327767018647e-09
+     ],
+     [
+      -2.263535043292127e-06,
+      -3.167327767018647e-09,
+      4.13205527539299e-05
+     ]
+    ]
+   },
+   "head_assembly": {
+    "mass_kg": 0.3756,
+    "com_m": [
+     0.009716388747561415,
+     -0.002598400507877156,
+     0.01763486494914581
+    ],
+    "inertia_kgm2": [
+     [
+      0.0019801332419904067,
+      -1.1999351191615393e-05,
+      6.825667966351041e-05
+     ],
+     [
+      -1.1999351191615393e-05,
+      0.0013158533287928906,
+      9.446453168350883e-06
+     ],
+     [
+      6.825667966351041e-05,
+      9.446453168350883e-06,
+      0.0009372741180756167
+     ]
+    ]
+   },
+   "hip_roll_assembly_2": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "right_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     -0.048494170742396266,
+     -0.0005397277739134865,
+     0.019792300280416706
+    ],
+    "inertia_kgm2": [
+     [
+      2.3348281994341975e-05,
+      -3.5135463997764694e-07,
+      7.764722963884528e-07
+     ],
+     [
+      -3.5135463997764694e-07,
+      4.305046450401112e-05,
+      -9.698491507802175e-08
+     ],
+     [
+      7.764722963884528e-07,
+      -9.698491507802175e-08,
+      3.0197343663537507e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_3": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024640884818588646,
+     0.04041479974947821,
+     0.010861733466622774
+    ],
+    "inertia_kgm2": [
+     [
+      0.0001931734001054737,
+      2.3787306771538342e-05,
+      3.5907980793215726e-06
+     ],
+     [
+      2.3787306771538342e-05,
+      6.976081309384846e-05,
+      -1.8293736225985133e-05
+     ],
+     [
+      3.5907980793215726e-06,
+      -1.8293736225985133e-05,
+      0.00020281658746995664
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_4": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly_2": {
+    "mass_kg": 0.0684,
+    "com_m": [
+     0.01081161909598559,
+     -0.023320966175144515,
+     0.019125215622247085
+    ],
+    "inertia_kgm2": [
+     [
+      1.9601669945036317e-05,
+      1.7616231660138282e-06,
+      -6.15139919577503e-08
+     ],
+     [
+      1.7616231660138282e-06,
+      6.401077878643563e-05,
+      1.2030792119002281e-07
+     ],
+     [
+      -6.15139919577503e-08,
+      1.2030792119002281e-07,
+      5.8145957501044184e-05
+     ]
+    ]
+   },
+   "total_mass_kg": 2.3898
+  },
+  "slim-noroll": {
+   "trunk_assembly": {
+    "mass_kg": 0.9285,
+    "com_m": [
+     -0.04681273931320265,
+     -0.00010911848014823166,
+     0.03947852946583833
+    ],
+    "inertia_kgm2": [
+     [
+      0.0019878000729462303,
+      1.4861749847537426e-05,
+      0.00011384220853046819
+     ],
+     [
+      1.4861749847537426e-05,
+      0.0045975761338962985,
+      1.5420278093777442e-05
+     ],
+     [
+      0.00011384220853046819,
+      1.5420278093777442e-05,
+      0.004026875696595854
+     ]
+    ]
+   },
+   "hip_roll_assembly": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "left_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     0.04848018213537906,
+     -0.0005395650828967125,
+     0.019794066776840324
+    ],
+    "inertia_kgm2": [
+     [
+      2.3347805591076332e-05,
+      3.5083704463742766e-07,
+      -7.828396642829229e-07
+     ],
+     [
+      3.5083704463742766e-07,
+      4.306629059768203e-05,
+      -9.720774395069484e-08
+     ],
+     [
+      -7.828396642829229e-07,
+      -9.720774395069484e-08,
+      3.021297954102745e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024721550994665294,
+     -0.040429394330360385,
+     0.011658865334300609
+    ],
+    "inertia_kgm2": [
+     [
+      0.00019466808242564167,
+      -2.378700949260318e-05,
+      3.8744246070366195e-06
+     ],
+     [
+      -2.378700949260318e-05,
+      7.138053080958063e-05,
+      2.1385240653713448e-05
+     ],
+     [
+      3.8744246070366195e-06,
+      2.1385240653713448e-05,
+      0.0002027342882049364
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_2": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly": {
+    "mass_kg": 0.0684,
+    "com_m": [
+     0.01081161909598559,
+     -0.023320966175144515,
+     0.019125215622247085
+    ],
+    "inertia_kgm2": [
+     [
+      1.9601669945036317e-05,
+      1.7616231660138282e-06,
+      -6.15139919577503e-08
+     ],
+     [
+      1.7616231660138282e-06,
+      6.401077878643563e-05,
+      1.2030792119002281e-07
+     ],
+     [
+      -6.15139919577503e-08,
+      1.2030792119002281e-07,
+      5.8145957501044184e-05
+     ]
+    ]
+   },
+   "neck_pitch_assembly": {
+    "mass_kg": 0.0959,
+    "com_m": [
+     -1.0886737906018405e-06,
+     0.042765544486122485,
+     0.015208019914649654
+    ],
+    "inertia_kgm2": [
+     [
+      5.451348914756468e-05,
+      -3.366195291236247e-09,
+      2.239857062232533e-09
+     ],
+     [
+      -3.366195291236247e-09,
+      2.088015742585609e-05,
+      -5.437245114823267e-06
+     ],
+     [
+      2.239857062232533e-09,
+      -5.437245114823267e-06,
+      4.1483208890551364e-05
+     ]
+    ]
+   },
+   "head_pitch_to_yaw": {
+    "mass_kg": 0.0289,
+    "com_m": [
+     -0.01023816961647458,
+     0.029070210865992853,
+     0.01873961700489221
+    ],
+    "inertia_kgm2": [
+     [
+      1.2424571043532061e-05,
+      2.244806545900441e-06,
+      5.8776922120410735e-08
+     ],
+     [
+      2.244806545900441e-06,
+      6.41904560034906e-06,
+      -1.2118835715004613e-07
+     ],
+     [
+      5.8776922120410735e-08,
+      -1.2118835715004613e-07,
+      1.117566569838182e-05
+     ]
+    ]
+   },
+   "neck_yaw_assembly": {
+    "mass_kg": 0.0811,
+    "com_m": [
+     0.00803093998512481,
+     -3.1230019627001766e-06,
+     -0.021868174417776973
+    ],
+    "inertia_kgm2": [
+     [
+      2.0640435316514043e-05,
+      -1.005717567275196e-08,
+      -2.263535043292127e-06
+     ],
+     [
+      -1.005717567275196e-08,
+      4.224450025339276e-05,
+      -3.167327767018647e-09
+     ],
+     [
+      -2.263535043292127e-06,
+      -3.167327767018647e-09,
+      4.13205527539299e-05
+     ]
+    ]
+   },
+   "head_assembly": {
+    "mass_kg": 0.3121,
+    "com_m": [
+     0.009766298024940941,
+     -0.0031315579325814154,
+     0.02056405887503738
+    ],
+    "inertia_kgm2": [
+     [
+      0.0018076126647794365,
+      -1.2053124828809352e-05,
+      5.064667085923852e-05
+     ],
+     [
+      -1.2053124828809352e-05,
+      0.0011349166785273375,
+      6.596619635269749e-06
+     ],
+     [
+      5.064667085923852e-05,
+      6.596619635269749e-06,
+      0.000920736376417676
+     ]
+    ]
+   },
+   "hip_roll_assembly_2": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "right_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     -0.048494170742396266,
+     -0.0005397277739134865,
+     0.019792300280416706
+    ],
+    "inertia_kgm2": [
+     [
+      2.3348281994341975e-05,
+      -3.5135463997764694e-07,
+      7.764722963884528e-07
+     ],
+     [
+      -3.5135463997764694e-07,
+      4.305046450401112e-05,
+      -9.698491507802175e-08
+     ],
+     [
+      7.764722963884528e-07,
+      -9.698491507802175e-08,
+      3.0197343663537507e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_3": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024640884818588646,
+     0.04041479974947821,
+     0.010861733466622774
+    ],
+    "inertia_kgm2": [
+     [
+      0.0001931734001054737,
+      2.3787306771538342e-05,
+      3.5907980793215726e-06
+     ],
+     [
+      2.3787306771538342e-05,
+      6.976081309384846e-05,
+      -1.8293736225985133e-05
+     ],
+     [
+      3.5907980793215726e-06,
+      -1.8293736225985133e-05,
+      0.00020281658746995664
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_4": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly_2": {
+    "mass_kg": 0.0684,
+    "com_m": [
+     0.01081161909598559,
+     -0.023320966175144515,
+     0.019125215622247085
+    ],
+    "inertia_kgm2": [
+     [
+      1.9601669945036317e-05,
+      1.7616231660138282e-06,
+      -6.15139919577503e-08
+     ],
+     [
+      1.7616231660138282e-06,
+      6.401077878643563e-05,
+      1.2030792119002281e-07
+     ],
+     [
+      -6.15139919577503e-08,
+      1.2030792119002281e-07,
+      5.8145957501044184e-05
+     ]
+    ]
+   },
+   "total_mass_kg": 2.3263
+  },
+  "slim-2pack": {
+   "trunk_assembly": {
+    "mass_kg": 1.1015,
+    "com_m": [
+     -0.050690084840952034,
+     0.00022213662386052376,
+     0.03500573273629677
+    ],
+    "inertia_kgm2": [
+     [
+      0.0022314240402564896,
+      2.245481960491925e-05,
+      1.1316218237800212e-05
+     ],
+     [
+      2.245481960491925e-05,
+      0.004854101301003883,
+      2.4179429769824204e-05
+     ],
+     [
+      1.1316218237800212e-05,
+      2.4179429769824204e-05,
+      0.0042032618010708
+     ]
+    ]
+   },
+   "hip_roll_assembly": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "left_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     0.04848018213537906,
+     -0.0005395650828967125,
+     0.019794066776840324
+    ],
+    "inertia_kgm2": [
+     [
+      2.3347805591076332e-05,
+      3.5083704463742766e-07,
+      -7.828396642829229e-07
+     ],
+     [
+      3.5083704463742766e-07,
+      4.306629059768203e-05,
+      -9.720774395069484e-08
+     ],
+     [
+      -7.828396642829229e-07,
+      -9.720774395069484e-08,
+      3.021297954102745e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024721550994665294,
+     -0.040429394330360385,
+     0.011658865334300609
+    ],
+    "inertia_kgm2": [
+     [
+      0.00019466808242564167,
+      -2.378700949260318e-05,
+      3.8744246070366195e-06
+     ],
+     [
+      -2.378700949260318e-05,
+      7.138053080958063e-05,
+      2.1385240653713448e-05
+     ],
+     [
+      3.8744246070366195e-06,
+      2.1385240653713448e-05,
+      0.0002027342882049364
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_2": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly": {
+    "mass_kg": 0.0684,
+    "com_m": [
+     0.01081161909598559,
+     -0.023320966175144515,
+     0.019125215622247085
+    ],
+    "inertia_kgm2": [
+     [
+      1.9601669945036317e-05,
+      1.7616231660138282e-06,
+      -6.15139919577503e-08
+     ],
+     [
+      1.7616231660138282e-06,
+      6.401077878643563e-05,
+      1.2030792119002281e-07
+     ],
+     [
+      -6.15139919577503e-08,
+      1.2030792119002281e-07,
+      5.8145957501044184e-05
+     ]
+    ]
+   },
+   "neck_pitch_assembly": {
+    "mass_kg": 0.0959,
+    "com_m": [
+     -1.0886737906018405e-06,
+     0.042765544486122485,
+     0.015208019914649654
+    ],
+    "inertia_kgm2": [
+     [
+      5.451348914756468e-05,
+      -3.366195291236247e-09,
+      2.239857062232533e-09
+     ],
+     [
+      -3.366195291236247e-09,
+      2.088015742585609e-05,
+      -5.437245114823267e-06
+     ],
+     [
+      2.239857062232533e-09,
+      -5.437245114823267e-06,
+      4.1483208890551364e-05
+     ]
+    ]
+   },
+   "head_pitch_to_yaw": {
+    "mass_kg": 0.0289,
+    "com_m": [
+     -0.01023816961647458,
+     0.029070210865992853,
+     0.01873961700489221
+    ],
+    "inertia_kgm2": [
+     [
+      1.2424571043532061e-05,
+      2.244806545900441e-06,
+      5.8776922120410735e-08
+     ],
+     [
+      2.244806545900441e-06,
+      6.41904560034906e-06,
+      -1.2118835715004613e-07
+     ],
+     [
+      5.8776922120410735e-08,
+      -1.2118835715004613e-07,
+      1.117566569838182e-05
+     ]
+    ]
+   },
+   "neck_yaw_assembly": {
+    "mass_kg": 0.0811,
+    "com_m": [
+     0.00803093998512481,
+     -3.1230019627001766e-06,
+     -0.021868174417776973
+    ],
+    "inertia_kgm2": [
+     [
+      2.0640435316514043e-05,
+      -1.005717567275196e-08,
+      -2.263535043292127e-06
+     ],
+     [
+      -1.005717567275196e-08,
+      4.224450025339276e-05,
+      -3.167327767018647e-09
+     ],
+     [
+      -2.263535043292127e-06,
+      -3.167327767018647e-09,
+      4.13205527539299e-05
+     ]
+    ]
+   },
+   "head_assembly": {
+    "mass_kg": 0.3756,
+    "com_m": [
+     0.009716388747561415,
+     -0.002598400507877156,
+     0.01763486494914581
+    ],
+    "inertia_kgm2": [
+     [
+      0.0019801332419904067,
+      -1.1999351191615393e-05,
+      6.825667966351041e-05
+     ],
+     [
+      -1.1999351191615393e-05,
+      0.0013158533287928906,
+      9.446453168350883e-06
+     ],
+     [
+      6.825667966351041e-05,
+      9.446453168350883e-06,
+      0.0009372741180756167
+     ]
+    ]
+   },
+   "hip_roll_assembly_2": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "right_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     -0.048494170742396266,
+     -0.0005397277739134865,
+     0.019792300280416706
+    ],
+    "inertia_kgm2": [
+     [
+      2.3348281994341975e-05,
+      -3.5135463997764694e-07,
+      7.764722963884528e-07
+     ],
+     [
+      -3.5135463997764694e-07,
+      4.305046450401112e-05,
+      -9.698491507802175e-08
+     ],
+     [
+      7.764722963884528e-07,
+      -9.698491507802175e-08,
+      3.0197343663537507e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_3": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024640884818588646,
+     0.04041479974947821,
+     0.010861733466622774
+    ],
+    "inertia_kgm2": [
+     [
+      0.0001931734001054737,
+      2.3787306771538342e-05,
+      3.5907980793215726e-06
+     ],
+     [
+      2.3787306771538342e-05,
+      6.976081309384846e-05,
+      -1.8293736225985133e-05
+     ],
+     [
+      3.5907980793215726e-06,
+      -1.8293736225985133e-05,
+      0.00020281658746995664
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_4": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly_2": {
+    "mass_kg": 0.0684,
+    "com_m": [
+     0.01081161909598559,
+     -0.023320966175144515,
+     0.019125215622247085
+    ],
+    "inertia_kgm2": [
+     [
+      1.9601669945036317e-05,
+      1.7616231660138282e-06,
+      -6.15139919577503e-08
+     ],
+     [
+      1.7616231660138282e-06,
+      6.401077878643563e-05,
+      1.2030792119002281e-07
+     ],
+     [
+      -6.15139919577503e-08,
+      1.2030792119002281e-07,
+      5.8145957501044184e-05
+     ]
+    ]
+   },
+   "total_mass_kg": 2.5628
+  },
+  "slim-bigpack": {
+   "trunk_assembly": {
+    "mass_kg": 1.1105,
+    "com_m": [
+     -0.04192357357254269,
+     -0.00039290095346027293,
+     0.030685109958605034
+    ],
+    "inertia_kgm2": [
+     [
+      0.0023950239048738087,
+      5.9657937904647825e-06,
+      -4.474361866991508e-05
+     ],
+     [
+      5.9657937904647825e-06,
+      0.004097296113558751,
+      8.041684822686506e-06
+     ],
+     [
+      -4.474361866991508e-05,
+      8.041684822686506e-06,
+      0.0032903460969929913
+     ]
+    ]
+   },
+   "hip_roll_assembly": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "left_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     0.04848018213537906,
+     -0.0005395650828967125,
+     0.019794066776840324
+    ],
+    "inertia_kgm2": [
+     [
+      2.3347805591076332e-05,
+      3.5083704463742766e-07,
+      -7.828396642829229e-07
+     ],
+     [
+      3.5083704463742766e-07,
+      4.306629059768203e-05,
+      -9.720774395069484e-08
+     ],
+     [
+      -7.828396642829229e-07,
+      -9.720774395069484e-08,
+      3.021297954102745e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024721550994665294,
+     -0.040429394330360385,
+     0.011658865334300609
+    ],
+    "inertia_kgm2": [
+     [
+      0.00019466808242564167,
+      -2.378700949260318e-05,
+      3.8744246070366195e-06
+     ],
+     [
+      -2.378700949260318e-05,
+      7.138053080958063e-05,
+      2.1385240653713448e-05
+     ],
+     [
+      3.8744246070366195e-06,
+      2.1385240653713448e-05,
+      0.0002027342882049364
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_2": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly": {
+    "mass_kg": 0.0684,
+    "com_m": [
+     0.01081161909598559,
+     -0.023320966175144515,
+     0.019125215622247085
+    ],
+    "inertia_kgm2": [
+     [
+      1.9601669945036317e-05,
+      1.7616231660138282e-06,
+      -6.15139919577503e-08
+     ],
+     [
+      1.7616231660138282e-06,
+      6.401077878643563e-05,
+      1.2030792119002281e-07
+     ],
+     [
+      -6.15139919577503e-08,
+      1.2030792119002281e-07,
+      5.8145957501044184e-05
+     ]
+    ]
+   },
+   "neck_pitch_assembly": {
+    "mass_kg": 0.0959,
+    "com_m": [
+     -1.0886737906018405e-06,
+     0.042765544486122485,
+     0.015208019914649654
+    ],
+    "inertia_kgm2": [
+     [
+      5.451348914756468e-05,
+      -3.366195291236247e-09,
+      2.239857062232533e-09
+     ],
+     [
+      -3.366195291236247e-09,
+      2.088015742585609e-05,
+      -5.437245114823267e-06
+     ],
+     [
+      2.239857062232533e-09,
+      -5.437245114823267e-06,
+      4.1483208890551364e-05
+     ]
+    ]
+   },
+   "head_pitch_to_yaw": {
+    "mass_kg": 0.0289,
+    "com_m": [
+     -0.01023816961647458,
+     0.029070210865992853,
+     0.01873961700489221
+    ],
+    "inertia_kgm2": [
+     [
+      1.2424571043532061e-05,
+      2.244806545900441e-06,
+      5.8776922120410735e-08
+     ],
+     [
+      2.244806545900441e-06,
+      6.41904560034906e-06,
+      -1.2118835715004613e-07
+     ],
+     [
+      5.8776922120410735e-08,
+      -1.2118835715004613e-07,
+      1.117566569838182e-05
+     ]
+    ]
+   },
+   "neck_yaw_assembly": {
+    "mass_kg": 0.0811,
+    "com_m": [
+     0.00803093998512481,
+     -3.1230019627001766e-06,
+     -0.021868174417776973
+    ],
+    "inertia_kgm2": [
+     [
+      2.0640435316514043e-05,
+      -1.005717567275196e-08,
+      -2.263535043292127e-06
+     ],
+     [
+      -1.005717567275196e-08,
+      4.224450025339276e-05,
+      -3.167327767018647e-09
+     ],
+     [
+      -2.263535043292127e-06,
+      -3.167327767018647e-09,
+      4.13205527539299e-05
+     ]
+    ]
+   },
+   "head_assembly": {
+    "mass_kg": 0.3756,
+    "com_m": [
+     0.009716388747561415,
+     -0.002598400507877156,
+     0.01763486494914581
+    ],
+    "inertia_kgm2": [
+     [
+      0.0019801332419904067,
+      -1.1999351191615393e-05,
+      6.825667966351041e-05
+     ],
+     [
+      -1.1999351191615393e-05,
+      0.0013158533287928906,
+      9.446453168350883e-06
+     ],
+     [
+      6.825667966351041e-05,
+      9.446453168350883e-06,
+      0.0009372741180756167
+     ]
+    ]
+   },
+   "hip_roll_assembly_2": {
+    "mass_kg": 0.0764,
+    "com_m": [
+     -0.0004952865154243114,
+     2.7397835098890926e-08,
+     -0.033142769139168
+    ],
+    "inertia_kgm2": [
+     [
+      2.3058853458442514e-05,
+      -5.178596495086396e-10,
+      5.306251175139467e-08
+     ],
+     [
+      -5.178596495086396e-10,
+      2.6898777558092802e-05,
+      -6.865690728094527e-10
+     ],
+     [
+      5.306251175139467e-08,
+      -6.865690728094527e-10,
+      1.2883116815893879e-05
+     ]
+    ]
+   },
+   "right_roll_to_pitch_assembly": {
+    "mass_kg": 0.0862,
+    "com_m": [
+     -0.048494170742396266,
+     -0.0005397277739134865,
+     0.019792300280416706
+    ],
+    "inertia_kgm2": [
+     [
+      2.3348281994341975e-05,
+      -3.5135463997764694e-07,
+      7.764722963884528e-07
+     ],
+     [
+      -3.5135463997764694e-07,
+      4.305046450401112e-05,
+      -9.698491507802175e-08
+     ],
+     [
+      7.764722963884528e-07,
+      -9.698491507802175e-08,
+      3.0197343663537507e-05
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_3": {
+    "mass_kg": 0.127,
+    "com_m": [
+     0.0024640884818588646,
+     0.04041479974947821,
+     0.010861733466622774
+    ],
+    "inertia_kgm2": [
+     [
+      0.0001931734001054737,
+      2.3787306771538342e-05,
+      3.5907980793215726e-06
+     ],
+     [
+      2.3787306771538342e-05,
+      6.976081309384846e-05,
+      -1.8293736225985133e-05
+     ],
+     [
+      3.5907980793215726e-06,
+      -1.8293736225985133e-05,
+      0.00020281658746995664
+     ]
+    ]
+   },
+   "knee_and_ankle_assembly_4": {
+    "mass_kg": 0.0819,
+    "com_m": [
+     3.742983503076256e-06,
+     -0.054782825443741204,
+     0.019150828875529442
+    ],
+    "inertia_kgm2": [
+     [
+      5.542042089595905e-05,
+      -6.015135211471686e-10,
+      -9.071434002641331e-10
+     ],
+     [
+      -6.015135211471686e-10,
+      1.7112686342199293e-05,
+      8.413859792998923e-07
+     ],
+     [
+      -9.071434002641331e-10,
+      8.413859792998923e-07,
+      4.7115835278366214e-05
+     ]
+    ]
+   },
+   "foot_assembly_2": {
+    "mass_kg": 0.0684,
+    "com_m": [
+     0.01081161909598559,
+     -0.023320966175144515,
+     0.019125215622247085
+    ],
+    "inertia_kgm2": [
+     [
+      1.9601669945036317e-05,
+      1.7616231660138282e-06,
+      -6.15139919577503e-08
+     ],
+     [
+      1.7616231660138282e-06,
+      6.401077878643563e-05,
+      1.2030792119002281e-07
+     ],
+     [
+      -6.15139919577503e-08,
+      1.2030792119002281e-07,
+      5.8145957501044184e-05
+     ]
+    ]
+   },
+   "total_mass_kg": 2.5718
+  }
+ }
+}

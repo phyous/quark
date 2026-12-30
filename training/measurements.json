@@ -1,0 +1,74 @@
+{
+  "description": "Historical single-seed walking benchmark. Durations in seconds. See TRAINING.md for scope and controls.",
+  "gpu": "Apple M4 Max",
+  "seed": 202,
+  "worlds": 8192,
+  "updates": 612,
+  "shared_updates": 594,
+  "baseline_seconds": 448.9645271670306,
+  "independent_seconds": 398.05229124898324,
+  "checkpoint_save_seconds": 0.0289857080206275,
+  "control_replay_seconds": 19.019988999993075,
+  "branch_seconds": 19.458395458001178,
+  "same_rate_control_checks": {
+    "training_world": true,
+    "evaluation_world": true,
+    "agent": true,
+    "parameters": true,
+    "adam": true,
+    "shuffle": true,
+    "clock": true,
+    "trajectory": true,
+    "onnx": true,
+    "evaluation": true
+  },
+  "changed_rate_independent_checks": {
+    "training_world": true,
+    "evaluation_world": true,
+    "agent": true,
+    "parameters": true,
+    "adam": true,
+    "shuffle": true,
+    "clock": true,
+    "trajectory": true,
+    "inputs": true,
+    "events": true
+  },
+  "disk_reopen_checks": {
+    "trajectory": true,
+    "state": true,
+    "scores": true,
+    "onnx": true
+  },
+  "disk_replay_seconds": 31.936319166969042,
+  "queue_timings": {
+    "base": {
+      "seconds": [
+        6.158668582967948,
+        6.505242417042609
+      ],
+      "speedup": 1.0
+    },
+    "direct": {
+      "seconds": [
+        6.407679041032679,
+        6.318438750051428
+      ],
+      "speedup": 0.9951118799861234
+    },
+    "pipeline": {
+      "seconds": [
+        6.129927542002406,
+        6.022458916995674
+      ],
+      "speedup": 1.0420925176086484
+    }
+  },
+  "same_schedule_onnx": {
+    "original": "7574aa4d3fda90e403e549e2fede22f590094042bf076c7e7bac2e9a1f09961a",
+    "replayed_original": "7574aa4d3fda90e403e549e2fede22f590094042bf076c7e7bac2e9a1f09961a",
+    "changed": "686657d4a7ecbc9af129d65129d167ad6a124627ada280e07391171a0dba2fc4",
+    "independent_changed": "686657d4a7ecbc9af129d65129d167ad6a124627ada280e07391171a0dba2fc4",
+    "reopened_changed": "686657d4a7ecbc9af129d65129d167ad6a124627ada280e07391171a0dba2fc4"
+  }
+}

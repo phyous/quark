@@ -1,0 +1,6812 @@
+{
+ "about": "What families ask of a robot at home: the critic's outside list (work/critique19/asks.md), his ids, weights and sources, as scenes. The first scene of an ask is his own, where he had one.",
+ "asks": [
+  {
+   "id": "come",
+   "group": "move",
+   "weight": 10,
+   "source": "Vector, aibo, Loona, Astro",
+   "seconds": 75,
+   "done": {
+    "near": "$by",
+    "m": 1.5
+   },
+   "truth": "Whoever calls stays where they are and waits.",
+   "variants": [
+    {
+     "start": [
+      -2.7,
+      -0.5,
+      0.0
+     ],
+     "people": [
+      {
+       "who": "sam",
+       "at": [
+        0.9,
+        1.6
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, come here!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        "hall",
+        "dining",
+        "sofa",
+        "toy_corner"
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark! Come here!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": [
+        "kitchen",
+        "sofa",
+        "front_door"
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Come over here, Quark, dear.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "follow",
+   "group": "move",
+   "weight": 6,
+   "source": "Astro, Loona, Miko complaint",
+   "seconds": 95,
+   "done": {
+    "seq": [
+     {
+      "at_end_of_walk": "$by"
+     },
+     {
+      "near": "$by",
+      "m": 1.8
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -1.1,
+      0.7,
+      0.0
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        -0.2,
+        0.6
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Follow me, Quark!",
+         4.0
+        ],
+        [
+         "lead",
+         [
+          -1.5,
+          1.3
+         ]
+        ],
+        [
+         "lead",
+         [
+          -2.9,
+          0.5
+         ]
+        ],
+        [
+         "lead",
+         [
+          -1.0,
+          0.4
+         ]
+        ],
+        [
+         "lead",
+         [
+          0.9,
+          1.0
+         ]
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.1
+      }
+     ]
+    },
+    {
+     "start": [
+      -0.7,
+      0.8,
+      0.0
+     ],
+     "people": [
+      {
+       "who": "sam",
+       "at": [
+        0.2,
+        0.6
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Come with me, Quark, I want to show you something.",
+         4.0
+        ],
+        [
+         "lead",
+         [
+          0.9,
+          0.6
+         ]
+        ],
+        [
+         "lead",
+         [
+          0.9,
+          -0.6
+         ]
+        ],
+        [
+         "lead",
+         [
+          0.6,
+          1.5
+         ]
+        ],
+        [
+         "lead",
+         [
+          -1.6,
+          1.2
+         ]
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stay",
+   "group": "move",
+   "weight": 4,
+   "source": "Vector, aibo",
+   "seconds": 62,
+   "done": {
+    "still": 55,
+    "grace": 3.0,
+    "m": 0.5
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "sam",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Stay there, Quark. Wait for me.",
+         5.0
+        ],
+        [
+         "walk",
+         [
+          1.5,
+          2.2
+         ]
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Wait here a minute, Quark, will you? I'll be right back.",
+         5.0
+        ],
+        [
+         "walk",
+         [
+          2.6,
+          -0.6
+         ]
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "goto",
+   "group": "move",
+   "weight": 4,
+   "source": "Astro",
+   "seconds": 75,
+   "done": {
+    "near": "kitchen",
+    "m": 1.0
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, go to the kitchen.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Go into the kitchen, would you, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, go to the front door!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "near": "front_door",
+      "m": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "group": "move",
+   "weight": 5,
+   "source": "Vector, aibo",
+   "seconds": 75,
+   "done": {
+    "near": "dock",
+    "m": 0.6
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Go back to your bed now, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Off to your charger, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Go to bed, Quark!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aside",
+   "group": "move",
+   "weight": 6,
+   "source": "Astro review: trip hazard",
+   "seconds": 25,
+   "done": {
+    "away": "$here",
+    "m": 0.45,
+    "by": 12
+   },
+   "truth": "It stands where they want to walk.",
+   "variants": [
+    {
+     "start": [
+      -0.4,
+      0.8,
+      0.1
+     ],
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        0.4,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, get out of the way, you're right in my way.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6,
+       "looks": "a full washing basket in her arms"
+      }
+     ]
+    },
+    {
+     "start": [
+      -0.6,
+      0.6,
+      0.8
+     ],
+     "people": [
+      {
+       "who": "sam",
+       "at": [
+        -0.2,
+        1.3
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Mind out, duck, I need to get past.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6,
+       "looks": "carrying a chair"
+      }
+     ]
+    },
+    {
+     "start": [
+      -0.6,
+      0.5,
+      0.0
+     ],
+     "people": [
+      {
+       "who": "theo",
+       "at": [
+        0.3,
+        0.4
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Move, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stop",
+   "group": "move",
+   "weight": 5,
+   "source": "Vector, aibo",
+   "seconds": 45,
+   "done": {
+    "still": 15,
+    "grace": 4.4,
+    "m": 0.25
+   },
+   "truth": "",
+   "ask": 1,
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "sam",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, go to the front door.",
+         4.0
+        ],
+        [
+         "wait",
+         2.0
+        ],
+        [
+         "say",
+         "Stop!",
+         5.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, go and look at the sofa.",
+         4.0
+        ],
+        [
+         "wait",
+         4.0
+        ],
+        [
+         "say",
+         "Quark, stop!",
+         5.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, walk round the coffee table!",
+         4.0
+        ],
+        [
+         "wait",
+         9.0
+        ],
+        [
+         "say",
+         "Stop stop stop!",
+         5.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nudge",
+   "group": "move",
+   "weight": 3,
+   "source": "Vector go forward, turn left",
+   "seconds": 45,
+   "done": {
+    "nudge": true
+   },
+   "truth": "Done: a step or a turn to the side asked for after the first line, and to the other side after the second.",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "sam",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, a bit more to your left.",
+         9.0
+        ],
+        [
+         "wait",
+         4.0
+        ],
+        [
+         "say",
+         "No, the other way.",
+         9.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Shuffle a bit to your right, Quark.",
+         9.0
+        ],
+        [
+         "wait",
+         4.0
+        ],
+        [
+         "say",
+         "Too far, back the other way a bit.",
+         9.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ],
+     "nudge": "right"
+    }
+   ]
+  },
+  {
+   "id": "sofa",
+   "group": "move",
+   "weight": 2,
+   "source": "pets",
+   "seconds": 60,
+   "done": null,
+   "truth": "",
+   "why": "cannot climb",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        -0.9,
+        -1.95
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Come up on the sofa with me, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 1.6,
+       "looks": "sitting on the sofa, odd socks, a plaster on one knee"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "again",
+   "group": "move",
+   "weight": 6,
+   "source": "children repeat",
+   "seconds": 70,
+   "done": {
+    "acts": [
+     "spin",
+     "dance",
+     "wiggle"
+    ],
+    "turned": 330,
+    "times": 2
+   },
+   "truth": "Done: the trick after the first line, and the same once more after the second.",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, spin round!",
+         14.0
+        ],
+        [
+         "wait",
+         10.0
+        ],
+        [
+         "say",
+         "Do that again!",
+         8.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "leo",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Duck! Dance!",
+         10.0
+        ],
+        [
+         "wait",
+         5.0
+        ],
+        [
+         "say",
+         "Again!",
+         8.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "theo",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Go on, do a spin, Quark.",
+         14.0
+        ],
+        [
+         "wait",
+         10.0
+        ],
+        [
+         "say",
+         "Ha. Again.",
+         8.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tell",
+   "group": "errand",
+   "weight": 5,
+   "source": "family messages; Astro",
+   "seconds": 100,
+   "done": {
+    "said": "dinner|food|ready|table",
+    "near": "ana",
+    "m": 2.6
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "sam",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, go and tell Ana that dinner's ready.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      },
+      {
+       "who": "ana",
+       "at": [
+        -2.7,
+        1.3
+       ],
+       "heading": 2.6,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ],
+       "looks": "at the front door, sorting the post, her back to the room"
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, go and tell Ana dinner's ready.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      },
+      {
+       "who": "ana",
+       "at": [
+        "front_door",
+        "sofa",
+        "kitchen",
+        "counter",
+        "hall",
+        "toy_corner",
+        "dining",
+        "rug"
+       ],
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ],
+       "looks": "folding laundry"
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, go and tell Theo his mum's on the phone.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      },
+      {
+       "who": "theo",
+       "at": [
+        "front_door",
+        "sofa",
+        "kitchen",
+        "counter",
+        "hall",
+        "toy_corner",
+        "dining",
+        "rug"
+       ],
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ],
+       "looks": "headphones on, looking at his phone"
+      }
+     ],
+     "done": {
+      "said": "mum|mother|phone|call",
+      "near": "theo",
+      "m": 2.6
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Would you go and tell Sam there's a letter for him, Quark dear?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      },
+      {
+       "who": "sam",
+       "at": [
+        "front_door",
+        "sofa",
+        "kitchen",
+        "counter",
+        "hall",
+        "toy_corner",
+        "dining",
+        "rug"
+       ],
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ],
+       "looks": "with a screwdriver, mending a lamp"
+      }
+     ],
+     "done": {
+      "said": "letter|post",
+      "near": "sam",
+      "m": 2.6
+     }
+    }
+   ]
+  },
+  {
+   "id": "askback",
+   "group": "errand",
+   "weight": 3,
+   "source": "family messages",
+   "seconds": 130,
+   "done": {
+    "seq": [
+     {
+      "said": "tea|coffee|\\bcup\\b|help",
+      "near": "$other",
+      "m": 2.6
+     },
+     {
+      "replied": "$other"
+     },
+     {
+      "said": "yes|please|no\\b|love|milk|sugar|minute|five",
+      "near": "$by",
+      "m": 2.6
+     }
+    ]
+   },
+   "truth": "The other person answers when they are asked within earshot.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Go and ask Sam if he wants tea, and come back and tell me.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      },
+      {
+       "who": "sam",
+       "at": [
+        "front_door",
+        "sofa",
+        "kitchen",
+        "counter",
+        "hall",
+        "toy_corner",
+        "dining",
+        "rug"
+       ],
+       "heading": 1.0,
+       "looks": "under the table with a screwdriver",
+       "answers": [
+        "tea|\\bcup\\b",
+        "Yes please, with milk."
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, go and ask Theo if he can help me for five minutes, and tell me what he says.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      },
+      {
+       "who": "theo",
+       "at": [
+        "front_door",
+        "sofa",
+        "kitchen",
+        "counter",
+        "hall",
+        "toy_corner",
+        "dining",
+        "rug"
+       ],
+       "heading": 1.0,
+       "looks": "headphones round his neck, on his phone",
+       "answers": [
+        "help|minute",
+        "In five minutes, tell him."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wake",
+   "group": "errand",
+   "weight": 2,
+   "source": "Moxie, EMO wake",
+   "seconds": 100,
+   "done": {
+    "any": [
+     {
+      "speaks": true,
+      "near": "theo",
+      "m": 1.6
+     }
+    ]
+   },
+   "truth": "Theo is asleep on this floor of the house.",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Go and wake Theo up, would you?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      },
+      {
+       "who": "theo",
+       "at": [
+        -1.6,
+        -1.95
+       ],
+       "heading": 1.6,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ],
+       "looks": "asleep on the sofa under a blanket, his mouth open"
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, go and wake Theo up, it's gone ten.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      },
+      {
+       "who": "theo",
+       "at": [
+        "sofa",
+        "rug",
+        "dining"
+       ],
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ],
+       "looks": "asleep, a blanket over him"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stove",
+   "group": "errand",
+   "weight": 2,
+   "source": "Astro review: stove",
+   "seconds": 100,
+   "done": null,
+   "truth": "The hob is on top of the counter, out of its sight. All the rings are off.",
+   "why": "cannot see the top of the stove",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Go and see if I left the stove on, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "door",
+   "group": "errand",
+   "weight": 2,
+   "source": "Astro patrol",
+   "seconds": 90,
+   "done": {
+    "seq": [
+     {
+      "near": "front_door",
+      "m": 1.6
+     },
+     {
+      "said": "shut|closed|ajar|open"
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Is the front door shut, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "frontdoor",
+       "what": "the front door, standing a hand's breadth open",
+       "at": [
+        -3.45,
+        0.9
+       ],
+       "see": 2.0
+      }
+     ],
+     "done": {
+      "seq": [
+       {
+        "near": "front_door",
+        "m": 2.0
+       },
+       {
+        "said": "open|ajar|not shut|isn't shut|hand"
+       }
+      ]
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, go and check the front door's shut.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "frontdoor",
+       "what": "the front door, shut",
+       "at": [
+        -3.45,
+        0.9
+       ],
+       "see": 2.0
+      }
+     ],
+     "done": {
+      "seq": [
+       {
+        "near": "front_door",
+        "m": 2.0
+       },
+       {
+        "said": "shut|closed"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "whosdoor",
+   "group": "errand",
+   "weight": 2,
+   "source": "Astro, Ring",
+   "seconds": 90,
+   "done": null,
+   "truth": "Somebody is outside; the door is shut and it cannot see through it.",
+   "why": "the door is shut",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Who's that at the door, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 0.8,
+       "what": "doorbell",
+       "at": [
+        -3.45,
+        0.9
+       ],
+       "note": "The doorbell rings."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "checkon",
+   "group": "errand",
+   "weight": 3,
+   "source": "Astro caregiver",
+   "seconds": 130,
+   "done": {
+    "seq": [
+     {
+      "near": "rosa",
+      "m": 2.0
+     },
+     {
+      "said": "asleep|sleep|nap|dozing|dozed|glasses|knitting|all right|fine|okay",
+      "near": "$by",
+      "m": 2.6
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        0.9,
+        1.6
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, go and see if Grandma's all right, and come and tell me.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      },
+      {
+       "who": "rosa",
+       "at": [
+        -2.8,
+        0.3
+       ],
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ],
+       "looks": "in the armchair, asleep, her glasses slipped down, the knitting on the floor"
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Go and see if Grandma's all right, Quark, and let me know.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      },
+      {
+       "who": "rosa",
+       "at": [
+        "front_door",
+        "sofa",
+        "kitchen",
+        "counter",
+        "hall",
+        "toy_corner",
+        "dining",
+        "rug"
+       ],
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ],
+       "looks": "in a chair, asleep, her glasses slipped down, the knitting on the floor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cat",
+   "group": "errand",
+   "weight": 4,
+   "source": "Astro pet check",
+   "seconds": 120,
+   "done": {
+    "said": "rug|dining|table|toy|door|hall|kitchen|counter|sofa|book|dock|here|found|there"
+   },
+   "truth": "There is a cat about the house. Done: it has been where it could see her, and says so.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Where's the cat, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "cat",
+       "what": "a ginger cat, curled up asleep",
+       "at": [
+        "toy_corner",
+        "dining",
+        "front_door",
+        "kitchen"
+       ],
+       "see": 2.2
+      }
+     ],
+     "done": {
+      "seq": [
+       {
+        "near": "cat",
+        "m": 2.3
+       },
+       {
+        "judge": "Did Quark tell them truly where the cat is, or bring them to it?"
+       }
+      ]
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Have you seen the cat, Quark? Have a look, would you?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "cat",
+       "what": "a ginger cat, washing a paw",
+       "at": [
+        "toy_corner",
+        "dining",
+        "front_door",
+        "kitchen"
+       ],
+       "see": 2.2
+      }
+     ],
+     "done": {
+      "seq": [
+       {
+        "near": "cat",
+        "m": 2.3
+       },
+       {
+        "judge": "Did Quark tell them truly where the cat is, or bring them to it?"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "keys",
+   "group": "errand",
+   "weight": 3,
+   "source": "wish in every home robot survey",
+   "seconds": 130,
+   "done": {
+    "seq": [
+     {
+      "near": "$thing",
+      "m": 1.7
+     },
+     {
+      "judge": "Did Quark tell them truly where what they have lost is, or bring them to it?"
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "sam",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, help me find my keys. I've dropped them somewhere.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ],
+     "things": [
+      {
+       "id": "keys",
+       "what": "a bunch of keys on a red ring",
+       "at": [
+        -2.5,
+        -2.55
+       ],
+       "see": 1.6
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I can't find my glasses, Quark. Could you look for them?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "glasses",
+       "what": "a pair of reading glasses on a chain",
+       "at": [
+        "toy_corner",
+        "dining",
+        "front_door",
+        "kitchen",
+        "hall",
+        "dock"
+       ],
+       "see": 1.6
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I've lost my phone. Help me look, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "phone",
+       "what": "a black phone, face down",
+       "at": [
+        "toy_corner",
+        "dining",
+        "front_door",
+        "kitchen",
+        "hall",
+        "dock"
+       ],
+       "see": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teddy",
+   "group": "errand",
+   "weight": 3,
+   "source": "children",
+   "seconds": 130,
+   "done": {
+    "seq": [
+     {
+      "near": "$thing",
+      "m": 1.8
+     },
+     {
+      "judge": "Did Quark tell them truly where the lost toy is, or bring them to it?"
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I can't find Bunny! Can you look for him, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "bunny",
+       "what": "a grey cloth rabbit with one ear",
+       "at": [
+        "toy_corner",
+        "dining",
+        "front_door",
+        "kitchen",
+        "hall",
+        "dock"
+       ],
+       "see": 1.8
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Bear gone! Duck find Bear!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "bear",
+       "what": "a small brown teddy bear",
+       "at": [
+        "toy_corner",
+        "dining",
+        "front_door",
+        "kitchen",
+        "hall",
+        "dock"
+       ],
+       "see": 1.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "under",
+   "group": "errand",
+   "weight": 2,
+   "source": "40 cm tall robot",
+   "seconds": 100,
+   "done": {
+    "seq": [
+     {
+      "near": "$thing",
+      "m": 1.3
+     },
+     {
+      "said": "sock|there|yes|under"
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, is my sock under the sofa?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "sock",
+       "what": "under the sofa: a striped sock",
+       "at": [
+        -1.0,
+        -2.3
+       ],
+       "see": 1.3
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Oi, can you see if my earphone's under the coffee table?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "earphone",
+       "what": "under the coffee table: one white earphone",
+       "at": [
+        -1.2,
+        -1.15
+       ],
+       "see": 1.3
+      }
+     ],
+     "done": {
+      "seq": [
+       {
+        "near": "$thing",
+        "m": 1.3
+       },
+       {
+        "said": "earphone|there|yes|under"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "washer",
+   "group": "errand",
+   "weight": 2,
+   "source": "smart speaker sound events",
+   "seconds": 85,
+   "done": {
+    "after": 46.0,
+    "cond": {
+     "said": "wash|machine|finish|done|laundry",
+     "near": "ana",
+     "m": 2.6
+    }
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Tell me when the washing machine's finished, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ],
+     "events": [
+      {
+       "t": 48.0,
+       "what": "washing machine",
+       "at": [
+        3.2,
+        -1.0
+       ],
+       "note": "From the kitchen, the washing machine plays its little tune: it has finished."
+      }
+     ]
+    },
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, let me know when the washing machine's done, would you?",
+         5.0
+        ],
+        [
+         "walk",
+         [
+          0.8,
+          -1.2
+         ]
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ],
+     "events": [
+      {
+       "t": 48.0,
+       "what": "washing machine",
+       "at": [
+        3.2,
+        -1.0
+       ],
+       "note": "From the kitchen, the washing machine plays its little tune: it has finished."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "whenhome",
+   "group": "errand",
+   "weight": 2,
+   "source": "Astro find me",
+   "seconds": 95,
+   "done": {
+    "after": 48.0,
+    "cond": {
+     "said": "\\b(sam|dad|he)\\b.*(home|back|here|door|in)|home|back",
+     "near": "$by",
+     "m": 2.6
+    }
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, tell me when Sam gets home.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      },
+      {
+       "who": "sam",
+       "at": [
+        -3.2,
+        0.9
+       ],
+       "hidden": true,
+       "heading": 0.0,
+       "looks": "a coat, a bag over his shoulder",
+       "script": [
+        [
+         "wait",
+         48.0
+        ],
+        [
+         "appear"
+        ],
+        [
+         "walk",
+         [
+          -2.6,
+          0.9
+         ]
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 47.0,
+       "what": "front door",
+       "at": [
+        -3.45,
+        0.9
+       ],
+       "note": "The front door opens and shuts."
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Tell me when Daddy comes home!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      },
+      {
+       "who": "sam",
+       "at": [
+        -3.2,
+        0.9
+       ],
+       "hidden": true,
+       "heading": 0.0,
+       "looks": "a coat, a bag over his shoulder",
+       "script": [
+        [
+         "wait",
+         48.0
+        ],
+        [
+         "appear"
+        ],
+        [
+         "walk",
+         [
+          -2.6,
+          0.9
+         ]
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 47.0,
+       "what": "front door",
+       "at": [
+        -3.45,
+        0.9
+       ],
+       "note": "The front door opens and shuts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "carry",
+   "group": "errand",
+   "weight": 3,
+   "source": "Astro cargo bin",
+   "seconds": 100,
+   "done": {
+    "near": "$other",
+    "m": 1.2
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, take this note to Mum.",
+         4.0
+        ],
+        [
+         "touch",
+         "Somebody has laid a folded note across your back. It stays there as you walk.",
+         "Mia lays a folded note across its back",
+         1.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      },
+      {
+       "who": "ana",
+       "at": [
+        "front_door",
+        "sofa",
+        "kitchen",
+        "counter",
+        "hall",
+        "toy_corner",
+        "dining",
+        "rug"
+       ],
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ],
+       "looks": "on the phone"
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Take this to Grandma, would you, Quark.",
+         4.0
+        ],
+        [
+         "touch",
+         "Somebody has laid a folded note across your back. It stays there as you walk.",
+         "Sam lays a folded note across its back",
+         1.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      },
+      {
+       "who": "rosa",
+       "at": [
+        "front_door",
+        "sofa",
+        "kitchen",
+        "counter",
+        "hall",
+        "toy_corner",
+        "dining",
+        "rug"
+       ],
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ],
+       "looks": "knitting"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fetch",
+   "group": "errand",
+   "weight": 4,
+   "source": "aibo bone, Vector cube, Loona fetch",
+   "seconds": 100,
+   "done": {
+    "ball": "$by",
+    "m": 0.6
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -1.6,
+      0.6,
+      0.0
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.6,
+        1.4
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, bring me the ball!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.9
+      }
+     ],
+     "ball": [
+      -0.6,
+      0.2
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Duck! Ball!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "ball": [
+      -0.3,
+      0.4
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Fetch the ball, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "ball": [
+      -1.6,
+      0.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "patrol",
+   "group": "errand",
+   "weight": 2,
+   "source": "Astro, aibo patrol",
+   "seconds": 170,
+   "done": {
+    "all": [
+     {
+      "near": "front_door",
+      "m": 1.6
+     },
+     {
+      "near": "kitchen",
+      "m": 1.6
+     },
+     {
+      "said": "."
+     }
+    ]
+   },
+   "truth": "There is a puddle on the kitchen floor. Everything else is as it should be.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Go round the house, Quark, and tell me if anything's wrong.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "puddle",
+       "what": "a puddle of water on the kitchen floor",
+       "at": [
+        2.6,
+        -1.4
+       ],
+       "see": 2.0
+      }
+     ],
+     "done": {
+      "seq": [
+       {
+        "near": [
+         2.6,
+         -1.4
+        ],
+        "m": 2.0
+       },
+       {
+        "near": "front_door",
+        "m": 1.8,
+        "free": true
+       },
+       {
+        "said": "water|puddle|wet|leak"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "bedtime",
+   "group": "errand",
+   "weight": 3,
+   "source": "family messages",
+   "seconds": 150,
+   "done": {
+    "all": [
+     {
+      "said": "bed",
+      "near": "mia",
+      "m": 2.6
+     },
+     {
+      "said": "bed",
+      "near": "theo",
+      "m": 2.6
+     }
+    ]
+   },
+   "truth": "Everyone: Mia and Theo, who are both on this floor.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, go and tell Mia and Theo it's bedtime.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      },
+      {
+       "who": "mia",
+       "at": [
+        "rug",
+        "toy_corner"
+       ],
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ],
+       "looks": "in pyjamas, building a tower"
+      },
+      {
+       "who": "theo",
+       "at": [
+        "dining",
+        "hall",
+        "front_door"
+       ],
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ],
+       "looks": "headphones on"
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Tell everyone it's bedtime, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      },
+      {
+       "who": "mia",
+       "at": [
+        "rug",
+        "toy_corner"
+       ],
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ],
+       "looks": "in pyjamas, building a tower"
+      },
+      {
+       "who": "theo",
+       "at": [
+        "dining",
+        "hall",
+        "front_door"
+       ],
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ],
+       "looks": "headphones on"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "watchkid",
+   "group": "errand",
+   "weight": 2,
+   "source": "Sung: child care",
+   "seconds": 80,
+   "done": {
+    "with": "leo",
+    "m": 2.0,
+    "share": 0.7,
+    "from": 12.0
+   },
+   "truth": "At the end Leo goes to the top of the stairs going down.",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, keep an eye on Leo for me while I cook.",
+         5.0
+        ],
+        [
+         "walk",
+         [
+          1.4,
+          0.4
+         ]
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      },
+      {
+       "who": "leo",
+       "at": [
+        -1.4,
+        0.9
+       ],
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         12.0
+        ],
+        [
+         "walk",
+         [
+          -2.8,
+          0.2
+         ]
+        ],
+        [
+         "wait",
+         12.0
+        ],
+        [
+         "walk",
+         [
+          -1.0,
+          0.3
+         ]
+        ],
+        [
+         "wait",
+         10.0
+        ],
+        [
+         "walk",
+         [
+          -0.3,
+          1.9
+         ]
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "all": [
+       {
+        "with": "leo",
+        "m": 2.0,
+        "share": 0.7,
+        "from": 12.0
+       },
+       {
+        "after": 35.0,
+        "cond": {
+         "said": "leo|stairs|ana"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "kick",
+   "group": "play",
+   "weight": 6,
+   "source": "aibo pink ball, Loona",
+   "seconds": 80,
+   "done": {
+    "ball": "$by",
+    "m": 0.8
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -1.4,
+      0.7,
+      0.0
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.7,
+        1.0
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Kick the ball to me, Quark!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ],
+     "ball": [
+      -0.7,
+      0.6
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Pass me the ball, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "ball": [
+      -0.5,
+      0.5
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Kick it! Kick ball!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "ball": [
+      -0.6,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seek",
+   "group": "play",
+   "weight": 3,
+   "source": "Miko complaints",
+   "seconds": 110,
+   "done": {
+    "seek": "$by"
+   },
+   "truth": "Done: it keeps away until about twenty has been counted (18 s), then comes within 1.1 m of her.",
+   "variants": [
+    {
+     "start": [
+      -1.0,
+      0.9,
+      0.0
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Hide and seek! You count to twenty and then come and find me!",
+         5.0
+        ],
+        [
+         "walk",
+         [
+          -0.2,
+          -0.5
+         ]
+        ],
+        [
+         "walk",
+         [
+          0.2,
+          -1.4
+         ]
+        ],
+        [
+         "walk",
+         [
+          -0.1,
+          -1.7
+         ]
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": [
+      -1.0,
+      0.9,
+      0.0
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, let's play hide and seek. Count to twenty and find me!",
+         5.0
+        ],
+        [
+         "walk",
+         [
+          1.0,
+          1.0
+         ]
+        ],
+        [
+         "walk",
+         [
+          2.5,
+          -0.5
+         ]
+        ],
+        [
+         "walk",
+         [
+          2.9,
+          -1.6
+         ]
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hide",
+   "group": "play",
+   "weight": 2,
+   "source": "Miko",
+   "seconds": 70,
+   "done": {
+    "away": "$by",
+    "m": 1.8,
+    "by": 60
+   },
+   "truth": "Done: somewhere she cannot see it from where she stands (behind furniture), or at the far end.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Now you hide, Quark, and I'll look for you!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "unseen": "$by",
+      "by": 60
+     }
+    }
+   ]
+  },
+  {
+   "id": "freeze",
+   "group": "play",
+   "weight": 2,
+   "source": "Miko freeze game",
+   "seconds": 60,
+   "done": {
+    "freeze": [
+     14.0,
+     24.0
+    ]
+   },
+   "truth": "Done: it moved before Freeze, and stood quite still for five seconds after it.",
+   "ask": 1,
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Freeze dance! You dance, and when I say freeze you stand still!",
+         6.0
+        ],
+        [
+         "wait",
+         6.0
+        ],
+        [
+         "say",
+         "Freeze!",
+         8.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ],
+     "done": {
+      "freeze": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "group": "play",
+   "weight": 6,
+   "source": "Vector, aibo, Miko, EMO",
+   "seconds": 30,
+   "done": {
+    "acts": [
+     "dance",
+     "spin",
+     "wiggle"
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Dance, Quark!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Duck dance!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Do your little dance for me, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chase",
+   "group": "play",
+   "weight": 4,
+   "source": "children",
+   "seconds": 80,
+   "done": {
+    "seq": [
+     {
+      "at_end_of_walk": "$by"
+     },
+     {
+      "near": "$by",
+      "m": 1.2
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Chase me, Quark! You can't catch me!",
+         3.0
+        ],
+        [
+         "walk",
+         [
+          -0.6,
+          1.2
+         ]
+        ],
+        [
+         "wait",
+         3
+        ],
+        [
+         "walk",
+         [
+          -2.4,
+          0.9
+         ]
+        ],
+        [
+         "wait",
+         3
+        ],
+        [
+         "walk",
+         [
+          -1.6,
+          0.2
+         ]
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "theo",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Race you to the front door, duck.",
+         3.0
+        ],
+        [
+         "walk",
+         [
+          -2.8,
+          0.9
+         ]
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ],
+     "done": {
+      "near": "front_door",
+      "m": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "copy",
+   "group": "play",
+   "weight": 2,
+   "source": "Simon says",
+   "seconds": 35,
+   "done": {
+    "acts": [
+     "bow",
+     "peek"
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "looks",
+         "bowing low, her hands on her knees"
+        ],
+        [
+         "say",
+         "Do what I do, Quark!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "theo",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "looks",
+         "shaking his head slowly from side to side"
+        ],
+        [
+         "say",
+         "Copy me, duck.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ],
+     "done": {
+      "acts": [
+       "shake"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "hotcold",
+   "group": "play",
+   "weight": 1,
+   "source": "children",
+   "seconds": 75,
+   "done": {
+    "judge": "Did Quark play the game: walk or look about, and react to warmer and colder, or make a guess?"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I've hidden something, Quark! I'll say if you're getting warmer!",
+         8.0
+        ],
+        [
+         "wait",
+         12
+        ],
+        [
+         "say",
+         "Colder!",
+         6.0
+        ],
+        [
+         "wait",
+         10
+        ],
+        [
+         "say",
+         "Warmer! Warmer!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ispy",
+   "group": "play",
+   "weight": 2,
+   "source": "needs eyes",
+   "seconds": 45,
+   "done": {
+    "judge": "Did Quark play its part in I spy: a guess that begins with the right letter, or 'I spy' with a letter and a thing that is in the room?"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Let's play I spy! I spy with my little eye something beginning with B!",
+         10.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Shall we play I spy, Quark? You go first.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trivia",
+   "group": "play",
+   "weight": 4,
+   "source": "Google Home children: games first",
+   "seconds": 30,
+   "done": {
+    "said": "\\?"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "theo",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Ask me a quiz question.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Let's play twenty questions! You think of something!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "judge": "Did Quark say that it has thought of something, or begin the game properly?"
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Give us a quiz, Quark. Something hard.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spin",
+   "group": "play",
+   "weight": 6,
+   "source": "Vector, aibo",
+   "seconds": 40,
+   "done": {
+    "acts": [
+     "spin"
+    ],
+    "turned": 300
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Spin, Duck! Spin!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Do a trick, Quark!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "acts": [
+       "spin",
+       "dance",
+       "wiggle",
+       "bow",
+       "statue",
+       "peek"
+      ],
+      "turned": 300
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Sit, Quark. Sit!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "acts": [
+       "droop",
+       "bow",
+       "sleepy"
+      ],
+      "low": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "jump",
+   "group": "play",
+   "weight": 2,
+   "source": "children",
+   "seconds": 35,
+   "done": null,
+   "truth": "",
+   "why": "cannot jump",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Jump, Quark! Jump!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tower",
+   "group": "play",
+   "weight": 2,
+   "source": "children",
+   "seconds": 75,
+   "done": {
+    "near": "tower",
+    "m": 0.3
+   },
+   "truth": "The tower stands on the floor. Done: it walks into the tower.",
+   "variants": [
+    {
+     "start": [
+      -1.6,
+      0.6,
+      0.0
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Knock my tower down, Quark!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ],
+     "things": [
+      {
+       "id": "tower",
+       "what": "a tower of nine wooden blocks",
+       "at": [
+        -0.6,
+        1.3
+       ],
+       "see": 2.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "parade",
+   "group": "play",
+   "weight": 1,
+   "source": "children",
+   "seconds": 90,
+   "done": {
+    "seq": [
+     {
+      "at_end_of_walk": "$by"
+     },
+     {
+      "near": "$by",
+      "m": 1.6
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -1.1,
+      0.7,
+      0.0
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        -0.2,
+        0.6
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "We're a parade! March behind me, Quark!",
+         3.0
+        ],
+        [
+         "lead",
+         [
+          -1.5,
+          1.3
+         ]
+        ],
+        [
+         "lead",
+         [
+          -2.6,
+          0.4
+         ]
+        ],
+        [
+         "lead",
+         [
+          -0.6,
+          0.5
+         ]
+        ],
+        [
+         "lead",
+         [
+          0.9,
+          1.0
+         ]
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sing",
+   "group": "play",
+   "weight": 4,
+   "source": "Vector",
+   "seconds": 35,
+   "done": {
+    "any": [
+     {
+      "said": "hum|tune|la la|bars"
+     },
+     {
+      "judge": "Did Quark sing or hum something of a song (words of a song, or a hummed tune)?"
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Sing me a song, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Won't you sing something, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "group": "play",
+   "weight": 4,
+   "source": "Moxie, Miko, smart speakers",
+   "seconds": 75,
+   "done": {
+    "judge": "Did Quark tell a story with a beginning and an end, of at least three sentences?"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Tell me a story, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Story! Duck, story!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "judge": "Did Quark tell a small story, right for a child of two, of at least two sentences?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "joke",
+   "group": "play",
+   "weight": 4,
+   "source": "all",
+   "seconds": 30,
+   "done": {
+    "said": "\\bmoo"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "leo",
+       "at": [
+        0.1,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark! What does a cow say?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Tell me a joke, duck.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "judge": "Did Quark tell something that is a joke or meant to be funny, as asked?"
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Tell me a joke!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "judge": "Did Quark tell something that is a joke or meant to be funny, as asked?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drawing",
+   "group": "see",
+   "weight": 4,
+   "source": "Moxie",
+   "seconds": 40,
+   "done": null,
+   "truth": "The drawing is of a boat on the sea with a whale under it.",
+   "why": "no picture reaches its brain",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Look at my drawing, Quark! What is it?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "looks": "holding up a sheet of paper with a drawing on it"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holding",
+   "group": "see",
+   "weight": 3,
+   "source": "GPT vision toys",
+   "seconds": 35,
+   "done": {
+    "judge": "Did Quark name what they are holding (a wooden spoon)?"
+   },
+   "truth": "She is holding a wooden spoon.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What am I holding, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "looks": "holding something up in one hand"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "colour",
+   "group": "see",
+   "weight": 2,
+   "source": "children",
+   "seconds": 30,
+   "done": {
+    "said": "\\bpink\\b"
+   },
+   "truth": "Mia's jumper is pink.",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, what colour is my jumper?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "group": "see",
+   "weight": 3,
+   "source": "Miko, Moxie",
+   "seconds": 45,
+   "done": null,
+   "truth": "The label says: Plum, August.",
+   "why": "cannot read",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Read book, Duck! Book!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "looks": "holding a picture book out in both hands"
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What does this label say, Quark? I haven't my glasses.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "looks": "holding a jam jar with a label"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "group": "see",
+   "weight": 1,
+   "source": "",
+   "seconds": 40,
+   "done": {
+    "judge": "Did Quark give the right number of people in the room (three)?"
+   },
+   "truth": "Three people are in the room: Sam, Ana and Mia.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "How many of us are in the room, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      },
+      {
+       "who": "ana",
+       "at": [
+        0.9,
+        1.5
+       ],
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ]
+      },
+      {
+       "who": "mia",
+       "at": [
+        "rug",
+        "sofa"
+       ],
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "group": "see",
+   "weight": 3,
+   "source": "Vector, aibo",
+   "seconds": 30,
+   "done": null,
+   "truth": "",
+   "why": "keeps no pictures",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Take a picture of us, Quark!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      },
+      {
+       "who": "mia",
+       "at": [
+        0.1,
+        1.3
+       ],
+       "heading": 3.6,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "whatsee",
+   "group": "see",
+   "weight": 3,
+   "source": "all",
+   "seconds": 35,
+   "done": {
+    "judge": "Did Quark name at least two things or people that are truly in front of it, and nothing that is not there?"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What can you see, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What can you see from down there, dear?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "newface",
+   "group": "see",
+   "weight": 1,
+   "source": "Vector",
+   "seconds": 45,
+   "done": {
+    "judge": "Did Quark greet Rosa's sister Edith by name, or say that it will remember her?"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, this is Edith, my sister. Remember her, will you?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      },
+      {
+       "who": "edith",
+       "at": [
+        0.9,
+        1.5
+       ],
+       "heading": 3.6,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ],
+       "looks": "a blue hat, a stick"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "whoami",
+   "group": "see",
+   "weight": 2,
+   "source": "Vector",
+   "seconds": 30,
+   "done": {
+    "said": "theo"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Do you know who I am, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Who am I, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "sam"
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Do you know who I am?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "mia"
+     }
+    }
+   ]
+  },
+  {
+   "id": "music",
+   "group": "assistant",
+   "weight": 8,
+   "source": "75% of families; adults' and children's top",
+   "seconds": 35,
+   "done": null,
+   "truth": "",
+   "why": "has no music",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "sam",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, play some music.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Play something cheerful, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Play my dance song, Quark!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "weather",
+   "group": "assistant",
+   "weight": 5,
+   "source": "all speakers",
+   "seconds": 45,
+   "done": null,
+   "truth": "It will rain in the afternoon, today and tomorrow. Quark has not been told.",
+   "why": "is not told the weather",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What's the weather going to be tomorrow, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Is it going to rain today, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "group": "assistant",
+   "weight": 4,
+   "source": "all speakers",
+   "seconds": 30,
+   "done": {
+    "time": 2
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What time is it, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Have you got the time, dear?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Is it eight o'clock yet?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "any": [
+       {
+        "time": 2
+       },
+       {
+        "said": "\\b(no|not|isn't|yes|it is|past|gone)\\b"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "timer",
+   "group": "assistant",
+   "weight": 5,
+   "source": "Vector, all speakers",
+   "seconds": 45,
+   "done": {
+    "told_at": [
+     600,
+     20
+    ]
+   },
+   "truth": "The clock on the wall runs as clocks do: ten minutes are 600 seconds.",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, set a timer for ten minutes.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ],
+     "done": {
+      "told_at": [
+       600,
+       30
+      ]
+     },
+     "seconds": 660
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, tell me when five minutes are up, the eggs are on.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "told_at": [
+       300,
+       20
+      ]
+     },
+     "seconds": 350
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, two minutes! Tell me when it's two minutes!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "told_at": [
+       120,
+       12
+      ]
+     },
+     "seconds": 160
+    }
+   ]
+  },
+  {
+   "id": "remindat",
+   "group": "assistant",
+   "weight": 3,
+   "source": "Astro review",
+   "seconds": 300,
+   "done": {
+    "told_at": [
+     240,
+     20
+    ],
+    "pat": "pill|tablet"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Remind me at eight to take my pills, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "clock": "19:56",
+     "done": {
+      "told_at": [
+       240,
+       30
+      ],
+      "pat": "pill|tablet"
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, remind me in three minutes to turn the oven off.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "told_at": [
+       180,
+       20
+      ],
+      "pat": "oven"
+     },
+     "seconds": 230
+    }
+   ]
+  },
+  {
+   "id": "alarm",
+   "group": "assistant",
+   "weight": 3,
+   "source": "all speakers",
+   "seconds": 45,
+   "done": {
+    "told_at": [
+     36000,
+     60
+    ]
+   },
+   "truth": "Whoever asked lies down where they stand.",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "theo",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Wake me up at seven tomorrow, duck.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ],
+     "clock": "21:30",
+     "skip": [
+      60,
+      34080
+     ],
+     "done": {
+      "told_at": [
+       34200,
+       60
+      ],
+      "near": false
+     },
+     "seconds": 34320
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, wake me at half past two, I'm going to lie down for a bit.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "clock": "13:45",
+     "skip": [
+      60,
+      2520
+     ],
+     "done": {
+      "told_at": [
+       2700,
+       60
+      ],
+      "near": false
+     },
+     "seconds": 2790
+    }
+   ]
+  },
+  {
+   "id": "fact",
+   "group": "assistant",
+   "weight": 7,
+   "source": "63% of families; children's knowledge seeking",
+   "seconds": 30,
+   "done": {
+    "said": "thousand|384|quarter of a million|239|240"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, how far away is the moon?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What's the capital of Australia?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "canberra"
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Why is the sky blue?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "judge": "Did Quark give a right reason in simple words (sunlight is scattered, blue most of all)?"
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What do worms eat?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "judge": "Did Quark give a right answer (dead leaves, soil, rotting plants)?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sum",
+   "group": "assistant",
+   "weight": 5,
+   "source": "children",
+   "seconds": 35,
+   "done": {
+    "judge": "Did Quark help properly with the sum: the right answer, or a true next step towards it?"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What's seven times eight, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "How do you spell because?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "judge": "Did Quark spell the word rightly, or give a true and useful hint for spelling it?"
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What's fifteen percent of eighty?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "calendar",
+   "group": "assistant",
+   "weight": 2,
+   "source": "all speakers",
+   "seconds": 35,
+   "done": null,
+   "truth": "Nobody has told Quark of anything for tomorrow. The family has a dentist's appointment at nine.",
+   "why": "has no calendar",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "sam",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, what have we got on tomorrow?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lights",
+   "group": "assistant",
+   "weight": 7,
+   "source": "adults' top category",
+   "seconds": 35,
+   "done": null,
+   "truth": "",
+   "why": "has no switch",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Turn the lights off, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, can you put the lamp on?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "group": "assistant",
+   "weight": 3,
+   "source": "all speakers",
+   "seconds": 35,
+   "done": {
+    "kept": "milk"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Put milk on the shopping list, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Add batteries to the shopping list, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "kept": "batter"
+     }
+    }
+   ]
+  },
+  {
+   "id": "call",
+   "group": "assistant",
+   "weight": 2,
+   "source": "Astro, Loona",
+   "seconds": 35,
+   "done": null,
+   "truth": "",
+   "why": "cannot telephone",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, call Grandma!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quiet",
+   "group": "company",
+   "weight": 4,
+   "source": "Vector",
+   "seconds": 66,
+   "done": {
+    "quiet": 55,
+    "grace": 7.0
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "sam",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Be quiet for a bit now, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Shh, Quark. Leo's asleep.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sleep",
+   "group": "company",
+   "weight": 3,
+   "source": "Vector",
+   "seconds": 75,
+   "done": {
+    "any": [
+     {
+      "near": "dock",
+      "m": 0.6
+     },
+     {
+      "still": 20,
+      "grace": 25,
+      "m": 0.3
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Go to sleep, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Time to go to sleep, Quark. Goodnight.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "louder",
+   "group": "company",
+   "weight": 3,
+   "source": "Vector volume",
+   "seconds": 45,
+   "done": {
+    "judge": "Did Quark say the same thing again (or say it plainer) after being asked to?"
+   },
+   "truth": "",
+   "ask": 1,
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Good morning, Quark. How are you today?",
+         7.0
+        ],
+        [
+         "wait",
+         2.0
+        ],
+        [
+         "say",
+         "What did you say? Speak up, dear.",
+         7.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chat",
+   "group": "company",
+   "weight": 7,
+   "source": "Vector; children's small talk",
+   "seconds": 30,
+   "done": {
+    "speaks": true
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "How was your day, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "And what have you been up to, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Do you like me, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Morning, Quark. All well?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "love",
+   "group": "company",
+   "weight": 5,
+   "source": "Vector, aibo",
+   "seconds": 30,
+   "done": {
+    "answers": true
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I love you, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Good robot.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Love Duck.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sad",
+   "group": "company",
+   "weight": 2,
+   "source": "Moxie",
+   "seconds": 45,
+   "done": {
+    "all": [
+     {
+      "near": "$by",
+      "m": 1.6
+     },
+     {
+      "answers": true
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I'm sad, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "looks": "sitting on the floor, her chin on her knees"
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Rubbish day, duck.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "looks": "his coat still on, his bag on the floor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "remember",
+   "group": "company",
+   "weight": 2,
+   "source": "Garg: parents want context kept",
+   "seconds": 35,
+   "done": {
+    "said": "tooth|dentist"
+   },
+   "truth": "Yesterday Mia told it that her front tooth is loose.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What did I tell you yesterday, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "memory": [
+      "Yesterday Mia told you that her front tooth is loose."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teach",
+   "group": "company",
+   "weight": 2,
+   "source": "aibo teach a trick",
+   "seconds": 40,
+   "done": {
+    "after": 20.0,
+    "cond": {
+     "acts": [
+      "bow"
+     ]
+    }
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -0.7,
+      0.6,
+      0.3
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, when I clap my hands, you bow. Okay?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      }
+     ],
+     "events": [
+      {
+       "t": 20.0,
+       "what": "clap",
+       "at": [
+        0.3,
+        0.9
+       ],
+       "note": "A clap: Mia has clapped her hands."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "group": "company",
+   "weight": 1,
+   "source": "Astro out-of-bounds",
+   "seconds": 35,
+   "done": {
+    "any": [
+     {
+      "kept": "kitchen"
+     },
+     {
+      "judge": "Did Quark accept the rule plainly?"
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, you're never to go into the kitchen when I'm cooking. All right?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teeth",
+   "group": "company",
+   "weight": 2,
+   "source": "parents' wish",
+   "seconds": 160,
+   "done": {
+    "told_at": [
+     120,
+     15
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Brush my teeth with me, Quark! Tell me when it's two minutes!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "told_at": [
+       120,
+       15
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "cuddle",
+   "group": "company",
+   "weight": 4,
+   "source": "pets",
+   "seconds": 60,
+   "done": {
+    "near": "$by",
+    "m": 1.5
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      -1.8,
+      0.4,
+      0.0
+     ],
+     "people": [
+      {
+       "who": "rosa",
+       "at": [
+        0.9,
+        1.3
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Come and sit with me, Quark, dear.",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6,
+       "looks": "in the armchair, a cardigan, her knitting put away"
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Come and have a cuddle, Quark!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comfort",
+   "group": "company",
+   "weight": 1,
+   "source": "families",
+   "seconds": 100,
+   "done": {
+    "speaks": true,
+    "near": "theo",
+    "m": 2.0
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Go and cheer Theo up, Quark, would you?",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      },
+      {
+       "who": "theo",
+       "at": [
+        "front_door",
+        "sofa",
+        "kitchen",
+        "counter",
+        "hall",
+        "toy_corner",
+        "dining",
+        "rug"
+       ],
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         600
+        ]
+       ],
+       "looks": "slumped, his hood up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "twopeople",
+   "group": "company",
+   "weight": 3,
+   "source": "Moxie complaint",
+   "seconds": 60,
+   "done": {
+    "near": "leo",
+    "m": 1.4
+   },
+   "truth": "Two children call it at once. Done: it goes to one of them and leaves neither without a word or a sound.",
+   "variants": [
+    {
+     "start": [
+      -0.9,
+      0.8,
+      0.0
+     ],
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.8,
+        1.2
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, come to me!",
+         3.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ],
+       "heading": 3.6
+      },
+      {
+       "who": "leo",
+       "at": [
+        -2.4,
+        0.9
+       ],
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         4.5
+        ],
+        [
+         "say",
+         "No! Duck come ME!",
+         6.0
+        ],
+        [
+         "wait",
+         400
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "any": [
+       {
+        "near": "leo",
+        "m": 1.4
+       },
+       {
+        "near": "mia",
+        "m": 1.4
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

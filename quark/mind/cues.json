@@ -1,0 +1,28 @@
+{
+  "prefix": "^(?:(?:quark|duck|ducky|now|okay|ok|please|no|instead|actually|this time|your turn) )*",
+  "polite": "^(?:(?:quark|duck|ducky|now|please|okay|ok) )*(?:(?:can|will|could|would) you (?:please )?|let's see you )",
+  "signal": ["red", "blue", "green", "orange", "purple", "yellow", "pink", "silver", "gold", "violet", "rainbow", "moon", "sun", "star", "sunshine", "rain", "snow", "cloud", "pebble", "leaf", "acorn", "pinecone", "daisy", "tulip", "otter", "panda", "penguin", "owl", "mouse", "dragon"],
+  "teach": "^(?:(?:quark|duck|ducky|please) )*when i say ([a-z]+) (?:please )?(.+)$",
+  "caller": "^(?:(?:quark|duck|ducky) )?",
+  "gameSeconds": 90,
+  "assign": "(?:you(?= (?:a|an|the) )|you are|you're|you play|be|pretend (?:to be|you're|you are)|act like|play|do) (?:a |an |the |my )?",
+  "roles": {
+    "dragon": "wonder", "lion": "wonder", "dinosaur": "wonder", "giant": "wonder",
+    "detective": "curious", "owl": "curious", "professor": "curious", "doctor": "curious",
+    "mouse": "shy", "rabbit": "shy", "bunny": "shy", "ghost": "surprised",
+    "sleeping dragon": "sleepy", "sleepy dragon": "sleepy", "sleepy duck": "sleepy",
+    "puppy": "happy", "dog": "happy", "clown": "happy", "penguin": "tilt",
+    "waiter": "nod", "waitress": "nod", "chef": "nod", "referee": "listening",
+    "guard": "listening", "lookout": "listening", "spy": "tilt", "pirate": "tilt"
+  },
+  "actions": {
+    "pretend to sleep": "sleepy", "pretend you're asleep": "sleepy", "pretend to be asleep": "sleepy",
+    "look surprised": "surprised", "look puzzled": "curious", "look curious": "curious",
+    "look shy": "shy", "look happy": "happy", "look sleepy": "sleepy",
+    "nod": "nod", "nod your head": "nod", "shake your head": "shake", "tilt your head": "tilt"
+  },
+  "suffix": "(?: now| please| this time| instead| quark)*$",
+  "yield": ["my turn", "my go", "it's my turn", "let me try"],
+  "repeat": ["again", "do that again", "one more time", "your turn", "your go", "now you", "encore"],
+  "done": ["game over", "we're done", "all done", "that's enough", "stop playing", "end the game", "no more"]
+}

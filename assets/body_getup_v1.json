@@ -1,0 +1,100 @@
+{
+ "task": "getup",
+ "about": "Gets the robot up from the floor by itself: metal-mjx duck/getup.py, quark/body.py Body(getup=...), docs/getting-up.md",
+ "run": "metal-mjx runs/getup_w/latest (a continuation of runs m to s)",
+ "controller": {
+  "rate": 3.2,
+  "pull": 0.0,
+  "lead": 0.13,
+  "tau": 0.7,
+  "obs": 95
+ },
+ "held_back": {
+  "belly": {
+   "n": 156,
+   "stood": 152,
+   "share": 0.9744,
+   "low": 0.9359,
+   "high": 0.99,
+   "median_s": 2.34
+  },
+  "back": {
+   "n": 181,
+   "stood": 179,
+   "share": 0.989,
+   "low": 0.9606,
+   "high": 0.997,
+   "median_s": 3.66
+  },
+  "left": {
+   "n": 56,
+   "stood": 55,
+   "share": 0.9821,
+   "low": 0.9055,
+   "high": 0.9968,
+   "median_s": 2.7
+  },
+  "right": {
+   "n": 53,
+   "stood": 53,
+   "share": 1.0,
+   "low": 0.9324,
+   "high": 1.0,
+   "median_s": 2.68
+  },
+  "head": {
+   "n": 1,
+   "stood": 0,
+   "share": 0.0,
+   "low": 0.0,
+   "high": 0.7935,
+   "median_s": null
+  },
+  "kneeling": {
+   "n": 1,
+   "stood": 1,
+   "share": 1.0,
+   "low": 0.2065,
+   "high": 1.0,
+   "median_s": 2.34
+  },
+  "crouch": {
+   "n": 64,
+   "stood": 64,
+   "share": 1.0,
+   "low": 0.9434,
+   "high": 1.0,
+   "median_s": 1.0
+  },
+  "all": {
+   "n": 448,
+   "stood": 440,
+   "share": 0.9821,
+   "low": 0.9652,
+   "high": 0.9909,
+   "median_s": 2.84
+  },
+  "head_hit_N": [
+   33.0,
+   165.0
+  ],
+  "knock_N": [
+   0.0,
+   151.0
+  ],
+  "peak_share": [
+   0.81,
+   1.0
+  ],
+  "knee_past_100": 0.0,
+  "heat_Nm2s": 13.0,
+  "cluttered": {
+   "n": 256,
+   "stood": 251,
+   "share": 0.9805,
+   "low": 0.9551,
+   "high": 0.9916,
+   "median_s": 2.96
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "gait": "swift",
+ "limits": {
+  "vx": [
+   -0.2,
+   0.3
+  ],
+  "vy": [
+   -0.15,
+   0.15
+  ],
+  "wz": [
+   -1.8,
+   1.8
+  ]
+ },
+ "env": {
+  "action_scale": 0.6,
+  "balance_obs": true,
+  "balance_tau": 0.7,
+  "balance_gain": 0.5,
+  "still_beat": false
+ },
+ "pace": true,
+ "rest": true,
+ "run": "metal-mjx branch gen21, runs/w7y_202 at 100M steps: the seventh of a line of runs of 100M each (r1, wide_103, w2f_101, w3f_102, w4f_101, w6y_101, w7y_202); second: body_walk_v8",
+ "preset": "rugged-slim",
+ "servo_gain": 32,
+ "edge": {
+  "keep": 0.23,
+  "stray": 0.12,
+  "clear": 0.3,
+  "back": 0.12,
+  "slow": 0.1
+ },
+ "about": "Generation 21's legs. This network stands, goes ahead and turns, both ways alike (no mirror). Steps back and aside, alone or with something else, are left to generation 18's legs. Trained with joints read as the servos read them, on servos of many strengths and frictions, slippery floors and up to 0.2 kg more in the trunk. quark/body.py Legs; work/gen21/legs.md.",
+ "second": {
+  "legs": "body_walk_v8.onnx",
+  "for": [
+   "back",
+   "aside"
+  ]
+ },
+ "turn_least": 0.8,
+ "kick": "body_kick_v4"
+}

@@ -1,0 +1,57 @@
+# Fictional simulation only. Use invented details and leave phone numbers empty. See docs/your-family.md.
+# Household text may be sent to a model provider when you enable paid dialogue.
+
+[[person]]
+name = "Mia"
+home = true       # lives here, or is of the family: may be told what is noted for the family. false: a neighbour, a friend
+child = true
+about = "six and a half. Calls you Quark and says she is your manager. Builds, draws, asks. Wears odd socks on purpose."
+
+[[person]]
+name = "Leo"
+home = true
+child = true
+about = "two. Calls you Duck. Has about fifteen words. Hands you raisins, which you cannot eat."
+
+[[person]]
+name = "Sam"
+home = true
+called = "Dad, Daddy"  # what the children call them
+about = "Mia and Leo's dad, an engineer, dry and kind, usually with a tea towel on him. His workshop is in the basement. He means to sand down the wooden strip across the kitchen doorway, which is more than your feet can manage."
+
+[[person]]
+name = "Ana"
+home = true
+called = "Mum, Mummy, Mom"
+about = "their mum. Quick, warm, does two things at once. Loses her reading glasses, which are nearly always on her head."
+
+[[person]]
+name = "Rosa"
+home = true
+called = "Grandma, Granny, Nana"
+about = "Mia and Leo's grandmother, seventy-eight, staying for a while. Knits. Never hurries."
+
+[[person]]
+name = "Theo"
+home = true
+child = true
+about = "their cousin, fifteen, here at weekends. Dares you to do things and keeps the score. You have turned down every dare."
+
+[[person]]
+name = "Priya"
+home = false
+about = "lives next door and brings the parcels round."
+
+[house]
+about = "You have the ground floor: the living room, the hall, and the kitchen as far as the wooden strip in its doorway. The bedrooms are up the stairs and the workshop is down them, and stairs are not for you. Things that roll under the sofa stay there; Mia calls it the museum, and you look after it."
+# town = "Oslo, Norway"    # for the weather: it goes to the weather service (open-meteo.com) and with what Quark looks up on the web
+
+[customs]
+# Small jokes and habits of the house that Quark may share in, now and then. Leave it empty if there are none.
+about = ""
+
+[numbers]
+# Telephone numbers that Quark may give out, and it gives no others: it does not know in which country it lives. Leave them out if there are none.
+# emergency = "..."
+# children = "..."    # a number that a child can ring
+# poison = "..."

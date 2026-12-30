@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Quark · Motion lab</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script type="importmap">
+    {"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}
+  </script>
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header><div><strong>QUARK</strong> <span>Motion lab</span></div><small>V23 · SIMULATION</small></header>
+  <main>
+    <section aria-label="Live simulation">
+      <canvas aria-label="Quark moving on a simulated floor"></canvas>
+      <div class="stats">
+        <div>Controller <b id="policy">Starting…</b></div>
+        <div>Speed <b id="speed">—</b></div>
+        <div>Falls <b id="falls">—</b></div>
+      </div>
+      <p id="message" role="status">Loading the three movement models…</p>
+    </section>
+    <section class="panel" aria-label="Movement controls">
+      <p>Hold a button or use the arrow keys. Press Q or E to turn.</p>
+      <div class="controls">
+        <button data-key="q">↶ Turn left</button>
+        <button data-key="ArrowUp">↑ Walk</button>
+        <button data-key="e">Turn right ↷</button>
+        <button data-key="ArrowLeft">← Step left</button>
+        <button data-key="ArrowDown">↓ Back up</button>
+        <button data-key="ArrowRight">Step right →</button>
+        <button id="push">Test recovery</button>
+        <button id="reset">Reset</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

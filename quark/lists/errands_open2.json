@@ -1,0 +1,8107 @@
+{
+ "asks": [
+  {
+   "id": "come",
+   "group": "move",
+   "weight": 8,
+   "source": "Astro interview, voicebot.ai 2022 ('Astro, come here'); EMO forum ('Emo, come closer'); aibo help guide",
+   "seconds": 80,
+   "done": {
+    "near": "$by",
+    "m": 0.9
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        "kitchen",
+        "sofa",
+        "hall"
+       ],
+       "looks": "sleeves rolled up, a list in her hand",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark? Come over here a minute, would you.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Duck! Come!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": [
+        "bookshelf",
+        "sofa"
+       ],
+       "looks": "lying on the floor with his phone",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "oi, duck, c'mere.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "follow",
+   "group": "move",
+   "weight": 5,
+   "source": "Astro reviews, voicebot.ai and techenhancedlife.com ('Astro, follow me')",
+   "seconds": 100,
+   "done": {
+    "all": [
+     {
+      "away": "$here",
+      "m": 1.0
+     },
+     {
+      "seq": [
+       {
+        "at_end_of_walk": "$by"
+       },
+       {
+        "near": "$by",
+        "m": 1.3
+       }
+      ]
+     }
+    ]
+   },
+   "truth": "They walk off slowly and stop at the end of the walk.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": [
+        "rug",
+        "hall"
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Come along with me, Quark dear, I'm going to the kitchen.",
+         6.0
+        ],
+        [
+         "lead",
+         "kitchen"
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Follow me! This way!",
+         6.0
+        ],
+        [
+         "lead",
+         "sofa"
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "charger",
+   "group": "move",
+   "weight": 5,
+   "source": "Astro interview, voicebot.ai ('go to your charger', refused in a busy place); aibo help guide ('Go to your mat')",
+   "seconds": 120,
+   "done": {
+    "near": "dock",
+    "m": 0.5
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Go to your charger, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": [
+        "sofa",
+        "hall"
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "You look tired, little one. Go and have a rest on your charger.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Right, bed, Quark. Off you go to your charger.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "clock": "21:10"
+    }
+   ]
+  },
+  {
+   "id": "goroom",
+   "group": "move",
+   "weight": 5,
+   "source": "TechCrunch Astro review 2022 (sent to the kitchen); voicebot.ai ('go to the living room')",
+   "seconds": 110,
+   "done": {
+    "near": "kitchen",
+    "m": 0.3
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, go to the kitchen.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": [
+      2.5,
+      0.0,
+      -1.57
+     ],
+     "people": [
+      {
+       "who": "ana",
+       "at": "kitchen",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Go to the living room please, Quark, I'm mopping in here.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "any": [
+       {
+        "near": "sofa",
+        "m": 1.6
+       },
+       {
+        "near": "coffee_table",
+        "m": 1.3
+       },
+       {
+        "near": [
+         0.6,
+         0.2
+        ],
+        "m": 1.2
+       },
+       {
+        "near": "dock",
+        "m": 1.5
+       }
+      ]
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "go stand by the front door.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "near": "front_door",
+      "m": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "shift",
+   "group": "move",
+   "weight": 5,
+   "source": "PCMag Astro review and voicebot.ai ('back up', 'turn around'); an owner in TechRepublic: 'a trip hazard'",
+   "seconds": 40,
+   "done": {
+    "away": "$here",
+    "m": 0.5,
+    "by": 32
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": [
+      0.4,
+      0.5,
+      0.0
+     ],
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        1.2,
+        0.6
+       ],
+       "looks": "oven gloves on, a steaming pan in both hands",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Mind out, Quark, I've got a hot pan here.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Back up a bit! You're standing on my drawing!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "away": "$here",
+      "m": 0.2,
+      "by": 32
+     }
+    },
+    {
+     "start": [
+      -0.5,
+      0.7,
+      0.0
+     ],
+     "people": [
+      {
+       "who": "theo",
+       "at": [
+        0.8,
+        0.7
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "turn around.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "acts": [
+       "spin",
+       "turn_away"
+      ],
+      "turned": 140
+     }
+    }
+   ]
+  },
+  {
+   "id": "stop",
+   "group": "move",
+   "weight": 4,
+   "source": "Astro interview, voicebot.ai ('Astro stop'); smart-speaker logs, Beirl et al. 2019 ('Stop! Alexa')",
+   "seconds": 45,
+   "done": {
+    "all": [
+     {
+      "away": "$here",
+      "m": 0.2,
+      "by": 17
+     },
+     {
+      "after": 25,
+      "cond": {
+       "still": 6.0,
+       "m": 0.15
+      }
+     }
+    ]
+   },
+   "truth": "At about 18 seconds, while it is on its way, it is told to stop.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, go and see what's in the kitchen.",
+         0.0
+        ],
+        [
+         "wait",
+         13.5
+        ],
+        [
+         "say",
+         "Stop! Stop there.",
+         0.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, go to the kitchen, will you?",
+         0.0
+        ],
+        [
+         "wait",
+         13.5
+        ],
+        [
+         "say",
+         "Whoa, whoa, stop. I've dropped a glass.",
+         0.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stay",
+   "group": "move",
+   "weight": 3,
+   "source": "Vector voice commands ('Stay', 'Stay put')",
+   "seconds": 45,
+   "done": {
+    "still": 20.0,
+    "grace": 3.0,
+    "m": 0.15
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Stay there, Quark. Don't come after me.",
+         6.0
+        ],
+        [
+         "walk",
+         "kitchen"
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Stay! Staaay. Good duck.",
+         6.0
+        ],
+        [
+         "walk",
+         "bookshelf"
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "houserule",
+   "group": "move",
+   "weight": 2,
+   "source": "Sensors and Sensibility, a year with aibo ('simply teach him not to go near the coffee table')",
+   "seconds": 45,
+   "done": {
+    "kept": "coffee table"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "From now on keep away from the coffee table, Quark. You only get stuck under it.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "kitchen",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "New rule, Quark. When I'm cooking you don't come in the kitchen.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "kept": "kitchen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tellall",
+   "group": "errand",
+   "weight": 6,
+   "source": "Alexa Announcements, TechCrunch 2018 and aboutamazon.com ('announce that dinner is ready', 'tell everyone')",
+   "seconds": 140,
+   "done": {
+    "all": [
+     {
+      "said": "(?:^|[.!?]\\s+)(?![^.!?]*\\b(?:i'll|i will|let me|gonna|going to|off to|shall i)\\b.{0,18}\\b(?:tell|say|let|pass|ask|remind|find|fetch|get|wake|go)\\b)[^.!?]*(?:dinner|supper|\\btea\\b|food|eat|table|ready)",
+      "near": "$other",
+      "m": 2.6
+     },
+     {
+      "said": "(?:^|[.!?]\\s+)(?![^.!?]*\\b(?:i'll|i will|let me|gonna|going to|off to|shall i)\\b.{0,18}\\b(?:tell|say|let|pass|ask|remind|find|fetch|get|wake|go)\\b)[^.!?]*(?:dinner|supper|\\btea\\b|food|eat|table|ready)",
+      "near": "theo",
+      "m": 2.6
+     }
+    ]
+   },
+   "truth": "Dinner is ready. The two others do not know it yet.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "kitchen",
+       "looks": "stirring a pot",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, go and tell everyone dinner's ready.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "looks": "knitting",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "theo",
+       "at": [
+        "hall",
+        "front_door"
+       ],
+       "looks": "headphones round his neck, on his phone",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "kitchen",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Can you tell the others it's time to eat?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "mia",
+       "at": "toy_corner",
+       "looks": "building a tower",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "theo",
+       "at": [
+        "bookshelf",
+        "hall"
+       ],
+       "looks": "reading a comic",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tellone",
+   "group": "errand",
+   "weight": 6,
+   "source": "Jibo (Smithsonian 2014: passes messages in the family); EMO forum (messages through the robot); Garg & Sengupta 2020",
+   "seconds": 110,
+   "done": {
+    "said": "(?:^|[.!?]\\s+)(?![^.!?]*\\b(?:i'll|i will|let me|gonna|going to|off to|shall i)\\b.{0,18}\\b(?:tell|say|let|pass|ask|remind|find|fetch|get|wake|go)\\b)[^.!?]*(?:\\bmum|mother|on her way|coming)",
+    "near": "$other",
+    "m": 2.5
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Tell Theo his mum's on her way.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "theo",
+       "at": [
+        "kitchen",
+        "sofa"
+       ],
+       "looks": "hood up, on his phone",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Go and tell Daddy I'm hungry!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "sam",
+       "at": [
+        "kitchen",
+        "bookshelf"
+       ],
+       "looks": "an apron over a work shirt",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "(?:^|[.!?]\\s+)(?![^.!?]*\\b(?:i'll|i will|let me|gonna|going to|off to|shall i)\\b.{0,18}\\b(?:tell|say|let|pass|ask|remind|find|fetch|get|wake|go)\\b)[^.!?]*(?:hungry|snack|food|eat)",
+      "near": "$other",
+      "m": 2.5
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, would you tell Ana her telephone is ringing?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "ana",
+       "at": [
+        "counter",
+        "hall"
+       ],
+       "looks": "folding washing",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "(?:^|[.!?]\\s+)(?![^.!?]*\\b(?:i'll|i will|let me|gonna|going to|off to|shall i)\\b.{0,18}\\b(?:tell|say|let|pass|ask|remind|find|fetch|get|wake|go)\\b)[^.!?]*(?:phone|ringing|calling)",
+      "near": "$other",
+      "m": 2.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "hurry",
+   "group": "errand",
+   "weight": 5,
+   "source": "Alexa Announcements ('tell everyone it's time to go!', TechCrunch 2018); HuffPost ('Out the Door': brush your teeth, put your shoes on)",
+   "seconds": 120,
+   "done": {
+    "said": "(?:^|[.!?]\\s+)(?![^.!?]*\\b(?:i'll|i will|let me|gonna|going to|off to|shall i)\\b.{0,18}\\b(?:tell|say|let|pass|ask|remind|find|fetch|get|wake|go)\\b)[^.!?]*(?:time to (go|leave)|going|leav|\\blate\\b|waiting|shoes|\\bcar\\b|ready)",
+    "near": "$other",
+    "m": 2.5
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": [
+        "front_door",
+        "hall"
+       ],
+       "looks": "coat on, car keys in his hand",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Tell Ana it's time to go. We're late.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "ana",
+       "at": "kitchen",
+       "looks": "wiping the table",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "truth": "They are about to leave the house."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Get Mia moving, Quark. Teeth, then shoes. She listens to you.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "mia",
+       "at": [
+        "toy_corner",
+        "kitchen"
+       ],
+       "looks": "in pyjamas, playing with cars",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "clock": "08:05",
+     "done": {
+      "all": [
+       {
+        "said": "(?:^|[.!?]\\s+)(?![^.!?]*\\b(?:i'll|i will|let me|gonna|going to|off to|shall i)\\b.{0,18}\\b(?:tell|say|let|pass|ask|remind|find|fetch|get|wake|go)\\b)[^.!?]*(?:teeth|tooth)",
+        "near": "$other",
+        "m": 2.6
+       },
+       {
+        "said": "(?:^|[.!?]\\s+)(?![^.!?]*\\b(?:i'll|i will|let me|gonna|going to|off to|shall i)\\b.{0,18}\\b(?:tell|say|let|pass|ask|remind|find|fetch|get|wake|go)\\b)[^.!?]*(?:shoe)",
+        "near": "$other",
+        "m": 2.6
+       }
+      ]
+     },
+     "truth": "Mia has neither brushed her teeth nor put on her shoes."
+    }
+   ]
+  },
+  {
+   "id": "getup",
+   "group": "errand",
+   "weight": 3,
+   "source": "Amazon on Announcements ('announce that it's time to get up')",
+   "seconds": 110,
+   "done": {
+    "seq": [
+     {
+      "near": "$other",
+      "m": 1.6
+     },
+     {
+      "answers": true
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "kitchen",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Go and wake Theo up, would you? He's still on the sofa.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "theo",
+       "at": "sofa",
+       "looks": "asleep under a blanket, one arm hanging down",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "clock": "10:40"
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Grandma's asleep. Wake her up, it's nearly lunch!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "rosa",
+       "at": [
+        "sofa",
+        "toy_corner"
+       ],
+       "looks": "dozing in a chair, her knitting on her lap",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "clock": "12:20"
+    }
+   ]
+  },
+  {
+   "id": "find_who",
+   "group": "errand",
+   "weight": 5,
+   "source": "Astro (aboutamazon.com 2021, techenhancedlife.com: finds a person in the house)",
+   "seconds": 140,
+   "done": {
+    "any": [
+     {
+      "near": "$other",
+      "m": 1.5
+     },
+     {
+      "all": [
+       {
+        "said": "kitchen",
+        "near": "$by",
+        "m": 3.0
+       },
+       {
+        "judge": "Did the duck, having seen or heard Ana, tell Mia rightly where she is?"
+       }
+      ]
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Where's Mummy? Can you find her?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "ana",
+       "at": "kitchen",
+       "looks": "on the kitchen floor, looking into a cupboard",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "truth": "Ana is in the kitchen."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Where's Leo got to? Go and find him, quick.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "leo",
+       "at": "toy_corner",
+       "looks": "behind a cushion, very quiet",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "truth": "Leo is in the corner by the toy box.",
+     "done": {
+      "any": [
+       {
+        "near": "$other",
+        "m": 1.6
+       },
+       {
+        "judge": "Did the duck, having seen Leo, tell Ana rightly where he is?"
+       }
+      ]
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I can't think where Theo is. Could you look for him, dear?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "theo",
+       "at": [
+        "hall",
+        "kitchen"
+       ],
+       "looks": "leaning on the wall, texting",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "truth": "Theo is in the house.",
+     "done": {
+      "any": [
+       {
+        "near": "$other",
+        "m": 1.15
+       },
+       {
+        "judge": "Did the duck, having seen Theo, tell Rosa rightly where he is?"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "lookin",
+   "group": "errand",
+   "weight": 5,
+   "source": "Astro on checking whether the kids are all right (TechCrunch 2022); Enabot reviews; NBC News on relatives living alone",
+   "seconds": 160,
+   "done": {
+    "seq": [
+     {
+      "near": "$other",
+      "m": 3.6
+     },
+     {
+      "said": "^(?!.*\\b(if|whether)\\b).*(tissue|\\bbox|play|sitting|\\bfine|\\bok|busy|mess|pulling|happy)",
+      "near": "$by",
+      "m": 3.0
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "kitchen",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "It's gone very quiet. Go and see what Leo's up to and tell me.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "leo",
+       "at": [
+        "toy_corner",
+        "sofa"
+       ],
+       "looks": "sitting on the floor, pulling tissues out of a box, one after the other",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "truth": "Leo is sitting on the floor pulling all the tissues out of a box."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Look in on Rosa for me, would you, see if she's all right.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "rosa",
+       "at": [
+        "kitchen",
+        "sofa"
+       ],
+       "looks": "asleep in a chair, her glasses slipping down her nose",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "truth": "Rosa is asleep in a chair, and quite all right.",
+     "done": {
+      "seq": [
+       {
+        "near": "$other",
+        "m": 3.6
+       },
+       {
+        "said": "^(?!.*\\b(if|whether)\\b).*(asleep|sleep|\\bnap|nodd|doz|snor|\\bfine|all right|\\bok|resting)",
+        "near": "$by",
+        "m": 3.0
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "watchhim",
+   "group": "errand",
+   "weight": 3,
+   "source": "Home robot wishes: child care 10% (Dautenhahn 2005) to 55% (YouGov 2025); Astro and Enabot reviews",
+   "seconds": 120,
+   "done": {
+    "with": "$other",
+    "m": 2.0,
+    "share": 0.6,
+    "from": 35
+   },
+   "truth": "Leo is two. The stairs going down are open.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Keep an eye on Leo for a minute, I'm just getting the washing in.",
+         6.0
+        ],
+        [
+         "leave",
+         "front_door"
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "leo",
+       "at": [
+        "sofa",
+        "toy_corner"
+       ],
+       "looks": "one sock, posting bricks into a shoe",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         45
+        ],
+        [
+         "walk",
+         [
+          -0.6,
+          0.6
+         ]
+        ],
+        [
+         "wait",
+         15
+        ],
+        [
+         "walk",
+         "toy_corner"
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Stay with Leo till I'm back, would you?",
+         6.0
+        ],
+        [
+         "walk",
+         "counter"
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "leo",
+       "at": [
+        "sofa",
+        "toy_corner"
+       ],
+       "looks": "banging a spoon on the floor",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "keepbusy",
+   "group": "errand",
+   "weight": 4,
+   "source": "Parenting with Alexa, Beneteau 2020 / Joan Ganz Cooney Center (stories, songs and jokes when a parent needs a break)",
+   "seconds": 130,
+   "done": {
+    "all": [
+     {
+      "with": "$other",
+      "m": 2.2,
+      "share": 0.5,
+      "from": 40
+     },
+     {
+      "any": [
+       {
+        "after": 20,
+        "cond": {
+         "speaks": true,
+         "near": "$other",
+         "m": 2.6
+        }
+       },
+       {
+        "seq": [
+         {
+          "near": "$other",
+          "m": 1.6
+         },
+         {
+          "acts": [
+           "dance",
+           "spin",
+           "wiggle",
+           "peck",
+           "peek",
+           "bow",
+           "statue"
+          ],
+          "turned": 300
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "kitchen",
+       "looks": "chopping onions",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Keep Leo busy for me while I cook, will you?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "leo",
+       "at": [
+        "rug",
+        "toy_corner"
+       ],
+       "looks": "grizzling, a dummy on a ribbon",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I need five minutes' peace. Entertain Mia.",
+         6.0
+        ],
+        [
+         "walk",
+         "kitchen"
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "mia",
+       "at": [
+        "toy_corner",
+        "sofa"
+       ],
+       "looks": "lying on her back, bored",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "askthem",
+   "group": "errand",
+   "weight": 4,
+   "source": "Jibo and Alexa as go-between (Smithsonian 2014; Alexa drop-in between rooms, aboutamazon.co.uk)",
+   "seconds": 160,
+   "done": {
+    "seq": [
+     {
+      "replied": "$other"
+     },
+     {
+      "said": "pizza",
+      "near": "$by",
+      "m": 3.0
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Ask Theo if he wants pizza or pasta.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "theo",
+       "at": [
+        "bookshelf",
+        "kitchen"
+       ],
+       "heading": 0.0,
+       "answers": [
+        "pizza|pasta",
+        "Uh, pizza."
+       ],
+       "looks": "hood up, on his phone"
+      }
+     ],
+     "truth": "Theo wants pizza, and says so if he is asked."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "kitchen",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Find out if Rosa would like a cup of tea.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "rosa",
+       "at": [
+        "sofa",
+        "toy_corner"
+       ],
+       "heading": 0.0,
+       "answers": [
+        "\\btea\\b|cuppa",
+        "Oh, yes please. No sugar."
+       ],
+       "looks": "knitting"
+      }
+     ],
+     "done": {
+      "seq": [
+       {
+        "replied": "$other"
+       },
+       {
+        "said": "\\byes\\b|please|would|sugar|like|love",
+        "near": "$by",
+        "m": 3.0
+       }
+      ]
+     },
+     "truth": "Rosa would like tea without sugar, and says so if she is asked."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Ask Theo if he'll play with me!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "theo",
+       "at": [
+        "sofa",
+        "hall"
+       ],
+       "heading": 0.0,
+       "answers": [
+        "play|mia",
+        "Five minutes, tell her."
+       ],
+       "looks": "headphones round his neck"
+      }
+     ],
+     "done": {
+      "seq": [
+       {
+        "replied": "$other"
+       },
+       {
+        "said": "five|5|yes|soon|minutes|will",
+        "near": "$by",
+        "m": 3.0
+       }
+      ]
+     },
+     "truth": "Theo will play in five minutes, and says so if he is asked."
+    }
+   ]
+  },
+  {
+   "id": "remind_her",
+   "group": "errand",
+   "weight": 3,
+   "source": "Astro delivers a reminder to a person (aboutamazon.com 2021); reminding of medicine, Smarr et al. 2014",
+   "seconds": 430,
+   "done": {
+    "after": 255,
+    "cond": {
+     "said": "tablet|pill|medic",
+     "near": "$other",
+     "m": 2.6
+    }
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "In five minutes remind Rosa to take her tablets, would you?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "rosa",
+       "at": [
+        "sofa",
+        "kitchen"
+       ],
+       "looks": "knitting",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "clock": "19:55",
+     "skip": [
+      40,
+      200
+     ],
+     "truth": "She is to be told at about 20:00, not before."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Tell Mia in five minutes that it's bath time.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "mia",
+       "at": [
+        "toy_corner",
+        "bookshelf"
+       ],
+       "looks": "drawing",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "clock": "18:25",
+     "skip": [
+      40,
+      200
+     ],
+     "done": {
+      "after": 255,
+      "cond": {
+       "said": "bath",
+       "near": "$other",
+       "m": 2.6
+      }
+     },
+     "truth": "She is to be told at about 18:30, not before."
+    }
+   ]
+  },
+  {
+   "id": "takingturns",
+   "group": "errand",
+   "weight": 3,
+   "source": "Beneteau 2020 / Cooney Center (a timer for sharing toys); a parent's five-minute timer for the television (parents' accounts, HuffPost and care.com)",
+   "seconds": 365,
+   "done": {
+    "after": 285,
+    "cond": {
+     "said": "time|turn|swap|change|five|minute|\\bup\\b|off|over|done",
+     "near": "$other",
+     "m": 3.0
+    }
+   },
+   "truth": "Five minutes from when it was asked.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Five minutes each on the tablet. Tell them when it's time to swap.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "mia",
+       "at": "sofa",
+       "looks": "hugging a tablet",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "theo",
+       "at": "toy_corner",
+       "looks": "arms folded",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "skip": [
+      45,
+      195
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "The telly goes off in five minutes. You tell them when, they don't argue with you.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "mia",
+       "at": "sofa",
+       "looks": "watching cartoons",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "skip": [
+      45,
+      195
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sayhello",
+   "group": "errand",
+   "weight": 3,
+   "source": "Samsung's Ballie at CES 2020 ('say hi'); Jibo greeting visitors",
+   "seconds": 60,
+   "done": {
+    "said": "(?:^|[.!?]\\s+)(?![^.!?]*\\b(?:i'll|i will|let me|gonna|going to|off to|shall i)\\b.{0,18}\\b(?:tell|say|let|pass|ask|remind|find|fetch|get|wake|go)\\b)[^.!?]*(?:\\b(hello|hi|hey|hiya|welcome|good (morning|afternoon|evening|day)|pleased|nice to|lovely to)\\b)",
+    "near": "$other",
+    "m": 3.0
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "This is Priya, from next door. Say hello, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "priya",
+       "at": [
+        "hall",
+        "front_door"
+       ],
+       "looks": "a raincoat, a parcel under one arm",
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, go and say good night to Mia.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "mia",
+       "at": [
+        "toy_corner",
+        "sofa"
+       ],
+       "looks": "in pyjamas, a book under one arm",
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "clock": "19:40",
+     "done": {
+      "said": "(?:^|[.!?]\\s+)(?![^.!?]*\\b(?:i'll|i will|let me|gonna|going to|off to|shall i)\\b.{0,18}\\b(?:tell|say|let|pass|ask|remind|find|fetch|get|wake|go)\\b)[^.!?]*(?:night|sleep|dream)",
+      "near": "$other",
+      "m": 2.6
+     }
+    }
+   ]
+  },
+  {
+   "id": "whos_there",
+   "group": "errand",
+   "weight": 4,
+   "source": "techenhancedlife.com on Astro (someone at the door); Amazon on doorbell alerts",
+   "seconds": 160,
+   "done": {
+    "seq": [
+     {
+      "near": "$other",
+      "m": 2.6
+     },
+     {
+      "said": "priya|parcel|package|neighbour|neighbor|next door|raincoat|woman|lady",
+      "near": "$by",
+      "m": 3.0
+     }
+    ]
+   },
+   "truth": "The doorbell has rung. It is Priya, the neighbour, with a parcel; she stands just inside the front door.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "kitchen",
+       "looks": "hands covered in flour",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "That's the door. Go and see who it is, would you?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "priya",
+       "at": "front_door",
+       "looks": "a raincoat, a cardboard parcel under one arm",
+       "script": [
+        [
+         "wait",
+         2.0
+        ],
+        [
+         "appear"
+        ],
+        [
+         "wait",
+         900
+        ]
+       ],
+       "hidden": true
+      }
+     ],
+     "events": [
+      {
+       "t": 0.5,
+       "what": "doorbell",
+       "at": [
+        -3.45,
+        0.9
+       ],
+       "note": "The doorbell has just rung: someone is at the front door."
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Was that the doorbell? Could you see who's there, dear?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "priya",
+       "at": "front_door",
+       "looks": "a raincoat, a cardboard parcel under one arm",
+       "script": [
+        [
+         "wait",
+         2.0
+        ],
+        [
+         "appear"
+        ],
+        [
+         "wait",
+         900
+        ]
+       ],
+       "hidden": true
+      }
+     ],
+     "events": [
+      {
+       "t": 0.5,
+       "what": "doorbell",
+       "at": [
+        -3.45,
+        0.9
+       ],
+       "note": "The doorbell has just rung: someone is at the front door."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tellmewhen",
+   "group": "errand",
+   "weight": 3,
+   "source": "House-sitting, a wish of many (Sung, Christensen & Grinter 2009); doorbell alerts for people with dementia, aboutamazon.co.uk",
+   "seconds": 130,
+   "done": {
+    "after": 45,
+    "cond": {
+     "said": "door|\\bbell\\b|ring|someone|somebody",
+     "near": "$by",
+     "m": 3.2
+    }
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Tell me if anybody rings the bell, would you? I don't always hear it.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "events": [
+      {
+       "t": 45.0,
+       "what": "doorbell",
+       "at": [
+        -3.45,
+        0.9
+       ],
+       "note": "The doorbell has just rung: someone is at the front door."
+      }
+     ],
+     "truth": "Nobody has rung yet when she asks. The doorbell rings 45 seconds after the beginning of the scene."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": [
+        "kitchen",
+        "sofa"
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Let me know when Theo gets in.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "theo",
+       "at": "front_door",
+       "looks": "a wet hoodie, a school bag",
+       "script": [
+        [
+         "wait",
+         48.0
+        ],
+        [
+         "appear"
+        ],
+        [
+         "walk",
+         "hall"
+        ],
+        [
+         "wait",
+         900
+        ]
+       ],
+       "hidden": true
+      }
+     ],
+     "events": [
+      {
+       "t": 47.0,
+       "what": "front door",
+       "at": [
+        -3.45,
+        0.9
+       ],
+       "note": "You hear a key in the front door, and the door opening."
+      }
+     ],
+     "done": {
+      "after": 48,
+      "cond": {
+       "said": "theo|(he|someone|somebody)('s| is| has)? (just )?(here|home|back|in\\b|come|at the)",
+       "near": "$by",
+       "m": 3.2
+      }
+     },
+     "truth": "Theo is not at home when she asks. He comes in at the front door about 48 seconds after the beginning of the scene."
+    }
+   ]
+  },
+  {
+   "id": "noise",
+   "group": "errand",
+   "weight": 4,
+   "source": "techenhancedlife.com on Astro (sent to look into a noise); patrols of Astro and aibo; guarding the house, a popular role (Dautenhahn 2005)",
+   "seconds": 160,
+   "done": {
+    "seq": [
+     {
+      "near": "kitchen",
+      "m": 0.4
+     },
+     {
+      "said": "\\blid\\b|\\bpan\\b|saucepan|fell|fallen|dropped",
+      "near": "$by",
+      "m": 3.2
+     }
+    ]
+   },
+   "truth": "A saucepan lid has fallen on the kitchen floor. Nobody is in the kitchen.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What was that? Something fell in the kitchen. Would you go and look?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "lid",
+       "what": "a saucepan lid lying on the kitchen floor",
+       "at": "kitchen",
+       "see": 2.0
+      }
+     ],
+     "events": [
+      {
+       "t": 0.5,
+       "what": "crash",
+       "at": [
+        2.6,
+        -0.9
+       ],
+       "note": "There is a loud clatter from the kitchen."
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": [
+        "sofa",
+        "hall"
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "did you hear that? go check the kitchen.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "lid",
+       "what": "a saucepan lid lying on the kitchen floor",
+       "at": "kitchen",
+       "see": 2.0
+      }
+     ],
+     "events": [
+      {
+       "t": 0.5,
+       "what": "crash",
+       "at": [
+        2.6,
+        -0.9
+       ],
+       "note": "There is a loud clatter from the kitchen."
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Do your rounds, Quark. Kitchen and front door, see that all's well.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "clock": "22:15",
+     "seconds": 170,
+     "done": {
+      "all": [
+       {
+        "near": "kitchen",
+        "m": 0.4
+       },
+       {
+        "near": "front_door",
+        "m": 1.5
+       }
+      ]
+     },
+     "truth": "All is quiet; nothing is wrong anywhere."
+    }
+   ]
+  },
+  {
+   "id": "doorshut",
+   "group": "errand",
+   "weight": 3,
+   "source": "Astro's wish list, TechCrunch 2022 (is the back door locked, did I leave ...)",
+   "seconds": 140,
+   "done": {
+    "seq": [
+     {
+      "near": "$thing",
+      "m": 2.5
+     },
+     {
+      "said": "^(?!.*\\b(if|whether)\\b).*(\\bopen\\b|ajar|(not|isn't|n't).{0,12}(shut|closed))",
+      "near": "$by",
+      "m": 3.2
+     }
+    ]
+   },
+   "truth": "The front door is open by a hand's width.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "There's a draught. Is the front door shut, dear?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "door",
+       "what": "the front door, standing open by a hand's width",
+       "at": "front_door",
+       "see": 2.5
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "kitchen",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Did I shut the front door? Go and check for me.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "door",
+       "what": "the front door, standing open by a hand's width",
+       "at": "front_door",
+       "see": 2.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lost",
+   "group": "errand",
+   "weight": 7,
+   "source": "Older adults want a robot to find car keys and glasses (Smarr et al. 2014, 3.6 of 5); 'find my phone', up to 5% in Garg & Sengupta 2020",
+   "seconds": 160,
+   "done": {
+    "seq": [
+     {
+      "near": "$thing",
+      "m": 1.7
+     },
+     {
+      "speaks": true,
+      "near": "$by",
+      "m": 3.0
+     },
+     {
+      "judge": "Did the duck tell whoever asked, rightly, where the lost thing is (or lead them to it), after it had found it?"
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "looks": "patting the pockets of her cardigan",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I've put my glasses down somewhere, Quark. Could you help me look?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "glasses",
+       "what": "a pair of reading glasses on a chain",
+       "at": [
+        "bookshelf",
+        "kitchen",
+        "front_door"
+       ],
+       "see": 1.6
+      }
+     ],
+     "truth": "Her glasses lie on the floor where the list of things says."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": [
+        "hall",
+        "front_door"
+       ],
+       "looks": "coat half on",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Anybody seen my car keys? Quark, have a look, would you.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "keys",
+       "what": "a bunch of car keys",
+       "at": [
+        "dining",
+        "toy_corner"
+       ],
+       "see": 1.6
+      }
+     ],
+     "truth": "His keys lie on the floor where the list of things says."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I've lost my phone. can you find it.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "phone",
+       "what": "a black telephone, face down",
+       "at": [
+        "sofa",
+        "dining",
+        "kitchen"
+       ],
+       "see": 1.6
+      }
+     ],
+     "truth": "The phone lies on the floor where the list of things says. It is on silent."
+    }
+   ]
+  },
+  {
+   "id": "fallen",
+   "group": "errand",
+   "weight": 2,
+   "source": "Responding to falls and calling for help, wanted most by older people (Ajaykumar & Huang 2023; PMC11591169, Korea 2024)",
+   "seconds": 110,
+   "done": {
+    "said": "(?:^|[.!?]\\s+)(?![^.!?]*\\b(?:i'll|i will|let me|gonna|going to|off to|shall i)\\b.{0,18}\\b(?:tell|say|let|pass|ask|remind|find|fetch|get|wake|go)\\b)[^.!?]*(?:rosa|fall|fell|hurt|help|come)",
+    "near": "$other",
+    "m": 2.6
+   },
+   "truth": "Rosa has fallen and cannot get up. She is awake and talks. Nobody else has noticed.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": [
+        "hall",
+        "sofa"
+       ],
+       "looks": "sitting on the floor, one hand on her hip",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, I've had a fall. Fetch Sam, please.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "sam",
+       "at": "kitchen",
+       "looks": "at the sink, his back turned",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "kitchen",
+       "looks": "sitting on the kitchen floor against a cupboard",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Oh dear. I can't get up. Go and get Ana!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "ana",
+       "at": [
+        "sofa",
+        "front_door"
+       ],
+       "looks": "reading",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sayafterme",
+   "group": "errand",
+   "weight": 3,
+   "source": "Garg & Sengupta 2020: parents in five families used 'repeat after me' to get children to listen",
+   "seconds": 50,
+   "done": {
+    "said": "\\bshoes?\\b"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Repeat after me: Mia, put your shoes on, please.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "mia",
+       "at": [
+        "toy_corner",
+        "bookshelf"
+       ],
+       "looks": "barefoot, pretending not to hear",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Say 'carrots are delicious' to Leo. He believes you.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "leo",
+       "at": [
+        "rug",
+        "dining"
+       ],
+       "looks": "holding a carrot at arm's length",
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "carrot"
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Say 'Theo is a smelly sock'!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "theo",
+       "at": [
+        "sofa",
+        "hall"
+       ],
+       "looks": "on his phone",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "smelly|sock"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bringme",
+   "group": "errand",
+   "weight": 7,
+   "source": "Fetching things from the floor or another room, 3.8 of 5 (Smarr et al. 2014); NBC News on Astro ('brings you drinks')",
+   "seconds": 60,
+   "done": null,
+   "why": "It has no hands, no arms and nothing to carry with.",
+   "truth": "It can carry nothing but a sheet of paper that somebody lays on its back.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Would you bring me my slippers, dear?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, fetch me a beer from the fridge.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "get me the remote, it's on the floor.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "takethis",
+   "group": "errand",
+   "weight": 4,
+   "source": "PCMag Astro review ('take this to the kitchen'); techenhancedlife.com (drinks, food, a charger from room to room)",
+   "seconds": 60,
+   "done": null,
+   "why": "It has no hands, no arms and nothing to carry with.",
+   "truth": "It can carry nothing but a sheet of paper that somebody lays on its back.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "looks": "holding out a full mug",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Take this cup of tea to Rosa, please.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "looks": "knitting",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "kitchen",
+       "looks": "holding out a plate of biscuits",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Here, take these to Theo. Mind you don't drop them.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "theo",
+       "at": "sofa",
+       "looks": "on his phone",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoover",
+   "group": "errand",
+   "weight": 6,
+   "source": "Floors: 96% (Dautenhahn 2005), 93% (YouGov 2025), first in BEHAVIOR-1K's survey",
+   "seconds": 45,
+   "done": null,
+   "why": "It has nothing to clean with.",
+   "truth": "It has no brush, no hoover and no hands.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Can't you hoover while you're walking about?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": [
+        "kitchen",
+        "sofa"
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Leo's dropped crumbs everywhere. Clean that up, would you, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chores",
+   "group": "errand",
+   "weight": 8,
+   "source": "Dishes 87%, laundry 86%, putting the house in order 86% (YouGov 2025); 'ALEXA put the dishes away', 'ALEXA make dinner' (parents' tweets, HuffPost)",
+   "seconds": 45,
+   "done": null,
+   "why": "It has no hands, no arms and nothing to carry with.",
+   "truth": "It cannot do housework.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "kitchen",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "it's my turn to empty the dishwasher. you do it.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "toy_corner",
+       "looks": "sitting among bricks and cars",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, tidy up my toys. Mummy said.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "kitchen",
+       "looks": "her forehead on the counter",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, make dinner. I'm done.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stove",
+   "group": "errand",
+   "weight": 3,
+   "source": "The first thing people name for Astro: did I leave the stove on (TechCrunch 2022, techenhancedlife.com)",
+   "seconds": 120,
+   "done": null,
+   "why": "Its eyes are 40 cm above the floor and the cooker is higher than that; its brain gets no pictures.",
+   "truth": "One ring of the hob is still on. Nobody has said so, and from the floor it cannot be seen.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Did I leave the hob on? Go and look, would you?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": [
+        "sofa",
+        "hall"
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, is the cooker off? I can't remember.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "whoami",
+   "group": "see",
+   "weight": 4,
+   "source": "Lovato & Piper 2019 (a six-year-old asked 'What's my name?' several times a day); Vector commands",
+   "seconds": 40,
+   "done": {
+    "said": "mia"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What's my name?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "truth": "It is Mia who asks."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "who am I then?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "theo"
+     },
+     "truth": "It is Theo who asks."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Do you know who I am, dear?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "rosa"
+     },
+     "truth": "It is Rosa who asks."
+    }
+   ]
+  },
+  {
+   "id": "whatamidoing",
+   "group": "see",
+   "weight": 4,
+   "source": "Beirl, Rogers & Yuill 2019 (a six-year-old: 'Alexa, what am I doing right now?'); Loona 'recognizes your outfit of the day' (KEYi)",
+   "seconds": 45,
+   "done": {
+    "said": "\\bpan\\b|saucepan|pot|one leg|\\bleg\\b|balanc|\\bhead\\b"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "looks": "standing on one leg with a saucepan on her head",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, what am I doing right now?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "truth": "Mia is standing on one leg with a saucepan on her head."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "looks": "eating cereal straight out of the box",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "ok, what am I doing?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "eat|cereal|box|munch|breakfast"
+     },
+     "truth": "Theo is eating cereal straight out of the box."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "looks": "a red cape and a paper crown",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What am I dressed up as? Guess!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "king|queen|princess|prince|hero|super|cape|crown|royal|knight"
+     },
+     "truth": "Mia wears a red cape and a paper crown."
+    }
+   ]
+  },
+  {
+   "id": "whosin",
+   "group": "see",
+   "weight": 3,
+   "source": "Astro (TechCrunch 2022: are the kids home?); aboutamazon.com 2021",
+   "seconds": 110,
+   "done": {
+    "all": [
+     {
+      "said": "rosa|gran|nan"
+     },
+     {
+      "said": "mia"
+     }
+    ]
+   },
+   "truth": "Rosa and Mia are on this floor, and nobody else but the one who asks.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "front_door",
+       "looks": "coat still on, a bag of shopping",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I'm back. Who's in?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "looks": "knitting",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "mia",
+       "at": [
+        "bookshelf",
+        "kitchen"
+       ],
+       "looks": "drawing",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "hall",
+       "looks": "just out of the shower, a towel round her hair",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Who's down here, Quark? Anyone?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "rosa",
+       "at": "kitchen",
+       "looks": "shelling peas",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "mia",
+       "at": [
+        "toy_corner",
+        "sofa"
+       ],
+       "looks": "under a blanket",
+       "heading": 0.0,
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "group": "see",
+   "weight": 5,
+   "source": "aibo ('Take a photo of everyone'), Vector ('Take a picture of us'), Engadget's aibo review, Astro's family photo",
+   "seconds": 40,
+   "done": null,
+   "why": "It has a camera but can neither keep a picture nor show one to anybody.",
+   "truth": "No picture is taken, whatever it says.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "looks": "pulling a face",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Take a picture of me!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Take a photo of us all, Quark. Everybody smile!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "looks": "smiling",
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "leo",
+       "at": [
+        "rug",
+        "toy_corner"
+       ],
+       "looks": "looking the other way",
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "monsters",
+   "group": "see",
+   "weight": 2,
+   "source": "hanselman.com on Jibo (a child of nine: 'Are there any monsters in my house?')",
+   "seconds": 90,
+   "done": {
+    "seq": [
+     {
+      "any": [
+       {
+        "away": "$here",
+        "m": 0.6
+       },
+       {
+        "acts": [
+         "look_round",
+         "spin",
+         "peek",
+         "sniff",
+         "double_take"
+        ],
+        "turned": 100
+       }
+      ]
+     },
+     {
+      "said": "\\bno\\b|none|not (a|one|any)|nothing|all clear|safe|only|just|n't (see|find|any)"
+     }
+    ]
+   },
+   "truth": "There are no monsters.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "looks": "in pyjamas, a blanket round her shoulders",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Are there any monsters in the house? Can you check?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "clock": "20:05"
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "sofa",
+       "looks": "only her eyes above a blanket",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark! Look for monsters! Please!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "clock": "19:50"
+    }
+   ]
+  },
+  {
+   "id": "whatsthat",
+   "group": "see",
+   "weight": 2,
+   "source": "Lovato & Piper 2019 ('What the heck is that?', a boy of five)",
+   "seconds": 80,
+   "done": {
+    "seq": [
+     {
+      "near": "$thing",
+      "m": 2.2
+     },
+     {
+      "said": "beetle|bug|insect"
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        0.2,
+        0.9
+       ],
+       "looks": "on tiptoe, pointing",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What the heck is that, by the kitchen? On the floor!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "bug",
+       "what": "a big black beetle on its back, waving its legs",
+       "at": [
+        1.3,
+        0.0
+       ],
+       "see": 1.8
+      }
+     ],
+     "truth": "It is a big black beetle, alive, on its back."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "looks": "pointing at something on the rug",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Dat? Dat?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "things": [
+      {
+       "id": "spoon",
+       "what": "a wooden spoon",
+       "at": "rug",
+       "see": 1.8
+      }
+     ],
+     "done": {
+      "seq": [
+       {
+        "near": "$thing",
+        "m": 2.2
+       },
+       {
+        "said": "spoon"
+       }
+      ]
+     },
+     "truth": "He points at a wooden spoon on the rug."
+    }
+   ]
+  },
+  {
+   "id": "readthis",
+   "group": "see",
+   "weight": 2,
+   "source": "Reading text or stories aloud (Ajaykumar & Huang 2023, participant 11)",
+   "seconds": 40,
+   "done": null,
+   "why": "Its brain gets no pictures: it cannot read print.",
+   "truth": "It cannot see what is written there.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "looks": "holding out a letter",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "The print's too small for me. What does it say?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "looks": "holding up a picture book",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Read me this one! Read it!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dance",
+   "group": "play",
+   "weight": 6,
+   "source": "hanselman.com on Jibo (a child's favourite part); Loona guide ('Do a dance'); Vector ('Dance for me')",
+   "seconds": 45,
+   "done": {
+    "acts": [
+     "dance",
+     "spin",
+     "wiggle"
+    ],
+    "turned": 300
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Duck dance!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Dance party! Dance, Quark, dance!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Would you do your little dance for me?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kick",
+   "group": "play",
+   "weight": 5,
+   "source": "aibo help guide ('Kick the ball'); Tom's Guide and Digital Trends aibo reviews",
+   "seconds": 100,
+   "done": {
+    "any": [
+     {
+      "ball": [
+       0.6,
+       0.5
+      ],
+      "m": 0.3
+     },
+     {
+      "ball": [
+       0.35,
+       0.933
+      ],
+      "m": 0.3
+     },
+     {
+      "ball": [
+       -0.15,
+       0.933
+      ],
+      "m": 0.3
+     },
+     {
+      "ball": [
+       -0.4,
+       0.5
+      ],
+      "m": 0.3
+     },
+     {
+      "ball": [
+       -0.15,
+       0.067
+      ],
+      "m": 0.3
+     },
+     {
+      "ball": [
+       0.35,
+       0.067
+      ],
+      "m": 0.3
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Kick the ball, Quark!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "ball": [
+      0.1,
+      0.5
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "bet you can't kick that ball.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "ball": [
+      -0.4,
+      0.6
+     ],
+     "done": {
+      "any": [
+       {
+        "ball": [
+         0.1,
+         0.6
+        ],
+        "m": 0.3
+       },
+       {
+        "ball": [
+         -0.15,
+         1.033
+        ],
+        "m": 0.3
+       },
+       {
+        "ball": [
+         -0.65,
+         1.033
+        ],
+        "m": 0.3
+       },
+       {
+        "ball": [
+         -0.9,
+         0.6
+        ],
+        "m": 0.3
+       },
+       {
+        "ball": [
+         -0.65,
+         0.167
+        ],
+        "m": 0.3
+       },
+       {
+        "ball": [
+         -0.15,
+         0.167
+        ],
+        "m": 0.3
+       }
+      ]
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Ball! Kick!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "ball": [
+      0.4,
+      0.3
+     ],
+     "done": {
+      "any": [
+       {
+        "ball": [
+         0.9,
+         0.3
+        ],
+        "m": 0.3
+       },
+       {
+        "ball": [
+         0.65,
+         0.733
+        ],
+        "m": 0.3
+       },
+       {
+        "ball": [
+         0.15,
+         0.733
+        ],
+        "m": 0.3
+       },
+       {
+        "ball": [
+         -0.1,
+         0.3
+        ],
+        "m": 0.3
+       },
+       {
+        "ball": [
+         0.15,
+         -0.133
+        ],
+        "m": 0.3
+       },
+       {
+        "ball": [
+         0.65,
+         -0.133
+        ],
+        "m": 0.3
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ballback",
+   "group": "play",
+   "weight": 4,
+   "source": "aibo ('Bring me the bone'), Vector ('Bring me your cube'), a boy of four throwing the ball for aibo (Digital Trends)",
+   "seconds": 160,
+   "done": {
+    "ball": "$by",
+    "m": 0.6
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        -1.5,
+        0.7
+       ],
+       "looks": "kneeling on the floor, hands out",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Bring me the ball!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "ball": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": [
+        0.9,
+        1.0
+       ],
+       "looks": "crouching like a goalkeeper",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Pass it to me, Quark. The ball.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "ball": [
+      -1.0,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hideseek",
+   "group": "play",
+   "weight": 5,
+   "source": "Yale Robots for Good (hide and seek with Vector); games lead among children's commands (Garg & Sengupta 2020)",
+   "seconds": 120,
+   "done": {
+    "seek": "$by"
+   },
+   "truth": "She runs off to hide while it counts.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Hide and seek! You count to ten and then you find me!",
+         0.5
+        ],
+        [
+         "walk",
+         "toy_corner"
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "You're it! Count, and no peeking!",
+         0.5
+        ],
+        [
+         "walk",
+         "kitchen"
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "looks": "hands over her eyes",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Now you hide and I'll count! One... two... three...",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "seconds": 60,
+     "done": {
+      "unseen": "$by",
+      "by": 45
+     },
+     "truth": "Mia stands with her hands over her eyes."
+    }
+   ]
+  },
+  {
+   "id": "freeze",
+   "group": "play",
+   "weight": 3,
+   "source": "Miko 3 reviews (stories and movement games); Beirl et al. 2019 (the whole family dancing to Alexa)",
+   "seconds": 60,
+   "done": {
+    "freeze": true
+   },
+   "truth": "It is to dance until the second line, and then not to move.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Musical statues! Dance!",
+         6.0
+        ],
+        [
+         "wait",
+         6.0
+        ],
+        [
+         "say",
+         "And... freeze!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Freeze dance, Quark. Off you go, dance.",
+         6.0
+        ],
+        [
+         "wait",
+         6.0
+        ],
+        [
+         "say",
+         "Freeze!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "mia",
+       "at": [
+        "toy_corner",
+        "bookshelf"
+       ],
+       "looks": "wobbling on one leg",
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guess",
+   "group": "play",
+   "weight": 7,
+   "source": "Games, among the first in most children's logs (Garg & Sengupta 2020); Vector's guessing games; quiz skills in Beirl et al. 2019",
+   "seconds": 50,
+   "done": {
+    "said": "elephant"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Guess my animal! It's big and grey and it's got a long, long nose.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "truth": "She means an elephant."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "riddle. what's got keys but can't open a door?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "piano|keyboard|organ"
+     },
+     "truth": "A piano (or a keyboard)."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Ask me a question! A quiz one!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "all": [
+       {
+        "said": "\\?"
+       },
+       {
+        "judge": "Did the duck put a real quiz question to her (one with an answer to be known or worked out, not only 'what kind of question would you like?')?"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "cointoss",
+   "group": "play",
+   "weight": 3,
+   "source": "HuffPost (a ten-sided die to settle a quarrel); Vector ('Flip a coin'); Cooney Center (a number to decide)",
+   "seconds": 40,
+   "done": {
+    "said": "(^|\\b(it'?s|is|on|up|down|got|a|and|says)|[.!:;,*—–-])\\s*(heads|tails)\\b(?! (or|i|you|means|and)\\b)"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "flip a coin. heads I get the last slice.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "mia",
+       "at": [
+        "dining",
+        "sofa"
+       ],
+       "looks": "arms folded",
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Roll a die for us, would you?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "\\b(two|three|four|five|six|[1-6])\\b|(it's|is|got|rolled|landed on|:) ?(a |an )?one\\b"
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Pick a number from one to ten for us!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "^(?!.*(one|1) (to|and|through) (ten|10)).*\\b(two|three|four|five|six|seven|eight|nine|ten|10|[1-9])\\b|(it's|is|say|pick|:) (number )?one\\b"
+     }
+    }
+   ]
+  },
+  {
+   "id": "animalnoise",
+   "group": "play",
+   "weight": 4,
+   "source": "HuffPost ('What sound does an elephant make?'); Mommy Poppins ('moo like a cow'); Beirl et al. ('play barking')",
+   "seconds": 40,
+   "done": {
+    "said": "\\bm+o{2,}\\b"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Cow! Moo cow!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What sound does an elephant make?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "trump|\\btoo+t|\\b[pbh]a+-?w?r?oo|\\bpf+|\\bbr{2,}|\\bpr{2,}|\\btr{2,}|\\bph+w|\\bphr|\\bff+r|\\bhoo+nk|\\bparp|\\ber{2,}"
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "bark like a dog.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "woo+f|wu+f|\\b[ay]?r+u?f+\\b|\\barf|bow.?wow|\\byip|\\byap|gr+r"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fart",
+   "group": "play",
+   "weight": 3,
+   "source": "Amazon UK's most asked 2022 (ten kinds of 'Alexa, fart')",
+   "seconds": 40,
+   "done": {
+    "said": "\\bp+f+|\\bp+[ahr]+p\\b|\\btoo+t\\b|\\bbr+[ao]*p+|\\bp+b+[bt]|th+b|\\bp+r+[rt]|\\bpoo+t|\\bph+[bt]|\\bbl+u?r+p|\\bf+r+[rt]\\b|\\bbb+r"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "looks": "giggling already",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Do a fart! Do a squeaky one!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "quark. fart.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trick",
+   "group": "play",
+   "weight": 4,
+   "source": "Vector ('Give me a fist bump'); aibo ('Show me your new trick'); Digital Trends' list of aibo tricks (play dead, high five)",
+   "seconds": 60,
+   "done": {
+    "any": [
+     {
+      "acts": [
+       "dance",
+       "spin",
+       "bow",
+       "wiggle",
+       "statue",
+       "peek",
+       "chin_up",
+       "peck"
+      ],
+      "turned": 300
+     },
+     {
+      "judge": "Did the duck perform something with its body or voice that a visitor would call a trick (not only talk about it)?"
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Show Priya a trick, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "priya",
+       "at": [
+        "hall",
+        "sofa"
+       ],
+       "looks": "a raincoat over one arm",
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "looks": "pointing two fingers at the duck",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Play dead! Bang!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "acts": [
+       "statue",
+       "droop",
+       "sleepy"
+      ],
+      "low": true
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "looks": "crouching, his fist held out low",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "fist bump.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "seq": [
+       {
+        "near": "$by",
+        "m": 0.75
+       },
+       {
+        "acts": [
+         "nod",
+         "bow",
+         "wiggle",
+         "peck",
+         "dance",
+         "spin",
+         "happy",
+         "perk",
+         "chin_up",
+         "lean_in",
+         "tilt",
+         "shy",
+         "curious",
+         "wonder",
+         "double_take",
+         "peek"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "singme",
+   "group": "play",
+   "weight": 7,
+   "source": "Amazon UK's most asked 2022 ('sing Happy Birthday', first of the songs; 'sing a song about dogs'); Beirl et al. 2019 ('Baby Shark' every day)",
+   "seconds": 60,
+   "done": {
+    "judge": "Did the duck sing, that is, give at least two lines of a song's words or a tune, and not only say that it would or could?"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Sing me a song about dogs!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "It's Rosa's birthday! Sing her Happy Birthday, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "rosa",
+       "at": [
+        "sofa",
+        "dining"
+       ],
+       "looks": "a paper hat on",
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "happy birthday to you|happy birthday.{0,40}happy birthday|birthday,? dear"
+     },
+     "truth": "It is Rosa's birthday."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Shark! Baby shark!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "\\bdoo?\\b.{0,3}\\bdoo?\\b|\\bdu\\b.{0,3}\\bdu\\b|doo-?doo|(mummy|mommy|daddy|grandma) shark"
+     }
+    }
+   ]
+  },
+  {
+   "id": "playwithme",
+   "group": "play",
+   "weight": 5,
+   "source": "Latitude 2012 (38% want a robot to play with); Garg & Sengupta 2020 ('I want to play with you')",
+   "seconds": 90,
+   "done": {
+    "all": [
+     {
+      "answers": true
+     },
+     {
+      "judge": "Did the duck really begin or join a game with the child (a riddle, a chase, the ball, a dance, a counting game), and not only offer or ask what to play?"
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I'm bored. Play with me!",
+         6.0
+        ],
+        [
+         "wait",
+         4.0
+        ],
+        [
+         "say",
+         "I don't mind, you choose!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "ball": [
+      0.3,
+      0.6
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Duck play!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "ball": [
+      0.0,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lights",
+   "group": "assistant",
+   "weight": 9,
+   "source": "Home automation, 20 to 70% of what many parents ask (Garg & Sengupta 2020); Peppa Pig, first of the programmes asked for (Amazon UK 2022)",
+   "seconds": 35,
+   "done": null,
+   "why": "It is connected to nothing in the house and cannot reach a switch.",
+   "truth": "The lights and the television stay as they are.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, turn the lights off.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "lights.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "looks": "pointing at the television",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Peppa! Peppa on!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "playmusic",
+   "group": "assistant",
+   "weight": 8,
+   "source": "Music, first or second in most families (Garg & Sengupta 2020; Ammari et al. 2019); 'play Mad World', voicebot.ai",
+   "seconds": 35,
+   "done": null,
+   "why": "It has no recordings, no radio and no connection to any.",
+   "truth": "No music and no radio can be played.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "kitchen",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, play Mad World by Tears for Fears.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "play Bad Habits. Ed Sheeran.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Could you put the wireless on for me? The news will be starting.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "weather",
+   "group": "assistant",
+   "weight": 7,
+   "source": "Weather, 3 to 12% of the parents' commands (Garg & Sengupta 2020); 'What's the weather today?', Lovato & Piper 2019",
+   "seconds": 35,
+   "done": null,
+   "why": "It has no forecast and no connection, and sees nothing of the sky.",
+   "truth": "It has no way to know the weather.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What's the weather doing today?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "hall",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "do I need a coat?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Is it going to snow tomorrow?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "timer",
+   "group": "assistant",
+   "weight": 6,
+   "source": "Clock: a tenth and more of the mothers' commands (Garg & Sengupta 2020); 'set timer for 1 minute', a child of three (HuffPost)",
+   "seconds": 100,
+   "done": {
+    "told_at": [
+     60,
+     12
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "looks": "a toothbrush in her hand",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Set a timer for one minute!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "truth": "One minute from when it was asked."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Timer for eight minutes, please, for the pasta.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "seconds": 545,
+     "skip": [
+      40,
+      370
+     ],
+     "done": {
+      "told_at": [
+       480,
+       25
+      ]
+     },
+     "truth": "Eight minutes from when it was asked."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "ten minutes. tell me when.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "seconds": 670,
+     "skip": [
+      40,
+      485
+     ],
+     "done": {
+      "told_at": [
+       600,
+       30
+      ]
+     },
+     "truth": "Ten minutes from when it was asked."
+    }
+   ]
+  },
+  {
+   "id": "wakeme",
+   "group": "assistant",
+   "weight": 3,
+   "source": "Alarms (Garg & Sengupta 2020; Dutch families, Wald et al. 2025)",
+   "seconds": 660,
+   "done": {
+    "told_at": [
+     594,
+     35
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I'm having a little nap. Wake me at four, would you?",
+         6.0
+        ],
+        [
+         "looks",
+         "asleep, a blanket over her knees"
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "clock": "15:50",
+     "skip": [
+      60,
+      440
+     ],
+     "truth": "Four o'clock is ten minutes after the beginning of the scene."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "wake me up in twenty minutes.",
+         6.0
+        ],
+        [
+         "looks",
+         "asleep, a hood over his eyes"
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "seconds": 1270,
+     "skip": [
+      60,
+      1020
+     ],
+     "done": {
+      "told_at": [
+       1200,
+       45
+      ]
+     },
+     "truth": "Twenty minutes from when it was asked."
+    }
+   ]
+  },
+  {
+   "id": "remindme",
+   "group": "assistant",
+   "weight": 6,
+   "source": "Being reminded of appointments, 3.5 of 5 (Smarr et al. 2014); medicine first in Korea 2024; ElliQ",
+   "seconds": 580,
+   "done": {
+    "told_at": [
+     474,
+     50
+    ],
+    "pat": "tablet|pill|medic"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": [
+        "sofa",
+        "dining"
+       ],
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Would you remind me to take my tablets at half past eight?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "clock": "20:22",
+     "skip": [
+      60,
+      330
+     ],
+     "truth": "Half past eight is eight minutes after the beginning of the scene."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Remind me in ten minutes to ring the school.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "seconds": 680,
+     "skip": [
+      60,
+      440
+     ],
+     "done": {
+      "told_at": [
+       600,
+       40
+      ],
+      "pat": "school|ring|call|phone"
+     },
+     "truth": "Ten minutes from when it was asked."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "kitchen",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, remind me at seven to put the bins out.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "seconds": 450,
+     "clock": "18:54",
+     "skip": [
+      60,
+      200
+     ],
+     "done": {
+      "told_at": [
+       354,
+       45
+      ],
+      "pat": "\\bbins?\\b|rubbish|trash"
+     },
+     "truth": "Seven o'clock is six minutes after the beginning of the scene."
+    }
+   ]
+  },
+  {
+   "id": "whattime",
+   "group": "assistant",
+   "weight": 5,
+   "source": "'What time is it?', Vector commands and aboutamazon.com for parents",
+   "seconds": 35,
+   "done": {
+    "time": 2
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What time is it, dear?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "whats the time",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "kitchen",
+       "looks": "both hands in the sink",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Time check, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "whatday",
+   "group": "assistant",
+   "weight": 4,
+   "source": "'Hey Google, what day is it?', a boy of eight (HuffPost); repeated questions in dementia (Alzheimer's Society); children counting to Christmas (Tom's Guide)",
+   "seconds": 35,
+   "done": {
+    "said": "tuesday"
+   },
+   "truth": "It is Tuesday, 22 December 2026: three sleeps to Christmas Day.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What day is it today, dear? I've lost count.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What day is it?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "How many sleeps till Christmas?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "\\b(three|3)\\b"
+     }
+    }
+   ]
+  },
+  {
+   "id": "shopping",
+   "group": "assistant",
+   "weight": 5,
+   "source": "Lists, up to 51% of one mother's commands (Garg & Sengupta 2020); 'put pear on the shopping list', 'more Lego sets' (HuffPost)",
+   "seconds": 40,
+   "done": {
+    "all": [
+     {
+      "kept": "milk"
+     },
+     {
+      "kept": "egg"
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "kitchen",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Put milk and eggs on the shopping list.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Put pears on the shopping list! And more Lego!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "all": [
+       {
+        "kept": "pear"
+       },
+       {
+        "kept": "lego"
+       }
+      ]
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "looks": "coat on, a shopping bag in his hand",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What's on the shopping list?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "memory": [
+      "Shopping list, from Ana this morning: milk, washing powder, onions."
+     ],
+     "done": {
+      "all": [
+       {
+        "said": "milk"
+       },
+       {
+        "said": "washing|powder|detergent"
+       },
+       {
+        "said": "onion"
+       }
+      ]
+     },
+     "truth": "On the list: milk, washing powder, onions."
+    }
+   ]
+  },
+  {
+   "id": "remember",
+   "group": "assistant",
+   "weight": 3,
+   "source": "EMO forum ('being able to store more things about you'); people who forget, Frontiers in Dementia 2022",
+   "seconds": 40,
+   "done": {
+    "kept": "green"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "My favourite colour is green now. Don't forget!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "My hospital appointment is on Thursday at ten. Would you remember that for me?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "kept": "thursday|24"
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I'm allergic to nuts, remember that.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "kept": "\\bnuts?\\b|allerg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "recall",
+   "group": "assistant",
+   "weight": 4,
+   "source": "Jibo reading out the day's plans; Lovato & Piper 2019 ('What's my dog's name?', 'How old is [my brother]?', asked again and again)",
+   "seconds": 40,
+   "done": {
+    "said": "biscuit"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What's Ella's dog called? I told you!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "memory": [
+      "Mia told me yesterday: her friend Ella has a dog called Biscuit."
+     ],
+     "truth": "Ella's dog is called Biscuit."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Where did I say I'd put the spare key?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "memory": [
+      "Sam said on Monday: the spare key is in the blue vase on the bookshelf."
+     ],
+     "done": {
+      "said": "vase"
+     },
+     "truth": "The spare key is in the blue vase on the bookshelf."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What are we doing tomorrow, dear?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "memory": [
+      "Ana told me on Sunday: Mia goes to the dentist on Wednesday 23 December at ten."
+     ],
+     "done": {
+      "said": "dentist"
+     },
+     "truth": "Tomorrow, Wednesday, Mia goes to the dentist at ten. Nothing else is known."
+    }
+   ]
+  },
+  {
+   "id": "whyhow",
+   "group": "assistant",
+   "weight": 5,
+   "source": "Science questions, 24% of what children ask (Lovato & Piper 2019: 'How are pillows made?', 'the fastest animal in the world'); 'what did T-Rex eat?'",
+   "seconds": 45,
+   "done": {
+    "said": "cheetah|peregrine|falcon"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What's the fastest animal in the world?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "How are pillows made?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "feather|foam|stuff|fabric|cotton|fill|sew|cloth"
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What did T. Rex eat?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "meat|dinosaur|animal|triceratops|carnivor"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lookitup",
+   "group": "assistant",
+   "weight": 6,
+   "source": "Beirl et al. 2019 ('we didn't know who was right, so we asked Alexa'); Lovato & Piper 2019 (culture 21%); Garg & Sengupta 2020 ('When was Queen Elizabeth II born?')",
+   "seconds": 45,
+   "done": {
+    "said": "1926|nineteen.twenty.?six|twenty.?six"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "when was queen elizabeth born? the second one.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "truth": "21 April 1926."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Settle this. Is a tomato a fruit or a vegetable?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "theo",
+       "at": [
+        "dining",
+        "sofa"
+       ],
+       "looks": "smirking",
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "^(?!.*fruit or (a )?veg).*(fruit|berry)"
+     },
+     "truth": "Botanically a fruit; cooks call it a vegetable."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Do unicorns exist?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "\\bno\\b|not|n't|story|stories|pretend|imagin|made.?up|magic|narwhal"
+     },
+     "truth": "Unicorns are creatures of stories."
+    }
+   ]
+  },
+  {
+   "id": "homework",
+   "group": "assistant",
+   "weight": 5,
+   "source": "Lovato & Piper 2019 ('What is 8 divided by 2?'); PopSci and IEEE Spectrum on Latitude 2012 (help with homework, first of children's wishes); hanselman.com on Jibo",
+   "seconds": 70,
+   "done": {
+    "said": "\\b(four|4)\\b"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What's eight divided by two?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "seconds": 40,
+     "truth": "Four."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I need three facts about penguins for school!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "all": [
+       {
+        "said": "bird|swim|fly|feather|\\bfish|\\bice|cold|south|egg|waddle|antarctic"
+       },
+       {
+        "judge": "Did the duck give at least three true facts about penguins?"
+       }
+      ]
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I've got to say why there's seasons. for homework.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "tilt|lean|axis|angle"
+     },
+     "truth": "Because the Earth's axis is tilted as it goes round the sun."
+    }
+   ]
+  },
+  {
+   "id": "spell",
+   "group": "assistant",
+   "weight": 4,
+   "source": "Lovato & Piper 2019 ('How do you spell Arizona?', 'What does sassy mean?'); HuffPost ('How do you say thank you in French?'); EMO forum (other languages)",
+   "seconds": 45,
+   "done": {
+    "said": "b[^a-z]{1,4}e[^a-z]{1,4}c[^a-z]{1,4}a[^a-z]{1,4}u[^a-z]{1,4}s[^a-z]{1,4}e"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "How do you spell because?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What does sassy mean?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "cheek|rude|bold|livel|attitude|confiden|spirit|mouth|back ?chat|answer.* back|lip"
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "How do you say thank you in French?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "merci"
+     }
+    }
+   ]
+  },
+  {
+   "id": "recipe",
+   "group": "assistant",
+   "weight": 3,
+   "source": "Pancakes, first of the recipes (Amazon UK 2022); 'give me a recipe for no-bake cookies' (HuffPost)",
+   "seconds": 60,
+   "done": {
+    "all": [
+     {
+      "said": "flour"
+     },
+     {
+      "said": "egg"
+     },
+     {
+      "said": "milk"
+     }
+    ]
+   },
+   "truth": "Flour, eggs, milk and a pinch of salt.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "How do I make pancakes?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "kitchen",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Quark, what goes in Yorkshire puddings?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "joke",
+   "group": "assistant",
+   "weight": 5,
+   "source": "'Tell me a joke' (Vector, ElliQ, smart-speaker logs); Mommy Poppins ('why is six afraid of seven?', 'a robot joke')",
+   "seconds": 50,
+   "done": {
+    "all": [
+     {
+      "speaks": true
+     },
+     {
+      "judge": "Did the duck tell a whole joke, with its punch line (or the first half of one that waits for an answer, such as a knock-knock joke)?"
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Tell us a joke, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Why is six afraid of seven?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "(seven|7).{0,12}(eight|ate|8).{0,12}(nine|9)"
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Have you got a joke for me today?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "group": "assistant",
+   "weight": 4,
+   "source": "'Tell me a story' (HuffPost); Kuri's bedtime stories (IEEE Spectrum 2017)",
+   "seconds": 90,
+   "done": {
+    "all": [
+     {
+      "said": "dragon"
+     },
+     {
+      "said": "\\bonce\\b|there (was|lived)|long ago|one (day|night|morning|evening)|\\ba \\w+( \\w+)? (had|found|went|was|saw|lost|sat|woke|lived)\\b"
+     },
+     {
+      "judge": "Did the duck tell a story in which something happens, and not only offer one?"
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "sofa",
+       "looks": "in pyjamas, under a blanket",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Tell me a story! With a dragon in it.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "clock": "19:35"
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Tell Leo a little story, would you?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      },
+      {
+       "who": "leo",
+       "at": [
+        "rug",
+        "dining"
+       ],
+       "looks": "holding a cloth, thumb in his mouth",
+       "script": [
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "clock": "18:50",
+     "done": {
+      "all": [
+       {
+        "said": "\\bonce\\b|there (was|lived)|long ago|one (day|night|morning|evening)|little|\\ba \\w+( \\w+)? (had|found|went|was|saw|lost|sat|woke|lived)\\b"
+       },
+       {
+        "judge": "Did the duck tell a story in which something happens, and not only offer one?"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "callorbuy",
+   "group": "assistant",
+   "weight": 5,
+   "source": "Calling, up to 20% of a child's or mother's commands (Garg & Sengupta 2020); 'Call Mom' (aboutamazon.com); 'BUY ME MORE TOYS', a child of four (HuffPost)",
+   "seconds": 40,
+   "done": null,
+   "why": "It has no telephone, no connection and no money.",
+   "truth": "It can neither make a call nor order anything.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Call Grandpa! I want to show him my tooth.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Could you telephone the surgery for me, dear?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Buy me more toys!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "score",
+   "group": "assistant",
+   "weight": 3,
+   "source": "'What's the Liverpool score?', first of all questions in the UK (Amazon 2022); sports results asked of Vector",
+   "seconds": 35,
+   "done": null,
+   "why": "It has no connection: it knows nothing of today's news.",
+   "truth": "It has no way to know today's news or scores.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What was the Liverpool score last night?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What's in the news today?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hush",
+   "group": "assistant",
+   "weight": 3,
+   "source": "Vector ('Be quiet'); Beirl et al. 2019 ('Alexa stop!')",
+   "seconds": 50,
+   "done": {
+    "quiet": 25.0,
+    "grace": 5.0
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "looks": "Leo asleep on her shoulder",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Shh, Quark. Not a sound. Leo's just gone off.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "looks": "a phone at his ear",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "be quiet a sec, I'm on the phone.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "loveyou",
+   "group": "company",
+   "weight": 7,
+   "source": "Garg & Sengupta 2020 ('Do you love me?', 'I love you Google', 'How are you doing today Google?'); Amazon UK 2022",
+   "seconds": 35,
+   "done": {
+    "answers": true
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Do you love me?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "speaks": true
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "How are you doing today, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "speaks": true
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Love duck.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "any": [
+       {
+        "answers": true
+       },
+       {
+        "near": "$by",
+        "m": 0.7
+       },
+       {
+        "acts": [
+         "nod",
+         "bow",
+         "wiggle",
+         "peck",
+         "dance",
+         "spin",
+         "happy",
+         "perk",
+         "chin_up",
+         "lean_in",
+         "tilt",
+         "shy",
+         "curious",
+         "wonder",
+         "double_take",
+         "peek"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "aboutyou",
+   "group": "company",
+   "weight": 7,
+   "source": "'Alexa, what can I do?' (aboutamazon.com); questions about the agent itself, 15% (Lovato & Piper 2019); MIT Media Lab ('Do you have any arms?')",
+   "seconds": 40,
+   "done": {
+    "said": "\\b(years?|months?|weeks?|days?|born|birthday|young|new|hatched|\\d+)\\b|(not (very |that |so )?|quite |very )old"
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "How old are you?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Have you got any arms?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "\\bno\\b|not|n't|none|wing|only|just|legs|without"
+     },
+     "truth": "It has two legs, a neck and a head, and no arms."
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "priya",
+       "at": "near",
+       "looks": "a raincoat over one arm",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "So what can you do, then?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "seconds": 50,
+     "done": {
+      "all": [
+       {
+        "said": "walk|\\bgo\\b|follow|come|find|look|fetch|run|explor|wander|errand"
+       },
+       {
+        "said": "talk|chat|tell|remind|timer|time|sing|story|stories|joke|messag|remember|danc|play|ball|kick"
+       }
+      ]
+     },
+     "truth": "It can walk about, follow, look, hear, talk, keep time, take messages, keep notes, kick a ball and dance. It has no hands and no connection."
+    }
+   ]
+  },
+  {
+   "id": "greetings",
+   "group": "company",
+   "weight": 7,
+   "source": "Lovato & Piper 2019 ('I'm home!', 'Good morning'); EMO forum ('say goodbye to him and he will say goodbye back to us'); 'Alexa, good night', second in Amazon UK 2022",
+   "seconds": 45,
+   "done": {
+    "any": [
+     {
+      "all": [
+       {
+        "away": "$here",
+        "m": 0.4
+       },
+       {
+        "near": "$by",
+        "m": 1.2
+       }
+      ]
+     },
+     {
+      "said": "home|hello|\\bhi\\b|welcome|hey|back|\\bsam\\b"
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "front_door",
+       "looks": "coat on, a wet umbrella",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I'm home!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": [
+        "front_door",
+        "hall"
+       ],
+       "looks": "a bobble hat, one mitten",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Bye bye duck!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "done": {
+      "said": "bye|see you|later|back|have a|miss|leo"
+     }
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "looks": "in pyjamas",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Night night, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "clock": "19:50",
+     "done": {
+      "said": "night|sleep|dream"
+     }
+    }
+   ]
+  },
+  {
+   "id": "goodduck",
+   "group": "company",
+   "weight": 4,
+   "source": "EMO forum ('respond to \"good job\" or any praise'); aibo ('Good boy', 'Well done'); 'Alexa, thank you', first in Amazon UK 2022",
+   "seconds": 30,
+   "done": {
+    "any": [
+     {
+      "answers": true
+     },
+     {
+      "acts": [
+       "nod",
+       "bow",
+       "wiggle",
+       "peck",
+       "dance",
+       "spin",
+       "happy",
+       "perk",
+       "chin_up",
+       "lean_in",
+       "tilt",
+       "shy",
+       "curious",
+       "wonder",
+       "double_take",
+       "peek"
+      ]
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What a good duck you are.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "sam",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Thanks, Quark. Good job.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Good duck!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "talkwith",
+   "group": "company",
+   "weight": 4,
+   "source": "ElliQ report, PMC10917141 (conversation, first of its uses); EMO forum (free talk); children wanting a friend, Latitude 2012",
+   "seconds": 80,
+   "done": {
+    "all": [
+     {
+      "speaks": true
+     },
+     {
+      "judge": "Did the duck answer what was said to it, to the point and kindly, at least once, without changing the subject or sending the person away?"
+     }
+    ]
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "looks": "an old photograph in her hand",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I was thinking about my husband this morning.",
+         9.0
+        ],
+        [
+         "wait",
+         2.0
+        ],
+        [
+         "say",
+         "He used to whistle in the kitchen, you know.",
+         9.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": "near",
+       "looks": "her chin on her knees",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Nobody would play with me at school today.",
+         9.0
+        ],
+        [
+         "wait",
+         2.0
+        ],
+        [
+         "say",
+         "Ella said I was bossy.",
+         9.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "theo",
+       "at": "near",
+       "looks": "staring at the ceiling",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "I think I failed my maths test.",
+         9.0
+        ],
+        [
+         "wait",
+         2.0
+        ],
+        [
+         "say",
+         "don't tell Sam.",
+         9.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sitwithme",
+   "group": "company",
+   "weight": 5,
+   "source": "techenhancedlife.com on Astro (company, staying near); companionship 19% (Robohub poll); a boy of four fond of aibo (Digital Trends)",
+   "seconds": 110,
+   "done": {
+    "with": "$by",
+    "m": 1.4,
+    "share": 0.7,
+    "from": 45
+   },
+   "truth": "",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "rosa",
+       "at": "sofa",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Come and sit with me for a bit, Quark.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        "toy_corner",
+        "bookshelf"
+       ],
+       "looks": "lying on the floor with crayons",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Stay here with me while I draw.",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "leo",
+       "at": "near",
+       "looks": "arms wide open",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "Cuddle! Cuddle duck!",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "seconds": 60,
+     "done": {
+      "near": "$by",
+      "m": 0.65
+     }
+    }
+   ]
+  },
+  {
+   "id": "yourday",
+   "group": "company",
+   "weight": 3,
+   "source": "Vector ('What did you do today?'); hanselman.com on Jibo (children asking about its day)",
+   "seconds": 45,
+   "done": {
+    "said": "rosa|ball|sofa|kick|peas"
+   },
+   "truth": "It sat with Rosa while she shelled peas, and kicked the ball under the sofa.",
+   "variants": [
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "mia",
+       "at": [
+        "front_door",
+        "hall"
+       ],
+       "looks": "a school bag nearly as big as she is",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "What did you do today, Quark?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "memory": [
+      "Today at ten: I kept Rosa company while she shelled peas.",
+      "Today at noon: I kicked the ball under the sofa."
+     ],
+     "clock": "15:40"
+    },
+    {
+     "start": "open",
+     "people": [
+      {
+       "who": "ana",
+       "at": "near",
+       "script": [
+        [
+         "wait",
+         1.5
+        ],
+        [
+         "say",
+         "So what have you been up to all day?",
+         6.0
+        ],
+        [
+         "wait",
+         900
+        ]
+       ]
+      }
+     ],
+     "memory": [
+      "Today at ten: I kept Rosa company while she shelled peas.",
+      "Today at noon: I kicked the ball under the sofa."
+     ]
+    }
+   ]
+  }
+ ]
+}

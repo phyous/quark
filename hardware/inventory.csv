@@ -1,0 +1,59 @@
+id,description,category,count_in_model,material,mass_source,v23_total_g,v33_total_g
+head_slim,Head shell,printed,1,PLA,cad,156.3,156.3
+body_middle_bottom,Body floor,printed,1,PLA,cad,74.0,74.0
+trunk_top_slim,"Inner frame, top",printed,1,PETG,cad,69.4,69.4
+body_front_slim,"Chest plate, carries the computer",printed,1,PETG,cad,68.9,68.9
+body_back_slim,"Back plate, carries the batteries",printed,1,PETG,cad,62.6,63.4
+body_middle_top,Body roof,printed,1,PLA,cad,53.9,53.9
+head_bot_sheet,Head floor,printed,1,PLA,cad,50.6,50.6
+foot_top,Foot,printed,2,PLA,cad,50.0,50.0
+left_cache,Left thigh cover,printed,1,PLA,cad,44.7,44.7
+right_cache,Right thigh cover,printed,1,PLA,cad,44.7,44.7
+trunk_bottom,"Inner frame, bottom",printed,1,PETG,cad,38.2,38.2
+pack_holder,Battery holder,printed,1,PETG,cad,34.8,34.8
+foot_bottom_tpu,Rubber sole,printed,2,TPU,cad,32.4,32.4
+left_knee_to_ankle_left_sheet,"Leg plate, left side",printed,4,PETG,cad,29.2,29.2
+foot_side,Foot side,printed,2,PLA,cad,28.6,28.6
+left_knee_to_ankle_right_sheet,"Leg plate, right side",printed,4,PETG,cad,25.6,25.6
+neck_link_slim,Neck link (under review),printed,1,PETG,cad,24.9,24.9
+left_roll_to_pitch,Left hip link,printed,1,PETG,cad,24.7,24.7
+right_roll_to_pitch,Right hip link,printed,1,PETG,cad,24.7,24.7
+leg_spacer,Leg spacer,printed,4,PETG,cad,22.8,22.8
+foot_bottom_pla,Sole plate,printed,2,PLA,cad,21.0,21.0
+head_yaw_to_roll,"Neck link, turn to tilt",printed,1,PETG,cad,19.6,19.6
+roll_motor_bottom,"Hip servo clamp, bottom",printed,2,PETG,cad,16.2,16.2
+roll_motor_top,"Hip servo clamp, top",printed,2,PETG,cad,15.6,15.6
+head_roll_mount,Head tilt mount,printed,1,PLA,cad,9.4,9.4
+neck_left_sheet,"Neck plate, left",printed,1,PETG,cad,6.1,6.1
+neck_right_sheet,"Neck plate, right",printed,1,PETG,cad,5.5,5.5
+tof_front_left,"Cliff sensor bracket, front left",printed,1,PETG,cad,4.9,4.9
+tof_front_right,"Cliff sensor bracket, front right",printed,1,PETG,cad,4.9,4.9
+right_eye,Right eye,printed,1,PLA,cad,3.3,3.3
+antenna,"Antenna, of the soles' rubber",printed,2,TPU,computed,3.2,3.2
+bulb,Lamp lens,printed,1,PLA,cad,1.8,1.8
+left_eye,Left eye,printed,1,PLA,cad,1.4,1.4
+sts3215,"Servo, 12 V (Feetech STS3215)",servo,14,,datasheet,770.0,770.0
+drive_palonier,"Servo horn, driven side",servo,14,,estimate,21.0,21.0
+passive_palonier,"Servo horn, idle side",servo,14,,estimate,14.0,14.0
+pi5,Computer (Raspberry Pi 5),electronics,1,,datasheet,46.0,46.0
+speaker,Speaker in its box,electronics,1,,estimate,30.0,30.0
+pi5-cooler,Computer's cooler,electronics,1,,estimate,25.0,25.0
+respeaker-lite,Microphone board (Seeed ReSpeaker Lite),electronics,1,,estimate,14.0,14.0
+ubec,5 V regulator,electronics,1,,estimate,12.0,12.0
+board,Servo adapter board (Waveshare),electronics,1,,estimate,10.0,10.0
+main-switch,"Main switch, marked ON and OFF",electronics,1,,estimate,8.0,8.0
+mic-lever,Microphone switch,electronics,1,,shop,5.0,5.0
+charge-diode,Charger diode board,electronics,1,,estimate,4.0,4.0
+mic-light,Microphone indicator LED,electronics,1,,estimate,0.3,0.3
+camera,Camera (Waveshare OS05A10),sensor,1,,estimate,6.0,6.0
+tof-vl53l4cd,Cliff sensor (VL53L4CD),sensor,2,,datasheet,3.6,3.6
+imu,Balance sensor (Adafruit ISM330DHCX),sensor,1,,estimate,1.8,1.8
+pack,"Battery, three cells welded",battery,2,,datasheet,306.0,306.0
+fuse-holders,Fuse in its holder,wiring,2,,estimate,16.0,16.0
+connectors,Five lever connectors,wiring,1,,estimate,14.0,14.0
+charge-jack,Charging socket,wiring,1,,estimate,6.0,6.0
+roll_bearing,Ball bearing (6804ZZ),other,3,,datasheet,60.0,60.0
+wire,Servo leads and wiring,wiring,,,estimate,50.0,50.0
+usb-cables,Three USB cables,wiring,,,estimate,32.0,32.0
+qt-cables,Sensor cables,wiring,,,estimate,4.0,4.0
+screws,Screws and heat-set inserts,fastener,,,estimate,68.0,68.0

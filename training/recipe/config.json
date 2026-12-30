@@ -1,0 +1,309 @@
+{
+  "args": {
+    "task": "flat_terrain_backlash",
+    "num_timesteps": 100000000,
+    "num_envs": 8192,
+    "num_evals": 3,
+    "num_eval_envs": 256,
+    "device": "mps",
+    "backend": "gpu",
+    "flat_floor": false,
+    "learner": "graph",
+    "cpu_loop": false,
+    "threads": null,
+    "seed": 202,
+    "output_dir": "work/training",
+    "resume": null,
+    "init_from": "training/recipe/parent.npz",
+    "preset": "rugged-slim",
+    "gait": "swift",
+    "robot": "",
+    "robot_torque": 1.0,
+    "set": [
+      "action_scale=0.6",
+      "scale_action_rate=-2.88",
+      "balance_obs=true",
+      "scale_impact=-200",
+      "scale_shake=-3.0",
+      "scale_power=-0.7",
+      "power_standing=4.0",
+      "scale_heat=-1.0",
+      "stand_crouch=1.0",
+      "scale_stand_still=-1.0",
+      "track_filter=0.6",
+      "push_magnitude_range=[0.2,1.1]",
+      "push_interval_range=[2,5]",
+      "tall_start=0.35",
+      "still_legs=true",
+      "stand_pose=[0,3,-27,50,-23]",
+      "stand_prob=0.3",
+      "tall_shove=true",
+      "roll_out=15.0",
+      "scale_alive=30.0",
+      "answer_asked=true",
+      "scale_tracking_lin_vel=16.0",
+      "scale_tracking_ang_vel=12.0",
+      "cmd_hard=true",
+      "imu_tilt=2.0",
+      "scale_answer=60.0",
+      "lin_vel_x=[-0.22,0.3]",
+      "encoders=true",
+      "noise_joints=0.005",
+      "noise_joint_vel=0.25",
+      "noise_accelerometer=0.3",
+      "lin_vel_x=[-0.28,0.36]",
+      "lin_vel_y=[-0.2,0.2]",
+      "scale_answer=160.0",
+      "scale_tracking_lin_vel=40.0",
+      "scale_tracking_ang_vel=30.0",
+      "ang_vel_yaw=[-2.1,2.1]"
+    ],
+    "world": [
+      "torque=[0.6,1.1]",
+      "joint_friction=[0.7,2.2]",
+      "gain=[0.75,1.15]",
+      "trunk_kg=[0.0,0.2]",
+      "slippery=[0.35,0.25,0.42]"
+    ],
+    "sim_dt": 0.002,
+    "learning_rate": 0.0001,
+    "critic_warmup": 30,
+    "mirror": 0.5,
+    "kl_target": 0.0,
+    "num_minibatches": 32,
+    "num_updates_per_batch": 2,
+    "unroll_length": 20,
+    "entropy_cost": 0.0007,
+    "discounting": 0.995,
+    "policy_hidden": [
+      512,
+      256,
+      128
+    ],
+    "value_hidden": [
+      512,
+      256,
+      128
+    ]
+  },
+  "ppo": {
+    "num_envs": 8192,
+    "unroll_length": 20,
+    "num_minibatches": 32,
+    "batch_size": 256,
+    "num_updates_per_batch": 2,
+    "discounting": 0.995,
+    "gae_lambda": 0.95,
+    "learning_rate": 0.0001,
+    "entropy_cost": 0.0007,
+    "clipping_epsilon": 0.2,
+    "max_grad_norm": 1.0,
+    "reward_scaling": 1.0,
+    "normalize_advantage": true,
+    "policy_hidden": [
+      512,
+      256,
+      128
+    ],
+    "value_hidden": [
+      512,
+      256,
+      128
+    ],
+    "min_std": 0.001,
+    "kl_target": 0.0,
+    "mirror": 0.5,
+    "lr_min": 1e-05,
+    "lr_max": 0.01
+  },
+  "env": {
+    "ctrl_dt": 0.02,
+    "sim_dt": 0.002,
+    "episode_length": 1000,
+    "action_scale": 0.6,
+    "dof_vel_scale": 0.05,
+    "max_motor_velocity": 4.92,
+    "noise_level": 1.0,
+    "action_min_delay": 0,
+    "action_max_delay": 4,
+    "noise_hip_pos": 0.03,
+    "noise_knee_pos": 0.05,
+    "noise_ankle_pos": 0.08,
+    "noise_joint_vel": 0.25,
+    "noise_joints": 0.005,
+    "encoders": true,
+    "noise_gyro": 0.1,
+    "noise_accelerometer": 0.3,
+    "scale_tracking_lin_vel": 40.0,
+    "scale_tracking_ang_vel": 30.0,
+    "scale_torques": 0.0,
+    "scale_action_rate": -2.88,
+    "scale_stand_still": -1.0,
+    "scale_alive": 30.0,
+    "scale_imitation": 0.6,
+    "tracking_sigma": 0.01,
+    "use_imitation_reward": true,
+    "imitate_own_frame": false,
+    "push_calm": [
+      0.0,
+      0.0
+    ],
+    "use_motor_speed_limits": true,
+    "push_enable": true,
+    "push_interval_range": [
+      2,
+      5
+    ],
+    "push_magnitude_range": [
+      0.2,
+      1.1
+    ],
+    "roll_out": 15.0,
+    "push_straight": 0.0,
+    "lin_vel_x": [
+      -0.28,
+      0.36
+    ],
+    "lin_vel_y": [
+      -0.2,
+      0.2
+    ],
+    "ang_vel_yaw": [
+      -2.1,
+      2.1
+    ],
+    "neck_pitch_range": [
+      -0.34,
+      1.1
+    ],
+    "head_pitch_range": [
+      -0.78,
+      0.78
+    ],
+    "head_yaw_range": [
+      -1.5,
+      1.5
+    ],
+    "head_roll_range": [
+      -0.5,
+      0.5
+    ],
+    "head_range_factor": 1.0,
+    "command_resample_steps": 150,
+    "head_follows_command": true,
+    "head_resample_prob": 0.02,
+    "stand_prob": 0.3,
+    "domain_randomization": true,
+    "clean_reset": true,
+    "track_filter": 0.6,
+    "track_sigma": [
+      0.003,
+      0.06
+    ],
+    "track_sigma_yaw": [
+      0.04,
+      0.6
+    ],
+    "scale_impact": -200,
+    "scale_shake": -3.0,
+    "scale_slip": -3.0,
+    "scale_power": -0.7,
+    "power_standing": 4.0,
+    "scale_jerk": 0.0,
+    "tall_start": 0.35,
+    "tall_shove": true,
+    "still_legs": true,
+    "still_beat": false,
+    "balance_obs": true,
+    "balance_tau": 0.7,
+    "balance_gain": 0.5,
+    "noise_odometry": 0.1,
+    "scale_answer": 160.0,
+    "lag_ms": [
+      [
+        0.1,
+        0,
+        12
+      ],
+      [
+        0.65,
+        12,
+        28
+      ],
+      [
+        0.2,
+        28,
+        50
+      ],
+      [
+        0.05,
+        50,
+        60
+      ]
+    ],
+    "servo_ramp": 5.2,
+    "lag_share": [],
+    "answer_asked": true,
+    "steady_lag": true,
+    "random_phase": true,
+    "reward_floor": -50.0,
+    "cmd_mix": true,
+    "cmd_second": false,
+    "cmd_first": false,
+    "cmd_hard": true,
+    "scale_clearance": 3.0,
+    "clearance_target": 0.016,
+    "scale_heat": -1.0,
+    "heat_tau": 3.0,
+    "heat_sustainable": 1.0,
+    "stand_pose": [
+      0,
+      3,
+      -27,
+      50,
+      -23
+    ],
+    "stand_crouch": 1.0,
+    "gait": "swift",
+    "robot": "",
+    "robot_torque": 1.0,
+    "head_clearance": true,
+    "servo_model": true,
+    "servo": null,
+    "servo_soc": [
+      1.0,
+      1.0
+    ],
+    "servo_temp": [
+      25.0,
+      25.0
+    ],
+    "scale_servo_heat": 0.0,
+    "scale_servo_hot": 0.0,
+    "servo_hot_from": 55.0,
+    "servo_obs": false,
+    "imu_tilt": 2.0,
+    "imu_lean": 0.0,
+    "imu_hold": 0.005,
+    "switch_late": 0.5,
+    "switch_wrong": 0.005,
+    "touch_guess": 0.8,
+    "touch_bias": 1.0,
+    "switch_dead": [
+      0.06,
+      0.04
+    ],
+    "push_head": 0.3,
+    "push_head_scale": 0.6,
+    "push_side": 0.05,
+    "push_lean": 0.2,
+    "lean_force": [
+      0.5,
+      3.5
+    ],
+    "past": 0,
+    "tell_robot": false,
+    "robot_obs": true,
+    "heat_by_torque": true
+  }
+}

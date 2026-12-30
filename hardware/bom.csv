@@ -1,0 +1,34 @@
+id,component_or_pack,quantity,v23_unit_usd,v33_unit_usd
+servo,Feetech STS3215 12 V (14 installed and one spare),15,20.90,20.90
+respeaker-lite,"Seeed ReSpeaker Lite, bare board, without XIAO",1,24.90,24.90
+speaker,"Mono Enclosed Speaker, 4 ohm 5 W, made for the ReSpeaker Lite (50 x 45 x 22 mm)",1,2.99,2.99
+servo-board,Waveshare Bus Servo Adapter (A),1,4.99,4.99
+servo-cables,"5264-3PIN servo cable set, 300 mm, six per set",1,1.99,1.99
+camera,Waveshare OS05A10 5MP USB Camera (A),1,29.99,29.99
+charger,"Charger, 12.6 V 2 A",1,6.99,6.99
+pi5,"Raspberry Pi 5, 2 GB",1,77.50,77.50
+pi5-cooler,Official Raspberry Pi Active Cooler,1,13.50,5.99
+imu,Adafruit ISM330DHCX breakout (4502),1,19.95,19.95
+tof,Adafruit VL53L4CD breakout (5396),2,14.95,14.95
+ubec,UBEC 5 V 3 A step-down converter (1385),1,9.95,9.95
+mic-lever,Adafruit 3221 SPDT toggle,1,0.95,0.95
+mic-light,"Warm white LED sequins (1758), five per set",1,3.95,3.95
+charge-jack,"Panel jack, Adafruit 610 (V23) or Same Sky PJ-011A (V33)",1,2.95,2.49
+charge-diode,Adafruit LM73100 ideal diode breakout (6359),1,4.95,4.95
+pack,"Protected LG MJ1 welded pack, 3S1P",2,26.99,26.99
+microsd,"32 GB microSD, SanDisk Ultra (V23) or Patriot LX (V33)",1,18.30,10.99
+usb-angled,"USB A to right-angled USB C, 1 ft (30 cm), data and power, three in a pack",1,7.99,7.99
+sensor-cables,"Qwiic/STEMMA QT I2C cable set, 14 per set",1,9.98,9.98
+main-switch,"Round rocker switch, 12 V 20 A DC, two pins, for a 20 mm hole, with its leads, five",1,5.98,5.98
+connectors,"WAGO 221 assortment, 12 per set",1,12.90,12.90
+filament-pla,"PLA, 1 kg (Polymaker)",1,16.98,16.98
+filament-petg,"PETG, 1 kg (Sunlu)",1,13.29,13.29
+filament-tpu,"TPU 95A, 250 g",1,8.99,8.99
+bearings,"6804ZZ bearings, 20 x 32 x 7 mm, pack of 5",1,8.69,8.69
+inserts,"M3 heat-set inserts, 5 mm outside, 4 mm long, 100",1,9.99,9.99
+screws-m3x8,"M3 x 8 mm socket-head screws, 100 per set",1,6.63,6.63
+screws-m2x10,"M2 x 10 mm socket-head screws, 100 per set",1,6.19,6.19
+fuse-holders,"Inline mini blade fuse holders, ten per set",1,11.99,11.99
+fuses,"Mini blade fuses (ATM), 10 A, 25",1,4.99,4.99
+loctite,"Loctite 243, blue",1,11.08,11.08
+sundries,"Cable ties, foam tape, heat shrink, glue",1,18.00,18.00

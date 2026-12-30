@@ -1,0 +1,450 @@
+{
+  "model": {
+    "about": "The numbers quark/parts.py load_specs() reads, for the servo and pack the build now uses (build home-12v): Feetech STS3215 12 V (ST-3215-C018) on three Molicel P30B cells. 'servo' and 'battery' are plain numbers; 'sources' gives each one's source and confidence.",
+    "build": "home-12v",
+    "servo": {
+      "rated_v": 12.0,
+      "stall_nm": 3.24,
+      "rated_nm": 0.98,
+      "kt": 2.249,
+      "r_ohm": 3.79,
+      "overload_share": 0.8,
+      "overload_s": 2.0,
+      "overload_limit": 0.2,
+      "temp_cut_c": 70.0,
+      "r_th": 14.5,
+      "c_th": 33.1,
+      "ambient_c": 32.0
+    },
+    "battery": {
+      "wh": 32.4,
+      "r_int": 0.25,
+      "ocv": [
+        [
+          0.0,
+          7.5
+        ],
+        [
+          0.0833,
+          8.73
+        ],
+        [
+          0.1667,
+          9.24
+        ],
+        [
+          0.25,
+          9.81
+        ],
+        [
+          0.3333,
+          10.38
+        ],
+        [
+          0.4167,
+          10.68
+        ],
+        [
+          0.5,
+          11.04
+        ],
+        [
+          0.5833,
+          11.31
+        ],
+        [
+          0.6667,
+          11.58
+        ],
+        [
+          0.75,
+          11.91
+        ],
+        [
+          0.8333,
+          12.18
+        ],
+        [
+          0.9167,
+          12.24
+        ],
+        [
+          1.0,
+          12.6
+        ]
+      ],
+      "cutoff_v": 8.35,
+      "cutoff_delay_s": 0.45,
+      "trip_a": 34.0,
+      "electronics_w": 8.9,
+      "cutoff_source": "SH367103X/016XY-AAE00, data sheet 2.2 p. 13 and 19: any one cell under 2.70 V +0.08, for 0.45 to 1.55 s; the chip of the slim duck's pack. The worst the data sheet allows"
+    },
+    "sources": {
+      "servo": {
+        "rated_v": {
+          "value": 12.0,
+          "unit": "V",
+          "source": "https://www.feetechrc.com/Data/feetechrc/upload/file/20260622/6391772519923113075854851.pdf",
+          "confidence": "datasheet"
+        },
+        "stall_nm": {
+          "value": 3.24,
+          "unit": "N m at 12 V",
+          "source": "https://robonine.com/smart-serial-servo-motor-comparison-robotics/",
+          "confidence": "measured-by-someone",
+          "note": "33 kg cm on a hanging scale at 2.8 A, one unit; the same lab's earlier test read 35. Datasheet 30 kg cm (2.94 N m). BAM's constants extrapolate to 6.5 to 8 N m, which no measurement supports: its rig never loaded the servo above 0.9 N m"
+        },
+        "rated_nm": {
+          "value": 0.98,
+          "unit": "N m",
+          "source": "https://www.feetechrc.com/Data/feetechrc/upload/file/20260622/6391772519923113075854851.pdf",
+          "confidence": "datasheet",
+          "note": "10 kg cm at 0.9 A"
+        },
+        "kt": {
+          "value": 2.249,
+          "unit": "N m/A",
+          "source": "https://github.com/Rhoban/bam/tree/main/bam/params/feetech_sts3215_12V",
+          "confidence": "measured-by-someone",
+          "note": "model M4; M1 to M6 give 2.22 to 2.31. Identified at loads up to 0.9 N m; the authors note that position logs fix kt/R and kt^2/R, and they kept the solution whose R matches the winding. Above that range torque per amp falls: 2.16 N m at 0.75 A, 3.24 N m at 2.8 A on a scale (https://robonine.com/smart-serial-servo-motor-comparison-robotics/), so at stall it is 1.16 N m/A (kt_at_stall)"
+        },
+        "r_ohm": {
+          "value": 3.79,
+          "unit": "ohm",
+          "source": "https://github.com/Rhoban/bam/tree/main/bam/params/feetech_sts3215_12V",
+          "confidence": "measured-by-someone",
+          "note": "model M4; M1 to M6 give 3.4 to 4.2. Check: 12 V / the measured 2.8 A stall current = 4.3"
+        },
+        "overload_share": {
+          "value": 0.8,
+          "unit": "of full output",
+          "source": "https://github.com/commanderfun/STS3215/blob/main/REGISTER_REFERENCE.md",
+          "confidence": "measured-by-someone",
+          "note": "register 36 = 80, read back from two factory 12 V units, firmware 3.10"
+        },
+        "overload_s": {
+          "value": 2.0,
+          "unit": "s",
+          "source": "https://github.com/commanderfun/STS3215/blob/main/REGISTER_REFERENCE.md",
+          "confidence": "measured-by-someone",
+          "note": "register 35 = 200; the unit (10 ms) is from Feetech's register table"
+        },
+        "overload_limit": {
+          "value": 0.2,
+          "unit": "share of torque kept once tripped",
+          "source": "https://github.com/commanderfun/STS3215/blob/main/REGISTER_REFERENCE.md",
+          "confidence": "measured-by-someone",
+          "note": "register 34 = 20"
+        },
+        "temp_cut_c": {
+          "value": 70.0,
+          "unit": "C",
+          "source": "https://github.com/commanderfun/STS3215/blob/main/REGISTER_REFERENCE.md",
+          "confidence": "measured-by-someone",
+          "note": "register 13 = 70 and the temperature bit is set in register 19. A bench test saw misbehaviour at 71 C on two occasions and no clean cut-out (https://robonine.com/testing-of-feetech-sts3215-servomotor-backlash-repeatability-and-torque/)"
+        },
+        "r_th": {
+          "value": 14.5,
+          "unit": "K/W",
+          "source": "https://github.com/tomwhipple/biped-robot/blob/HEAD/docs/design-v6/2026-11-25-servo-thermal.md",
+          "confidence": "measured-by-someone",
+          "note": "fitted to 40 hours of register logs from ten 12 V leg servos on a biped, against volts x current; 16 K/W (12.7 to 23.1) against that author's heat model. The hottest reading in those logs was 36 C, so at walking heat this is an extrapolation. My fit to the bench tests gave 13.6"
+        },
+        "c_th": {
+          "value": 33.1,
+          "unit": "J/K",
+          "source": "https://github.com/tomwhipple/biped-robot/blob/HEAD/docs/design-v6/2026-11-25-servo-thermal.md",
+          "confidence": "measured-by-someone",
+          "note": "time constant 8 minutes (7 to 11) divided by the thermal resistance"
+        },
+        "ambient_c": {
+          "value": 32.0,
+          "unit": "C",
+          "source": "https://github.com/tomwhipple/biped-robot/blob/HEAD/docs/design-v6/2026-11-25-servo-thermal.md",
+          "confidence": "measured-by-someone",
+          "note": "a 25 C room plus the 6.3 to 7.3 K the servo sits above the room when powered and idle"
+        }
+      },
+      "battery": {
+        "wh": {
+          "value": 32.4,
+          "unit": "W h",
+          "source": "https://fsaeonline.com/content/INR-18650-P30B-80111.pdf",
+          "confidence": "datasheet",
+          "note": "three cells of 10.8 W h"
+        },
+        "r_int": {
+          "value": 0.25,
+          "unit": "ohm, cells to servo rail",
+          "source": "estimate",
+          "confidence": "estimate",
+          "note": "two robots have been measured: 0.178 ohm on a three-cell biped with a low-resistance hobby pack (https://github.com/tomwhipple/biped-robot/blob/HEAD/docs/design-v6/2026-11-22-supply-resistance-estimate.md) and 0.28 ohm on a two-cell duck (https://github.com/maxmakesstuff/Open_Duck_Mini_Runtime/blob/Open-Duck-Supercharged-v2.5/docs/STABILITY_SUITE.md). This pack's parts add up to 0.10 to 0.14 ohm as far as the board (cells 51, holder contacts 8 to 45, BMS about 20, wire, fuse, switch and connectors about 23 milliohm); both measured robots show the board and servo leads add as much again. Range 0.18 to 0.30: measure it"
+        },
+        "ocv": {
+          "value": [
+            [
+              0.0,
+              7.5
+            ],
+            [
+              0.0833,
+              8.73
+            ],
+            [
+              0.1667,
+              9.24
+            ],
+            [
+              0.25,
+              9.81
+            ],
+            [
+              0.3333,
+              10.38
+            ],
+            [
+              0.4167,
+              10.68
+            ],
+            [
+              0.5,
+              11.04
+            ],
+            [
+              0.5833,
+              11.31
+            ],
+            [
+              0.6667,
+              11.58
+            ],
+            [
+              0.75,
+              11.91
+            ],
+            [
+              0.8333,
+              12.18
+            ],
+            [
+              0.9167,
+              12.24
+            ],
+            [
+              1.0,
+              12.6
+            ]
+          ],
+          "unit": "state of charge, V",
+          "source": "https://fsaeonline.com/content/INR-18650-P30B-80111.pdf",
+          "confidence": "datasheet",
+          "note": "the cell's 0.6 A discharge curve, times three"
+        },
+        "cutoff_v": {
+          "value": 8.35,
+          "unit": "V",
+          "source": "SH367103X/016XY-AAE00 datasheet, §2.2, pp. 13 and 19",
+          "confidence": "model assumption within quoted range"
+        },
+        "cutoff_delay_s": {
+          "value": 0.45,
+          "unit": "s",
+          "source": "SH367103X/016XY-AAE00 datasheet, §2.2, pp. 13 and 19",
+          "confidence": "model assumption within quoted range"
+        },
+        "trip_a": {
+          "value": 34.0,
+          "unit": "A",
+          "source": "Protection board listing B0HB91TLMM (legacy battery model)",
+          "confidence": "seller claim, unverified",
+          "note": "Peak current inferred from a stated 34–40 A range."
+        },
+        "electronics_w": {
+          "value": 8.9,
+          "unit": "W from the pack, average",
+          "source": "estimate",
+          "confidence": "estimate",
+          "note": "8.3 W of loads through the 5 V regulator at about 93% from 11 V in (it was 96% from 7.4 V)"
+        }
+      },
+      "battery_harsh": {
+        "wh": {
+          "value": 32.4,
+          "unit": "W h",
+          "source": "https://fsaeonline.com/content/INR-18650-P30B-80111.pdf",
+          "confidence": "datasheet",
+          "note": "three cells of 10.8 W h"
+        },
+        "r_int": {
+          "value": 0.25,
+          "unit": "ohm, cells to servo rail",
+          "source": "estimate",
+          "confidence": "estimate",
+          "note": "two robots have been measured: 0.178 ohm on a three-cell biped with a low-resistance hobby pack (https://github.com/tomwhipple/biped-robot/blob/HEAD/docs/design-v6/2026-11-22-supply-resistance-estimate.md) and 0.28 ohm on a two-cell duck (https://github.com/maxmakesstuff/Open_Duck_Mini_Runtime/blob/Open-Duck-Supercharged-v2.5/docs/STABILITY_SUITE.md). This pack's parts add up to 0.10 to 0.14 ohm as far as the board (cells 51, holder contacts 8 to 45, BMS about 20, wire, fuse, switch and connectors about 23 milliohm); both measured robots show the board and servo leads add as much again. Range 0.18 to 0.30: measure it"
+        },
+        "ocv": {
+          "value": [
+            [
+              0.0,
+              7.5
+            ],
+            [
+              0.0833,
+              8.73
+            ],
+            [
+              0.1667,
+              9.24
+            ],
+            [
+              0.25,
+              9.81
+            ],
+            [
+              0.3333,
+              10.38
+            ],
+            [
+              0.4167,
+              10.68
+            ],
+            [
+              0.5,
+              11.04
+            ],
+            [
+              0.5833,
+              11.31
+            ],
+            [
+              0.6667,
+              11.58
+            ],
+            [
+              0.75,
+              11.91
+            ],
+            [
+              0.8333,
+              12.18
+            ],
+            [
+              0.9167,
+              12.24
+            ],
+            [
+              1.0,
+              12.6
+            ]
+          ],
+          "unit": "state of charge, V",
+          "source": "https://fsaeonline.com/content/INR-18650-P30B-80111.pdf",
+          "confidence": "datasheet",
+          "note": "the cell's 0.6 A discharge curve, times three"
+        },
+        "cutoff_v": {
+          "value": 9.0,
+          "unit": "V",
+          "source": "Protection board listing B0HB91TLMM (legacy battery model)",
+          "confidence": "seller claim, unverified",
+          "note": "the seller gives 2.3 to 3.0 V a cell for this board's over-discharge cut; this is the cautious end. Unverified"
+        },
+        "cutoff_delay_s": {
+          "value": 0.1,
+          "unit": "s",
+          "source": "estimate",
+          "confidence": "estimate",
+          "note": "not stated for this board; boards of this kind act in 50 to 150 ms"
+        },
+        "trip_a": {
+          "value": 34.0,
+          "unit": "A",
+          "source": "Protection board listing B0HB91TLMM (legacy battery model)",
+          "confidence": "seller claim, unverified",
+          "note": "Peak current inferred from a stated 34–40 A range."
+        },
+        "electronics_w": {
+          "value": 8.9,
+          "unit": "W from the pack, average",
+          "source": "estimate",
+          "confidence": "estimate",
+          "note": "8.3 W of loads through the 5 V regulator at about 93% from 11 V in (it was 96% from 7.4 V)"
+        }
+      }
+    },
+    "servo_cautious": {
+      "about": "the same servo with torque per amp and resistance as measured at stall (3.24 N m at 2.8 A from 12 V). Self-consistent at stall and the harsh reading for heat: 0.9 N m RMS continuous. model.servo (BAM's constants) is the kind reading: 1.9. Run both; a moving knee is somewhere between. Pass these to ServoSpec in place of model.servo's.",
+      "kt": 1.156,
+      "r_ohm": 4.29
+    },
+    "battery_2pack": {
+      "about": "Two-pack simulation from V21 onward. Override the base battery capacity, effective series resistance and trip current.",
+      "wh": 64.8,
+      "r_int": 0.16,
+      "trip_a": 68.0
+    },
+    "battery_harsh": {
+      "wh": 32.4,
+      "r_int": 0.25,
+      "ocv": [
+        [
+          0.0,
+          7.5
+        ],
+        [
+          0.0833,
+          8.73
+        ],
+        [
+          0.1667,
+          9.24
+        ],
+        [
+          0.25,
+          9.81
+        ],
+        [
+          0.3333,
+          10.38
+        ],
+        [
+          0.4167,
+          10.68
+        ],
+        [
+          0.5,
+          11.04
+        ],
+        [
+          0.5833,
+          11.31
+        ],
+        [
+          0.6667,
+          11.58
+        ],
+        [
+          0.75,
+          11.91
+        ],
+        [
+          0.8333,
+          12.18
+        ],
+        [
+          0.9167,
+          12.24
+        ],
+        [
+          1.0,
+          12.6
+        ]
+      ],
+      "cutoff_v": 9.0,
+      "cutoff_delay_s": 0.1,
+      "trip_a": 34.0,
+      "electronics_w": 8.9,
+      "about": "until generation 20: a board like that of an older two-cell build, 9.0 V for 0.1 s"
+    }
+  }
+}
