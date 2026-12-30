@@ -1,0 +1,429 @@
+used for,source,pieces,author,title,terms,from
+trained: the word,Speech Commands v2,2549,"Pete Warden and thousands of volunteers, Google",the word stop,CC BY 4.0,http://download.tensorflow.org/data/speech_commands_v0.02.tar.gz
+trained: other words,Speech Commands v2,50000,"Pete Warden and thousands of volunteers, Google",34 other words,CC BY 4.0,http://download.tensorflow.org/data/speech_commands_v0.02.tar.gz
+trained: noise,Speech Commands v2,6,"Pete Warden and thousands of volunteers, Google",background noise,CC BY 4.0,http://download.tensorflow.org/data/speech_commands_v0.02.tar.gz
+trained: the word,"Multilingual Spoken Words Corpus, English",1918,"Mark Mazumder and others, MLCommons (from Common Voice, CC0, Mozilla)",the word stop,CC BY 4.0,https://huggingface.co/datasets/MLCommons/ml_spoken_words
+trained: other words,"Multilingual Spoken Words Corpus, English",24687,"Mark Mazumder and others, MLCommons (from Common Voice, CC0, Mozilla)","words that sound like it, and others",CC BY 4.0,https://huggingface.co/datasets/MLCommons/ml_spoken_words
+trained: other speech,LibriSpeech train-clean-100,5664,"Vassil Panayotov, Guoguo Chen, Daniel Povey, Sanjeev Khudanpur (from LibriVox, public domain)",sentences without the word,CC BY 4.0,https://www.openslr.org/12
+trained: other speech,LibriSpeech dev-clean,2689,"Vassil Panayotov, Guoguo Chen, Daniel Povey, Sanjeev Khudanpur (from LibriVox, public domain)",sentences without the word,CC BY 4.0,https://www.openslr.org/12
+trained: noise,"RIRS_NOISES, point-source noises",843,"contributors of freesound.org, by way of MUSAN",,public domain,https://www.openslr.org/28
+trained: rooms,"RIRS_NOISES, simulated small and medium rooms",3000,"Tom Ko, Vijayaditya Peddinti, Daniel Povey, Michael Seltzer, Sanjeev Khudanpur",,Apache-2.0,https://www.openslr.org/28
+rule fitted: rooms,"RIRS_NOISES, simulated small rooms",10,"Tom Ko, Vijayaditya Peddinti, Daniel Povey, Michael Seltzer, Sanjeev Khudanpur",,Apache-2.0,https://www.openslr.org/28
+rule fitted: the word,"Speech Commands v2, validation list",152,"Pete Warden and thousands of volunteers, Google",The word stop from validation speakers,CC BY 4.0,http://download.tensorflow.org/data/speech_commands_v0.02.tar.gz
+trained and fitted: its own voice,Piper voice en_US bryce,1,Bryce Beattie,Synthetic Quark responses and scripted evaluation dialogue,public domain,https://huggingface.co/rhasspy/piper-voices
+rule fitted: a family talking,"Kokoro-82M, six of its voices",6,hexgrad,Synthetic household dialogue for decision rule calibration,Apache-2.0,https://huggingface.co/hexgrad/Kokoro-82M
+trained and fitted: gears,freesound.org,1,HistoriCode97,recording 532695,CC0 1.0,https://freesound.org/s/532695/
+trained and fitted: gears,freesound.org,1,Magnesus,recording 729437,CC0 1.0,https://freesound.org/s/729437/
+trained and fitted: gears,freesound.org,1,plingativator,recording 188917,CC BY 4.0,https://freesound.org/s/188917/
+trained and fitted: gears,freesound.org,1,RunnerPack,recording 87038,CC BY 4.0,https://freesound.org/s/87038/
+trained: television,"FedFlix, films of the United States government",1,U.S. Atomic Energy Commission,SL-1 The Accident: Phases I and II,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.A13886VNB1
+trained: television,"FedFlix, films of the United States government",1,U.S. Navy,Why Calibrate,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.AVA14173VNB1
+trained: television,"FedFlix, films of the United States government",1,U.S. Patent and Trademark Office (USPTO),From Dreams to Reality - A Tribute to Minority Inventors,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.AVA16247VNB1
+trained: television,"FedFlix, films of the United States government",1,U.S. Coast Guard,"Aerial and Boat Views of Amtrak Train Derailment, Mobile, Alabama",public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.AVA21271VNB1
+trained: television,"FedFlix, films of the United States government",1,Central Intelligence Agency,Symposium on Intelligence and the Cuban Missle Crisis 1962,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.PB94780186
+trained: television,"FedFlix, films of the United States government",1,National Park Service,The California Gray Whale (Revised),public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava01336vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of the Army,Nuremberg,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava02601vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of War,True Glory,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava02725vnb1
+trained: television,"FedFlix, films of the United States government",1,NASA,Time of Apollo,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava03129vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of Energy,Wind: An Energy Alternative,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava04039vnb1
+trained: television,"FedFlix, films of the United States government",1,U.S. Army,Let There Be Light,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava04168vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of the Air Force,There Is a Way (Revised),public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava04597vnb1
+trained: television,"FedFlix, films of the United States government",1,U.S. Navy,Contact Ambush,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava04620vnb1
+trained: television,"FedFlix, films of the United States government",1,U.S. Army,Vietnam Crucible,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava06050vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of War,Know Your Ally - Britain,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava06858vnb1
+trained: television,"FedFlix, films of the United States government",1,U.S. Army,Air Brakes - Principles of Operation,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava07923-vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of Defense,Why Vietnam?,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava08194vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of Transportation,How Airplanes Fly,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava08357vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of the Army,Wings for This Man,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava08663vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of Education,"Elements of Tempering, Normalizing, and Annealing",public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava08799vnb1
+trained: television,"FedFlix, films of the United States government",1,National Archives and Records Administration,Atomic Attack,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava09891vnb1
+trained: television,"FedFlix, films of the United States government",1,U.S. Army,The Fighting First,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava10749vnb1
+trained: television,"FedFlix, films of the United States government",1,Federal Civil Defense Administration,Duck and Cover,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava11109vnb1
+trained: television,"FedFlix, films of the United States government",1,United States Information Service,John F. Kennedy: Years of Lightning/Day of Drums,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava11312vnb1
+trained: television,"FedFlix, films of the United States government",1,National Oceanic and Atmospheric Administration,Climate Factor,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava11754vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of War,Target for Today,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava11757vnb1
+trained: television,"FedFlix, films of the United States government",1,U.S. Postal Inspection Service,Safety - It's Your Responsibility,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava11950vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of Agriculture,A Lady Called Camille,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava11983vnb1
+trained: television,"FedFlix, films of the United States government",1,NASA,Laser Safety,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava13574vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of the Navy,Operations Crossroads,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava13712vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of Energy,Response to Mechanical Shock,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava15026-vnb1
+trained: television,"FedFlix, films of the United States government",1,National Park Service,Fighter for Freedom: The Frederick Douglass Story,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava16378vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of Defense,A Hurricane Called Betsy,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava16542vnb1
+trained: television,"FedFlix, films of the United States government",1,U.S. Army,Unique War,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava17237vnb1
+trained: television,"FedFlix, films of the United States government",1,Food and Drug Administration,FDA Approved - The Slide Show,public domain (licenses/publicdomain/zero/1.0),https://archive.org/details/gov.ntis.ava17487vnb1
+trained: television,"FedFlix, films of the United States government",1,Food and Drug Administration,Fred and the Voice of Food Safety: How to Avoid Food-Borne Illness,public domain (licenses/publicdomain/zero/1.0),https://archive.org/details/gov.ntis.ava18185vnb1
+trained: television,"FedFlix, films of the United States government",1,National Aeronautics and Space Administration,Space Flight: Application of Orbital Mechanics,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava18245vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of War,December 7th (Long Version),public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava18528vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of the Navy,This is Korea (Parts 1 and 2),public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava18577vnb1
+trained: television,"FedFlix, films of the United States government",1,Federal Law Enforcement Training Center,Strip Search,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava18921vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of Justice,Range Safety,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava18925vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of the Air Force,Tuskegee Airman Tribute,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava19065vnb1
+trained: television,"FedFlix, films of the United States government",1,Federal Law Enforcement Training Center,Rural Surveillance,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava19234vnb1
+trained: television,"FedFlix, films of the United States government",1,National Park Service,Cataloochee - The Center of the World,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava19375vnb1
+trained: television,"FedFlix, films of the United States government",1,National Park Service,National Parks: An American Legacy,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava19377vnb1
+trained: television,"FedFlix, films of the United States government",1,United States Forest Service,Trail of Tragedy: The Excavation of the Donner Party Site,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava19387vnb1
+trained: television,"FedFlix, films of the United States government",1,National Park Service,Spanish Empire in the New World,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava19470vnb1
+trained: television,"FedFlix, films of the United States government",1,National Institutes of Health,Basic Medical Pathology - Acute Inflammation II: Biochemical Mediators,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava19665vnb1
+trained: television,"FedFlix, films of the United States government",1,National Institutes of Health,Panic Disorder: Stories of Hope,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava19710vnb1
+trained: television,"FedFlix, films of the United States government",1,United States Navy,Trial by Fire: A Carrier Fights for Life,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava19833vnb1
+trained: television,"FedFlix, films of the United States government",1,Department of the Army,African Americans in World War II: Legacy of Patriotism and Valor,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava20001vnb1
+trained: television,"FedFlix, films of the United States government",1,U.S. Air Force,The F-16 (was SR-71),public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava20320-vnb1
+trained: television,"FedFlix, films of the United States government",1,U.S. Air Force,F-15,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava20321-vnb1
+trained: television,"FedFlix, films of the United States government",1,U.S. Air Force,"The SR-71 (updated, was F-16)",public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava20323-vnb1
+trained: television,"FedFlix, films of the United States government",1,Federal Law Enforcement Training Center,Rounds of Authority,public domain (publicdomain/zero/1.0),https://archive.org/details/gov.ntis.ava20354vnb1
+trained: television,"FedFlix, films of the United States government",1,Federal Law Enforcement Training Center,.40 Caliber Cartridge,public domain (publicdomain/zero/1.0),https://archive.org/details/gov.ntis.ava20399vnb1
+trained: television,"FedFlix, films of the United States government",1,U.S. Army,The Pleasure of Your Company: Military Etiquette and Grooming,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava20403vnb1
+trained: television,"FedFlix, films of the United States government",1,Federal Law Enforcement Training Center,The Expandable Baton,public domain (publicdomain/zero/1.0),https://archive.org/details/gov.ntis.ava20437vnb1
+trained: television,"FedFlix, films of the United States government",1,U.S. Army,Animals for Research - Establishing and Maintaining a Disease-Free Animal Colony,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava20697vnb1
+trained: television,"FedFlix, films of the United States government",1,U.S. Marine Corps,Fundamentals of Rifle Marksmanship,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava21011vnb1
+trained: television,"FedFlix, films of the United States government",1,U.S. Army,Riot Control Agents-Medical Management of Chemical and Biological Casualties,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava21026vnb1
+trained: television,"FedFlix, films of the United States government",1,Federal Judicial Center,An Introduction to the Patent System,public domain (publicdomain/zero/1.0),https://archive.org/details/gov.ntis.ava21157vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,NASA,Automobile Tire Hydroplaning,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.AVA1295VNB1
+rule fitted: television,"FedFlix, films of the United States government",1,National Institutes of Health,Robot Reality,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.AVA19272
+rule fitted: television,"FedFlix, films of the United States government",1,Environmental Protection Agency,"Spill Prevention Control and Countermeasure Training Series, Highlights: Protecting the Environment from Oil Spills",public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.AVA19901
+rule fitted: television,"FedFlix, films of the United States government",1,United States Forest Service,Of Ice and Fire: The Mono Basin,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.a19389vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,National Park Service,Americans: 1776,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava01335vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,National Park Service,Giant Sequoia,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava03599vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,National Park Service,Fantastic Yellowstone,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava04043vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,United States Navy,Star Identification,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava04119vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,United States Navy,History of the U.S. Navy - World Wide Naval Operations,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava04335vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,National Institutes of Health,Rape: Caring for the Adult Female Victim,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava06317vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,U.S. Navy,Boilers and Their Operation,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava12760vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,Federal Security Agency,Principles of Refrigeration,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava12779vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,National Park Service,Allegheny Portage Railroad,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava14159vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,National Park Service,Tower of Stone,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava14709vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,Department of Agriculture,Africanized Bee Alert,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava14949vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,United States Information Service,Human Body (Spanish),public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava16782vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,National Park Service,St. John Virgin Islands National park,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava18223vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,USDA,Vision of the Wild,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava18890vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,Food and Drug Administration,Dirty Little Secrets - Kitchen Food Safety,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava19664vnb1.01
+rule fitted: television,"FedFlix, films of the United States government",1,U.S. Air Force,Tactical Air Power,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava20906vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,Federal Judicial Center,Financial Investigation - Fundamentals,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava21336vnb1
+rule fitted: television,"FedFlix, films of the United States government",1,Department of the Navy,Submarine Officer,public domain (licenses/publicdomain),https://archive.org/details/gov.ntis.ava21384vnb1
+trained: music,MUSAN music-fma-0001,1,Airglow,Cepheid Disk,Attribution License,http://freemusicarchive.org/music/Airglow/Memory_Bank
+trained: music,MUSAN music-fma-0002,1,Airglow,Electrifying Landscape,Attribution License,http://freemusicarchive.org/music/Airglow/Memory_Bank
+trained: music,MUSAN music-fma-0003,1,Airglow,Blueshift,Attribution License,http://freemusicarchive.org/music/Airglow/Memory_Bank
+trained: music,MUSAN music-fma-0004,1,Airglow,Far Apart,Attribution License,http://freemusicarchive.org/music/Airglow/Memory_Bank
+trained: music,MUSAN music-fma-0005,1,Airglow,Lisa,Attribution License,http://freemusicarchive.org/music/Airglow/Memory_Bank
+trained: music,MUSAN music-fma-0006,1,Alecs Band,I Don't Think,Attribution License,http://freemusicarchive.org/music/Alecs_Band/none_given_1794
+trained: music,MUSAN music-fma-0007,1,Alecs Band,Well Water,Attribution License,http://freemusicarchive.org/music/Alecs_Band/none_given_1794
+trained: music,MUSAN music-fma-0008,1,Alecs Band,A Young Griffin Boyle In Drag,Attribution License,http://freemusicarchive.org/music/Alecs_Band/none_given_1794
+trained: music,MUSAN music-fma-0009,1,Alecs Band,Young Adult Friction,Attribution License,http://freemusicarchive.org/music/Alecs_Band/none_given_1794
+trained: music,MUSAN music-fma-0010,1,Arne Huseby,Stormy Blues by Arne Huseby is licensed under a Attribution 3.0 International License.,Attribution 3.0 International License,http://freemusicarchive.org/music/arnebhus/arnebhus_-_Singles/
+trained: music,MUSAN music-fma-0011,1,Arne Huseby,Warm Duck Shuffle by Arne Huseby is licensed under a Attribution 3.0 International License.,Attribution 3.0 International License,http://freemusicarchive.org/music/arnebhus/arnebhus_-_Singles/
+trained: music,MUSAN music-fma-0012,1,BrokeMC,Doom Days,Attribution 3.0 United States License,http://freemusicarchive.org/music/BrokeMC/Seeing_Things
+trained: music,MUSAN music-fma-0120,1,US Army Blues,,Public Domain Mark 1.0 License,http://freemusicarchive.org/music/US_Army_Blues/Live_At_Blues_Alley/
+trained: music,MUSAN music-fma-0122,1,US Army Blues,,Public Domain Mark 1.0 License,http://freemusicarchive.org/music/US_Army_Blues/Live_At_Blues_Alley/
+trained: music,MUSAN music-fma-0124,1,US Army Blues,,Public Domain Mark 1.0 License,http://freemusicarchive.org/music/US_Army_Blues/Live_At_Blues_Alley/
+trained: music,MUSAN music-fma-0013,1,BrokeMC,Dust In my Attic,Attribution 3.0 United States License,http://freemusicarchive.org/music/BrokeMC/Seeing_Things
+trained: music,MUSAN music-fma-0014,1,BrokeMC,Every Damn Day People,Attribution 3.0 United States License,http://freemusicarchive.org/music/BrokeMC/Seeing_Things
+trained: music,MUSAN music-fma-0015,1,BrokeMC,The Discovery,Attribution 3.0 United States License,http://freemusicarchive.org/music/BrokeMC/Seeing_Things
+trained: music,MUSAN music-fma-0016,1,BrokeMC,Follow That,Attribution 3.0 United States License,http://freemusicarchive.org/music/BrokeMC/Seeing_Things
+trained: music,MUSAN music-fma-0017,1,Bryan Mathys,Daydreaming of The South,Attribution License,http://freemusicarchive.org/music/Bryan_Mathys/Wild_Heart
+trained: music,MUSAN music-fma-0018,1,Bryan Mathys,Hard Miles,Attribution License,http://freemusicarchive.org/music/Bryan_Mathys/Wild_Heart
+trained: music,MUSAN music-fma-0019,1,Bryan Mathys,It's Not Hard to Get Lost,Attribution License,http://freemusicarchive.org/music/Bryan_Mathys/Wild_Heart
+trained: music,MUSAN music-fma-0020,1,Bryan Mathys,Wild Heart,Attribution License,http://freemusicarchive.org/music/Bryan_Mathys/Wild_Heart
+trained: music,MUSAN music-fma-0029,1,Fabian Measures,Feels Like Home,Attribution License,http://freemusicarchive.org/music/Fabian_Measures/Emotion_Music
+trained: music,MUSAN music-fma-0030,1,Fabian Measures,Hanami (花見),Attribution License,http://freemusicarchive.org/music/Fabian_Measures/Emotion_Music
+trained: music,MUSAN music-fma-0031,1,Fabian Measures,Higekitekina (悲劇的な),Attribution License,http://freemusicarchive.org/music/Fabian_Measures/Emotion_Music
+trained: music,MUSAN music-fma-0032,1,Fabian Measures,Melody of The Strings,Attribution License,http://freemusicarchive.org/music/Fabian_Measures/Emotion_Music
+trained: music,MUSAN music-fma-0033,1,Fabian Measures,Subtle Library,Attribution License,http://freemusicarchive.org/music/Fabian_Measures/Emotion_Music
+trained: music,MUSAN music-fma-0034,1,Factory Sounds,Spiderman works for US postal,Attribution License,http://freemusicarchive.org/music/Factory_Sounds/baby_boys_summer_1411
+trained: music,MUSAN music-fma-0035,1,Factory Sounds,Dookage Storm,Attribution License,http://freemusicarchive.org/music/Factory_Sounds/baby_boys_summer_1411
+trained: music,MUSAN music-fma-0036,1,Factory Sounds,Brush the sCrufF off,Attribution License,http://freemusicarchive.org/music/Factory_Sounds/baby_boys_summer_1411
+trained: music,MUSAN music-fma-0037,1,Factory Sounds,Fox News Encounters logistics,Attribution License,http://freemusicarchive.org/music/Factory_Sounds/baby_boys_summer_1411
+trained: music,MUSAN music-fma-0038,1,Factory Sounds,Xenophones,Attribution License,http://freemusicarchive.org/music/Factory_Sounds/baby_boys_summer_1411
+trained: music,MUSAN music-fma-0039,1,Factory Sounds,The Titular Jam,Attribution License,http://freemusicarchive.org/music/Factory_Sounds/baby_boys_summer_1411
+trained: music,MUSAN music-fma-0040,1,Factory Sounds,.May Again,Attribution License,http://freemusicarchive.org/music/Factory_Sounds/baby_boys_summer_1411
+trained: music,MUSAN music-fma-0041,1,Factory Sounds,Modulative,Attribution License,http://freemusicarchive.org/music/Factory_Sounds/baby_boys_summer_1411
+trained: music,MUSAN music-fma-0042,1,Hi Rez,Don't Fuck Witcha Ft. Young Scolla (Prod. Joel Johnston),Attribution License,http://freemusicarchive.org/music/Hi-Rez/Lost_Time
+trained: music,MUSAN music-fma-0043,1,Hi Rez,Race With Time (Prod. Joel Johnston),Attribution License,http://freemusicarchive.org/music/Hi-Rez/Lost_Time
+trained: music,MUSAN music-fma-0044,1,Hi Rez,Better Place (Prod. by Instinctz Beats),Attribution License,http://freemusicarchive.org/music/Hi-Rez/Lost_Time
+trained: music,MUSAN music-fma-0045,1,Hi Rez,Dark Thoughts (Prod. Joel Johnston),Attribution License,http://freemusicarchive.org/music/Hi-Rez/Lost_Time
+trained: music,MUSAN music-fma-0046,1,Hi Rez,Throw It Up Ft. BDG (Prod. Joel Johnston),Attribution License,http://freemusicarchive.org/music/Hi-Rez/Lost_Time
+trained: music,MUSAN music-fma-0047,1,Hi Rez,The Remedy (Prod. Joel Johnston),Attribution License,http://freemusicarchive.org/music/Hi-Rez/Lost_Time
+trained: music,MUSAN music-fma-0058,1,Jason,12 MORNINGS,Attribution 3.0 United States License,http://audionautix.com/index.
+trained: music,MUSAN music-fma-0059,1,Jason,ACOUSTIC BLUES,Attribution 3.0 United States License,http://audionautix.com/index.
+trained: music,MUSAN music-fma-0060,1,Jason,HOEDOWN,Attribution 3.0 United States License,http://audionautix.com/index.
+trained: music,MUSAN music-fma-0061,1,Jason,WORDS,Attribution 3.0 United States License,http://audionautix.com/index.
+trained: music,MUSAN music-fma-0067,1,Josh Woodward,Fight the Sea,Attribution License,http://www.joshwoodward.com/
+trained: music,MUSAN music-fma-0068,1,Josh Woodward,Cherry,Attribution License,http://www.joshwoodward.com/
+trained: music,MUSAN music-fma-0069,1,Josh Woodward,Can't Take Our Love Away,Attribution License,http://www.joshwoodward.com/
+trained: music,MUSAN music-fma-0070,1,Josh Woodward,Big Disco Ball (Instrumental Version),Attribution License,http://www.joshwoodward.com/
+trained: music,MUSAN music-fma-0071,1,Josh Woodward,The Pawnbroker's Stepdaughter,Attribution License,http://www.joshwoodward.com/
+trained: music,MUSAN music-fma-0072,1,Josh Woodward,Shower Scene (Instrumental Version),Attribution License,http://www.joshwoodward.com/
+trained: music,MUSAN music-fma-0073,1,Josh Woodward,Thanks For Coming,Attribution License,http://www.joshwoodward.com/
+trained: music,MUSAN music-fma-0079,1,Kellee Maize,Owl Time (J. Glaze and Udachi Remix),Attribution License,http://freemusicarchive.org/music/Kellee_Maize/The_Remixes
+trained: music,MUSAN music-fma-0080,1,Kellee Maize,Fact Is Remix (J. Glaze and Udachi Remix),Attribution License,http://freemusicarchive.org/music/Kellee_Maize/The_Remixes
+trained: music,MUSAN music-fma-0081,1,Kelly Latimore,Prelude,Attribution License,http://freemusicarchive.org/music/Kelly_Latimore/Prelude
+trained: music,MUSAN music-fma-0074,1,Kellee Maize,In Tune (J. Glaze Remix),Attribution License,http://freemusicarchive.org/music/Kellee_Maize/The_Remixes
+trained: music,MUSAN music-fma-0075,1,Kellee Maize,I Insist (J. Glaze Remix),Attribution License,http://freemusicarchive.org/music/Kellee_Maize/The_Remixes
+trained: music,MUSAN music-fma-0076,1,Kellee Maize,Mad Humans (J. Glaze Remix),Attribution License,http://freemusicarchive.org/music/Kellee_Maize/The_Remixes
+trained: music,MUSAN music-fma-0077,1,Kellee Maize,Big Plans (J. Glaze Remix),Attribution License,http://freemusicarchive.org/music/Kellee_Maize/The_Remixes
+trained: music,MUSAN music-fma-0078,1,Kellee Maize,Catch Me (J. Glaze Remix),Attribution License,http://freemusicarchive.org/music/Kellee_Maize/The_Remixes
+trained: music,MUSAN music-fma-0082,1,Kelly Latimore,Snacilep Gnivid ot Edo,Attribution License,http://freemusicarchive.org/music/Kelly_Latimore/Prelude
+trained: music,MUSAN music-fma-0083,1,Kelly Latimore,Useful and Useless,Attribution License,http://freemusicarchive.org/music/Kelly_Latimore/Prelude
+trained: music,MUSAN music-fma-0084,1,Kelly Latimore,Fields of Phosphene,Attribution License,http://freemusicarchive.org/music/Kelly_Latimore/Prelude
+trained: music,MUSAN music-fma-0085,1,Kelly Latimore,Armitage,Attribution License,http://freemusicarchive.org/music/Kelly_Latimore/Prelude
+trained: music,MUSAN music-fma-0086,1,Kelly Latimore,No More Solos,Attribution License,http://freemusicarchive.org/music/Kelly_Latimore/Prelude
+trained: music,MUSAN music-fma-0087,1,Kelly Latimore,Tuning,Attribution License,http://freemusicarchive.org/music/Kelly_Latimore/Prelude
+trained: music,MUSAN music-fma-0097,1,Quiet Music for Tiny Robots,Tiny Robot Armies,CC BY 4.0,http://freemusicarchive.org/music/Quiet_Music_for_Tiny_Robots/The_February_Album
+trained: music,MUSAN music-fma-0098,1,Quiet Music for Tiny Robots,"No Tears, No Rust",CC BY 4.0,http://freemusicarchive.org/music/Quiet_Music_for_Tiny_Robots/The_February_Album
+trained: music,MUSAN music-fma-0099,1,Quiet Music for Tiny Robots,You Were My Robot Lover,CC BY 4.0,http://freemusicarchive.org/music/Quiet_Music_for_Tiny_Robots/The_February_Album
+trained: music,MUSAN music-fma-0100,1,Quiet Music for Tiny Robots,Quiet,CC BY 4.0,http://freemusicarchive.org/music/Quiet_Music_for_Tiny_Robots/The_February_Album
+trained: music,MUSAN music-fma-0101,1,Rolemusic,Bacterial Love,Attribution License,http://freemusicarchive.org/music/Rolemusic/Pop_Singles_Compilation_2014
+trained: music,MUSAN music-fma-0102,1,Rolemusic,Ants,Attribution License,http://freemusicarchive.org/music/Rolemusic/Pop_Singles_Compilation_2014
+trained: music,MUSAN music-fma-0103,1,Rolemusic,Python,Attribution License,http://freemusicarchive.org/music/Rolemusic/Pop_Singles_Compilation_2014
+trained: music,MUSAN music-fma-0112,1,Three Jolly Rogues,Holly And The Ivy,Attribution 3.0 United States License,http://freemusicarchive.org/music/Hi-Rez/Lost_Time
+trained: music,MUSAN music-fma-0113,1,Tricky Diesel,Don't You Worry,Attribution License,http://freemusicarchive.org/music/Tricky_Diesel/Give_Me_a_Beat
+trained: music,MUSAN music-fma-0114,1,Tricky Diesel,Heat,Attribution License,http://freemusicarchive.org/music/Tricky_Diesel/Give_Me_a_Beat
+trained: music,MUSAN music-fma-0115,1,Tricky Diesel,Yup,Attribution License,http://freemusicarchive.org/music/Tricky_Diesel/Give_Me_a_Beat
+trained: music,MUSAN music-fma-0116,1,Tricky Diesel,Freestyle Joint,Attribution License,http://freemusicarchive.org/music/Tricky_Diesel/Give_Me_a_Beat
+trained: music,MUSAN music-fma-0117,1,Tricky Diesel,My Love,Attribution License,http://freemusicarchive.org/music/Tricky_Diesel/Give_Me_a_Beat
+trained: music,MUSAN music-fma-0118,1,US Army Blues,,Public Domain Mark 1.0 License,http://freemusicarchive.org/music/US_Army_Blues/Live_At_Blues_Alley/
+trained: music,MUSAN music-fma-0119,1,US Army Blues,,Public Domain Mark 1.0 License,http://freemusicarchive.org/music/US_Army_Blues/Live_At_Blues_Alley/
+trained: music,MUSAN music-fma-0121,1,US Army Blues,,Public Domain Mark 1.0 License,http://freemusicarchive.org/music/US_Army_Blues/Live_At_Blues_Alley/
+trained: music,MUSAN music-fma-0123,1,US Army Blues,Live At Blues Alley by U.S. Army Blues is licensed under a Public Domain Mark 1.0 License.,Public Domain Mark 1.0 License,http://freemusicarchive.org/music/US_Army_Blues/Live_At_Blues_Alley/
+trained: music,MUSAN music-fma-0000,1,Airglow,Memory Bank,Attribution License,http://freemusicarchive.org/music/Airglow/Memory_Bank
+trained: music,MUSAN music-fma-wa-0001,1,"Aaron Dunn, Clementi",Muzio Clementi's Sonatina No. 1 in C Major by Aaron Dunn is licensed under a Public Domain License.,Public Domain License,http://freemusicarchive.org/music/Aaron_Dunn/Muzio_Clementis_Sonatina_No_1_in_C_Major
+trained: music,MUSAN music-fma-wa-0002,1,"Aaron Dunn, Clementi",,Public Domain License,http://freemusicarchive.org/music/Aaron_Dunn/Muzio_Clementis_Sonatina_No_1_in_C_Major
+trained: music,MUSAN music-fma-wa-0029,1,"Brendan Kinsella, Mozart",Mozart's Piano Sonata in B-flat Major by Brendan Kinsella is licensed under a Public Domain License.,Public Domain License,http://freemusicarchive.org/music/Brendan_Kinsella/Mozarts_Piano_Sonata_in_B-flat_Major/
+trained: music,MUSAN music-fma-wa-0030,1,"Brendan Kinsella, Mozart",Mozart's Sonata No. 13 in B-flat Major by Brendan Kinsella is licensed under a Public Domain License.,Public Domain License,http://freemusicarchive.org/music/Brendan_Kinsella/Mozarts_Piano_Sonata_in_B-flat_Major/
+trained: music,MUSAN music-fma-wa-0031,1,"Brendan Kinsella, Mozart",,Public Domain License,http://freemusicarchive.org/music/Brendan_Kinsella/Mozarts_Piano_Sonata_in_B-flat_Major/
+trained: music,MUSAN music-fma-wa-0032,1,"Daniel Veesey, Beethoven",,Public Domain License,http://freemusicarchive.org/music/Daniel_Veesey/
+trained: music,MUSAN music-fma-wa-0033,1,"Daniel Veesey, Beethoven",,Public Domain License,http://freemusicarchive.org/music/Daniel_Veesey/
+trained: music,MUSAN music-fma-wa-0034,1,"Daniel Veesey, Beethoven",,Public Domain License,http://freemusicarchive.org/music/Daniel_Veesey/
+trained: music,MUSAN music-fma-wa-0035,1,"Daniel Veesey, Beethoven",,Public Domain License,http://freemusicarchive.org/music/Daniel_Veesey/
+trained: music,MUSAN music-fma-wa-0036,1,"Daniel Veesey, Beethoven",,Public Domain License,http://freemusicarchive.org/music/Daniel_Veesey/
+trained: music,MUSAN music-fma-wa-0037,1,"Daniel Veesey, Beethoven",,Public Domain License,http://freemusicarchive.org/music/Daniel_Veesey/
+trained: music,MUSAN music-fma-wa-0038,1,"Daniel Veesey, Beethoven",Beethoven's Sonata No. 11 in B Flat Major by Daniel Veesey is licensed under a Public Domain License.,Public Domain License,http://freemusicarchive.org/music/Daniel_Veesey/
+trained: music,MUSAN music-fma-wa-0039,1,"Daniel Veesey, Beethoven",Beethoven's Sonata No. 1 In F Minor by Daniel Veesey is licensed under a Public Domain License.,Public Domain License,http://freemusicarchive.org/music/Daniel_Veesey/
+trained: music,MUSAN music-fma-wa-0040,1,"Daniel Veesey, Beethoven",Beethoven's Sonata No. 13 in E Flat Major by Daniel Veesey is licensed under a Public Domain License.,Public Domain License,http://freemusicarchive.org/music/Daniel_Veesey/
+trained: music,MUSAN music-fma-wa-0041,1,"Daniel Veesey, Beethoven",,Public Domain License,http://freemusicarchive.org/music/Daniel_Veesey/
+trained: music,MUSAN music-fma-wa-0057,1,"Kevin MacLeod, Pachelbel",,Attribution License,http://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler
+trained: music,MUSAN music-fma-wa-0042,1,"Daniel Veesey, Beethoven",,Public Domain License,http://freemusicarchive.org/music/Daniel_Veesey/
+trained: music,MUSAN music-fma-wa-0043,1,"Daniel Veesey, Beethoven",,Public Domain License,http://freemusicarchive.org/music/Daniel_Veesey/
+trained: music,MUSAN music-fma-wa-0044,1,"Weinberger, Mahler",,Attribution License,http://freemusicarchive.org/music/Jason_Weinberger__the_WCFSO/Jason_Weinberger__the_Waterloo-Cedar_Falls_Symphony_Orchestra/
+trained: music,MUSAN music-fma-wa-0045,1,"Weinberger, Debussy",,Attribution License,http://freemusicarchive.org/music/Jason_Weinberger__the_WCFSO/Jason_Weinberger__the_Waterloo-Cedar_Falls_Symphony_Orchestra/
+trained: music,MUSAN music-fma-wa-0056,1,"Kevin MacLeod, Saint Saens",,Attribution License,http://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler
+trained: music,MUSAN music-fma-wa-0058,1,"Kevin MacLeod, Rossini",,Attribution License,http://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler
+trained: music,MUSAN music-fma-wa-0060,1,"Kevin MacLeod, Bach",,Attribution License,http://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler
+trained: music,MUSAN music-fma-wa-0062,1,"Kevin MacLeod, Bach",,Attribution License,http://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler
+trained: music,MUSAN music-fma-wa-0064,1,"Kevin MacLeod, Bach",,Attribution License,http://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler
+trained: music,MUSAN music-fma-wa-0066,1,"Kevin MacLeod, Beethoven",,Attribution License,http://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler
+trained: music,MUSAN music-fma-wa-0068,1,"Kevin MacLeod, Strauss",,Attribution License,http://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler
+trained: music,MUSAN music-fma-wa-0069,1,"Kevin MacLeod, Wagner",Classical Sampler by Kevin MacLeod is licensed under a Creative Commons Attribution License.,Attribution License,http://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler
+trained: music,MUSAN music-fma-wa-0072,1,"Skidmore, Mussorgsky",kidmore_College_Orchestra_-_01_-_Promenade_Allegro_giusto_nel_modo_russico_senza_allegrezza_ma.mp3,Public Domain License,http://freemusicarchive.org/music/Skidmore_College_Orchestra/Mussorgskys_Pictures_at_an_Exhibition/
+trained: music,MUSAN music-fma-wa-0074,1,"Skidmore, Mussorgsky",,Public Domain License,http://freemusicarchive.org/music/Skidmore_College_Orchestra/Mussorgskys_Pictures_at_an_Exhibition/
+trained: music,MUSAN music-fma-wa-0076,1,"Skidmore, Mussorgsky",,Public Domain License,http://freemusicarchive.org/music/Skidmore_College_Orchestra/Mussorgskys_Pictures_at_an_Exhibition/
+trained: music,MUSAN music-fma-wa-0078,1,"Skidmore, Mussorgsky",,Public Domain License,http://freemusicarchive.org/music/Skidmore_College_Orchestra/Mussorgskys_Pictures_at_an_Exhibition/
+trained: music,MUSAN music-fma-wa-0080,1,"Skidmore, Mussorgsky",,Public Domain License,http://freemusicarchive.org/music/Skidmore_College_Orchestra/Mussorgskys_Pictures_at_an_Exhibition/
+trained: music,MUSAN music-fma-wa-0082,1,"Skidmore, Mussorgsky",,Public Domain License,http://freemusicarchive.org/music/Skidmore_College_Orchestra/Mussorgskys_Pictures_at_an_Exhibition/
+trained: music,MUSAN music-fma-wa-0084,1,"Tudor Consort, Scarlatti",,Attribution 3.0 International License,http://freemusicarchive.org/music/The_Tudor_Consort/Stabat_Mater_-_Domenico_Scarlatti
+trained: music,MUSAN music-fma-wa-0086,1,"Tudor Consort, Scarlatti",,Attribution 3.0 International License,http://freemusicarchive.org/music/The_Tudor_Consort/Stabat_Mater_-_Domenico_Scarlatti
+trained: music,MUSAN music-fma-wa-0088,1,"Tudor Consort, Scarlatti",,Attribution 3.0 International License,http://freemusicarchive.org/music/The_Tudor_Consort/Stabat_Mater_-_Domenico_Scarlatti
+trained: music,MUSAN music-fma-wa-0090,1,"Tudor Consort, Scarlatti",,Attribution 3.0 International License,http://freemusicarchive.org/music/The_Tudor_Consort/Stabat_Mater_-_Domenico_Scarlatti
+trained: music,MUSAN music-fma-wa-0092,1,"Tudor Consort, Scarlatti",Stabat Mater - Domenico Scarlatti by The Tudor Consort is licensed under a Attribution 3.0 International License.,Attribution 3.0 International License,http://freemusicarchive.org/music/The_Tudor_Consort/Stabat_Mater_-_Domenico_Scarlatti
+trained: music,MUSAN music-fma-wa-0046,1,"Weinberger, Mozart",wcfsymphony In Concert by Jason Weinberger & wcfsymphony is licensed under a Creative Commons Attribution License.,Attribution License,http://freemusicarchive.org/music/Jason_Weinberger__the_WCFSO/Jason_Weinberger__the_Waterloo-Cedar_Falls_Symphony_Orchestra/
+trained: music,MUSAN music-fma-wa-0055,1,"Kevin MacLeod, Saint Saens",,Attribution License,http://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler
+trained: music,MUSAN music-fma-wa-0059,1,"Kevin MacLeod, Holst",,Attribution License,http://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler
+trained: music,MUSAN music-fma-wa-0061,1,"Kevin MacLeod, Bach",,Attribution License,http://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler
+trained: music,MUSAN music-fma-wa-0063,1,"Kevin MacLeod, Bach",,Attribution License,http://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler
+trained: music,MUSAN music-fma-wa-0065,1,"Kevin MacLeod, Bach",,Attribution License,http://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler
+trained: music,MUSAN music-fma-wa-0067,1,"Kevin MacLeod, Tchaikovsky",,Attribution License,http://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler
+trained: music,MUSAN music-fma-wa-0070,1,"Kevin MacLeod, Wagner",,Attribution License,http://freemusicarchive.org/music/Kevin_MacLeod/Classical_Sampler
+trained: music,MUSAN music-fma-wa-0073,1,"Skidmore, Mussorgsky",,Public Domain License,http://freemusicarchive.org/music/Skidmore_College_Orchestra/Mussorgskys_Pictures_at_an_Exhibition/
+trained: music,MUSAN music-fma-wa-0075,1,"Skidmore, Mussorgsky",,Public Domain License,http://freemusicarchive.org/music/Skidmore_College_Orchestra/Mussorgskys_Pictures_at_an_Exhibition/
+trained: music,MUSAN music-fma-wa-0077,1,"Skidmore, Mussorgsky",,Public Domain License,http://freemusicarchive.org/music/Skidmore_College_Orchestra/Mussorgskys_Pictures_at_an_Exhibition/
+trained: music,MUSAN music-fma-wa-0079,1,"Skidmore, Mussorgsky",,Public Domain License,http://freemusicarchive.org/music/Skidmore_College_Orchestra/Mussorgskys_Pictures_at_an_Exhibition/
+trained: music,MUSAN music-fma-wa-0081,1,"Skidmore, Mussorgsky",,Public Domain License,http://freemusicarchive.org/music/Skidmore_College_Orchestra/Mussorgskys_Pictures_at_an_Exhibition/
+trained: music,MUSAN music-fma-wa-0083,1,"Tudor Consort, Scarlatti",,Attribution 3.0 International License,http://freemusicarchive.org/music/The_Tudor_Consort/Stabat_Mater_-_Domenico_Scarlatti
+trained: music,MUSAN music-fma-wa-0085,1,"Tudor Consort, Scarlatti",,Attribution 3.0 International License,http://freemusicarchive.org/music/The_Tudor_Consort/Stabat_Mater_-_Domenico_Scarlatti
+trained: music,MUSAN music-fma-wa-0087,1,"Tudor Consort, Scarlatti",,Attribution 3.0 International License,http://freemusicarchive.org/music/The_Tudor_Consort/Stabat_Mater_-_Domenico_Scarlatti
+trained: music,MUSAN music-fma-wa-0089,1,"Tudor Consort, Scarlatti",,Attribution 3.0 International License,http://freemusicarchive.org/music/The_Tudor_Consort/Stabat_Mater_-_Domenico_Scarlatti
+trained: music,MUSAN music-fma-wa-0091,1,"Tudor Consort, Scarlatti",,Attribution 3.0 International License,http://freemusicarchive.org/music/The_Tudor_Consort/Stabat_Mater_-_Domenico_Scarlatti
+trained: music,MUSAN music-fma-wa-0000,1,"Aaron Dunn, Clementi",,Public Domain License,http://freemusicarchive.org/music/Aaron_Dunn/Muzio_Clementis_Sonatina_No_1_in_C_Major
+trained: music,MUSAN music-hd-0023,1,"Museopen, Dvorak","Slavonic, String Quartet No. 10, 1st Mvt. - classic Antonín Dvořák",Public Domain,http://www.hdclassicalmusic.com/browse/?by=performer&id_performer=5
+trained: music,MUSAN music-hd-0025,1,"Museopen, Dvorak","Slavonic, String Quartet No. 10, 3rd Mvt. - passionate, emotional",Public Domain,http://www.hdclassicalmusic.com/browse/?by=performer&id_performer=5
+trained: music,MUSAN music-hd-0026,1,"Museopen, Dvorak","Slavonic, String Quartet No. 10, 4th Mvt. (Finale) - Antonín Dvořák",Public Domain,http://www.hdclassicalmusic.com/browse/?by=performer&id_performer=5
+trained: music,MUSAN music-hd-0027,1,"Czech Natl Symphony, Brahms","Brahms' Last Symphony: Symphony No. 4 in E Minor, Op. 98, 1st",Public Domain,http://www.hdclassicalmusic.com/browse/?by=performer&id_performer=3
+trained: music,MUSAN music-hd-0028,1,"Czech Natl Symphony, Brahms","Brahms' Last Symphony: Symphony No. 4 in E Minor, Op. 98, 2nd Mvt",Public Domain,http://www.hdclassicalmusic.com/browse/?by=performer&id_performer=3
+trained: music,MUSAN music-hd-0029,1,"Czech Natl Symphony, Brahms","Brahms' Last Symphony: Symphony No. 4 in E Minor, Op. 98, 3rd Mvt",Public Domain,http://www.hdclassicalmusic.com/browse/?by=performer&id_performer=3
+trained: music,MUSAN music-hd-0030,1,"Czech Natl Symphony, Brahms","Brahms' Last Symphony: Symphony No. 4 in E Minor, Op. 98, 4th Mvt",Public Domain,http://www.hdclassicalmusic.com/browse/?by=performer&id_performer=3
+trained: music,MUSAN music-hd-0034,1,"Museopen, Hayden","String Quartet In D, Op. 645, H 363, Lark - Joseph Haydn",Public Domain,http://www.hdclassicalmusic.com/browse/?by=performer&id_performer=5
+trained: music,MUSAN music-hd-0039,1,"Kevin MacLoad, Erik Satie",Gymnopedie No. 1,CC BY 3.0,http://www.hdclassicalmusic.com/listen/?id_song=512
+trained: music,MUSAN music-hd-0040,1,"Jon Sayles, Purcell","Aufzug - Entry Dance from ""The Fairy Queen"" (Henry Purcell)",Public Domain,http://www.hdclassicalmusic.com/browse/?by=performer&id_performer=149
+trained: music,MUSAN music-hd-0042,1,"Jon Sayles, Purcell",Hornpipe from the Faerie Queene - Purcell,Public Domain,http://www.hdclassicalmusic.com/browse/?by=performer&id_performer=149
+trained: music,MUSAN music-hd-0043,1,"Jon Sayles, Monteverdi",O' Rosetta - Claudio Monteverdi,Public Domain,http://www.hdclassicalmusic.com/listen/?id_song=577
+trained: music,MUSAN music-hd-0044,1,"Jon Sayles, Philips",Composer:Peter Philips,Public Domain,http://www.hdclassicalmusic.com/listen/?id_song=578
+trained: music,MUSAN music-hd-0045,1,"Jon Sayles, Dowland",What If I Never Speed - John Dowland,Public Domain,http://www.hdclassicalmusic.com/listen/?id_song=586
+trained: music,MUSAN music-hd-0046,1,"Jon Sayles, Bach","Ich will dir mein herze, St Matthew Passion - Bach (Guitar)",Public Domain,http://www.hdclassicalmusic.com/browse/?by=performer&id_performer=149
+trained: music,MUSAN music-hd-0047,1,"Jon Sayles, Bach","Blute nur, St. Matthew Passion - Bach (Guitar)",Public Domain,http://www.hdclassicalmusic.com/browse/?by=performer&id_performer=149
+trained: music,MUSAN music-hd-0052,1,"Shelley Katz, Bach",Composer:Johann Sebastian Bach,Public Domain,http://www.hdclassicalmusic.com/listen/?id_song=6
+trained: music,MUSAN music-hd-0024,1,"Museopen, Dvorak","Slavonic, String Quartet No. 10, 2nd Mvt. - elegant, sublime, Dvořák",Public Domain,http://www.hdclassicalmusic.com/browse/?by=performer&id_performer=5
+trained: music,MUSAN music-hd-0041,1,"Jon Sayles, Bevin",Browning - Elway Bevin,Public Domain,http://www.hdclassicalmusic.com/listen/?id_song=570
+trained: music,MUSAN music-jamendo-0042,1,Bod,infradrums,Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a85814/male-magnetics
+trained: music,MUSAN music-jamendo-0043,1,Bod,komodovegan,Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a85814/male-magnetics
+trained: music,MUSAN music-jamendo-0044,1,Bod,lensflares,Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a85814/male-magnetics
+trained: music,MUSAN music-jamendo-0045,1,Bod,morphium drill,Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a85814/male-magnetics
+trained: music,MUSAN music-jamendo-0046,1,Bod,optical spasm,Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a85814/male-magnetics
+trained: music,MUSAN music-jamendo-0101,1,Jos Carillo,DIRECTO AL SOL,Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a137608/directo-al-sol
+trained: music,MUSAN music-jamendo-0102,1,Jos Carillo,EL HOMBRE FELIZ,Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a137608/directo-al-sol
+trained: music,MUSAN music-jamendo-0103,1,Jos Carillo,EN SILENCO,Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a137608/directo-al-sol
+trained: music,MUSAN music-jamendo-0104,1,Jos Carillo,ESPERAR,Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a137608/directo-al-sol
+trained: music,MUSAN music-jamendo-0105,1,Jos Carillo,MACANUDO,Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a137608/directo-al-sol
+trained: music,MUSAN music-jamendo-0106,1,Jos Carillo,COMO UN ARBOL VIEJO,Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a137608/directo-al-sol
+trained: music,MUSAN music-jamendo-0119,1,Latasha Lee,LatashanLee,Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a77214/latashanlee
+trained: music,MUSAN music-jamendo-0136,1,Melanie Ungar,Deeper For You,Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a144705/what-is-love
+trained: music,MUSAN music-jamendo-0137,1,Melanie Ungar,Lets Start Again,Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a144705/what-is-love
+trained: music,MUSAN music-jamendo-0138,1,Melanie Ungar,"Madly, Deeply",Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a144705/what-is-love
+trained: music,MUSAN music-jamendo-0139,1,Melanie Ungar,One Day,Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a144705/what-is-love
+trained: music,MUSAN music-jamendo-0140,1,Melanie Ungar,Open,Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a144705/what-is-love
+trained: music,MUSAN music-jamendo-0141,1,Melanie Ungar,What Is Love,Attribution 3.0 Unported / CC BY 3.0,https://www.jamendo.com/en/list/a144705/what-is-love
+trained: music,MUSAN music-rfm-0001,1,Kevin MacLeod,Airport Lounge,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0002,1,Kevin MacLeod,Aitech,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0003,1,Kevin MacLeod,Ambler,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0004,1,Kevin MacLeod,As I Figure,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0005,1,Kevin MacLeod,Babylon,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0006,1,Kevin MacLeod,Backed Vibes,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0007,1,Kevin MacLeod,Basement Floor,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0008,1,Kevin MacLeod,Bass Vibes,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0009,1,Kevin MacLeod,Bass Walker,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0010,1,Kevin MacLeod,Beach Bum,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0011,1,Kevin MacLeod,Bet You Can ver 2,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0012,1,Kevin MacLeod,Big Rock,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0013,1,Kevin MacLeod,Blipotron,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0014,1,Kevin MacLeod,Blue Scorpion,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0015,1,Kevin MacLeod,Breakdown,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0016,1,Kevin MacLeod,Broken Reality,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0017,1,Kevin MacLeod,Cephalopod,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0018,1,Kevin MacLeod,Chipper Doodle,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0019,1,Kevin MacLeod,Cipher2,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0020,1,Kevin MacLeod,Club Diver,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0021,1,Kevin MacLeod,Cold Funk,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0022,1,Kevin MacLeod,Cool Blast,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0023,1,Kevin MacLeod,Cool Hard Facts,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0024,1,Kevin MacLeod,Cool Vibes,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0025,1,Kevin MacLeod,Corncob,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0026,1,Kevin MacLeod,Covert Affair,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0027,1,Kevin MacLeod,Cut and Dry,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0028,1,Kevin MacLeod,Cut and Run,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0029,1,Kevin MacLeod,Cut Trance,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0030,1,Kevin MacLeod,Dance Monster,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0031,1,Kevin MacLeod,Dances and Dames,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0032,1,Kevin MacLeod,DD Groove,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0033,1,Kevin MacLeod,Dead Drop,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0034,1,Kevin MacLeod,Deliberate Thought,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0035,1,Kevin MacLeod,Dirt Rhodes,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0036,1,Kevin MacLeod,Dispersion Relation,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0037,1,Kevin MacLeod,Double O,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0038,1,Kevin MacLeod,EDM Detection Mode,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0039,1,Kevin MacLeod,Eighties Action,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0042,1,Kevin MacLeod,El Magicia,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0041,1,Kevin MacLeod,Electro Sketch,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0040,1,Kevin MacLeod,Electrodoodle,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0043,1,Kevin MacLeod,Exhilarate,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0044,1,Kevin MacLeod,Exit the Premises,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0045,1,Kevin MacLeod,Faster Does It,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0046,1,Kevin MacLeod,Feelin Good,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0047,1,Kevin MacLeod,Future Cha Cha,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0048,1,Kevin MacLeod,Gearhead,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0049,1,Kevin MacLeod,George Street Shuffle,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0050,1,Kevin MacLeod,Go Cart,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0051,1,Kevin MacLeod,Groove Grove,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0052,1,Kevin MacLeod,Half Bit,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0053,1,Kevin MacLeod,Happy Bee,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0054,1,Kevin MacLeod,Hep Cats,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0055,1,Kevin MacLeod,Highlight Reel,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0056,1,Kevin MacLeod,Hot Swing,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0057,1,Kevin MacLeod,How it Begins,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0058,1,Kevin MacLeod,Hustle,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0059,1,Kevin MacLeod,Hypnothis,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0061,1,Kevin MacLeod,I Feel You,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0062,1,Kevin MacLeod,I Knew a Guy,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0060,1,Kevin MacLeod,Ice Flow,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0063,1,Kevin MacLeod,Iron Bacon,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0064,1,Kevin MacLeod,Itty Bitty 8 Bit,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0065,1,Kevin MacLeod,Jaunty Gumption,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0066,1,Kevin MacLeod,Kick Shock,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0067,1,Kevin MacLeod,Killing Time,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0068,1,Kevin MacLeod,Klockworx,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0069,1,Kevin MacLeod,Kool Kats,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0070,1,Kevin MacLeod,Last Kiss Goodnight,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0071,1,Kevin MacLeod,Latin Industries,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0072,1,Kevin MacLeod,Level Up,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0073,1,Kevin MacLeod,Lightless Dawn,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0074,1,Kevin MacLeod,Local Forecast,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0075,1,Kevin MacLeod,Long Stroll,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0076,1,Kevin MacLeod,Long Time Coming,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0077,1,Kevin MacLeod,Malt Shop Bop,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0078,1,Kevin MacLeod,Matt's Blues,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0079,1,Kevin MacLeod,Mellowtron,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0080,1,Kevin MacLeod,Mining by Moonlight,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0081,1,Kevin MacLeod,Misuse,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0082,1,Kevin MacLeod,Motherlode,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0083,1,Kevin MacLeod,Motivator,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0084,1,Kevin MacLeod,Move Forward,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0085,1,Kevin MacLeod,MTA,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0087,1,Kevin MacLeod,Neo Western,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0086,1,Kevin MacLeod,Neolith,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0088,1,Kevin MacLeod,New Friendly,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0089,1,Kevin MacLeod,Nile's Blues,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0090,1,Kevin MacLeod,No Good Layabout,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0092,1,Kevin MacLeod,On the Ground,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0091,1,Kevin MacLeod,One Sly Move,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0093,1,Kevin MacLeod,Opportunity Walks,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0094,1,Kevin MacLeod,Ouroboros,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0095,1,Kevin MacLeod,Pamgaea,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0096,1,Kevin MacLeod,Phat Sketch,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0097,1,Kevin MacLeod,Pilot Error,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0098,1,Kevin MacLeod,Pinball Spring,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0099,1,Kevin MacLeod,Porch Blues,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0100,1,Kevin MacLeod,Presenterator,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0101,1,Kevin MacLeod,Pump Sting,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0102,1,Kevin MacLeod,Pure Attitude,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0103,1,Kevin MacLeod,Raw,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0104,1,Kevin MacLeod,Ready Aim Fire,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0105,1,Kevin MacLeod,Reformat,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0106,1,Kevin MacLeod,RetroFuture Clean,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0107,1,Kevin MacLeod,Rhinoceros,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0108,1,Kevin MacLeod,Riptide,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0110,1,Kevin MacLeod,Rock on Chicago,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0111,1,Kevin MacLeod,Rock Over London,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0109,1,Kevin MacLeod,Rocket,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0112,1,Kevin MacLeod,Rollin at 5,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0113,1,Kevin MacLeod,Sax Rock and Roll,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0114,1,Kevin MacLeod,Secrets of the Schoolyard,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0115,1,Kevin MacLeod,Severe Tire Damage,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0116,1,Kevin MacLeod,Shiny Tech2,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0117,1,Kevin MacLeod,Show Your Moves,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0118,1,Kevin MacLeod,Sidewalk Shade,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0119,1,Kevin MacLeod,Silly Fun,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0120,1,Kevin MacLeod,Slow Burn,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0121,1,Kevin MacLeod,Sock Hop,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0122,1,Kevin MacLeod,Space Fighter Loop,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0123,1,Kevin MacLeod,Spacial Harvest,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0124,1,Kevin MacLeod,Summon the Rawk,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0125,1,Kevin MacLeod,Sunflower Dance Party,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0145,1,Kevin MacLeod,Winter Reflections,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0146,1,Kevin MacLeod,Zap Beat,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0000,1,Kevin MacLeod,8bit Dungeon Boss,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0126,1,Kevin MacLeod,Super Friendly,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0127,1,Kevin MacLeod,Surf Inspector,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0128,1,Kevin MacLeod,Sweeter Vermouth,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0129,1,Kevin MacLeod,Take the Lead,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0130,1,Kevin MacLeod,Tech Talk,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0132,1,Kevin MacLeod,The Way Out,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0131,1,Kevin MacLeod,Theme for Harold var 3,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0133,1,Kevin MacLeod,Thinking Out Loud,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0134,1,Kevin MacLeod,Tranquility,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0135,1,Kevin MacLeod,Trips It,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0136,1,Kevin MacLeod,Twisted,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0137,1,Kevin MacLeod,Ultralounge,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0138,1,Kevin MacLeod,Unwritten Return,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0139,1,Kevin MacLeod,Vegas Glitz,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0140,1,Kevin MacLeod,Vibe Ace,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0141,1,Kevin MacLeod,Video Dungeon Crawl,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0142,1,Kevin MacLeod,Wah Game Loop,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0143,1,Kevin MacLeod,Welcome to the Show,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues
+trained: music,MUSAN music-rfm-0144,1,Kevin MacLeod,Whiskey on the Mississippi,CC BY 3.0,http://incompetech.com/music/royalty-free/index.html?genre=Blues

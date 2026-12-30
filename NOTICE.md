@@ -1,6 +1,6 @@
 # Credits and third-party notices
 
-Quark's original code is Copyright (c) 2026 phyous, released under the
+Quark's original code, movement weights and training parent are Copyright (c) 2026 phyous, released under the
 [MIT License](LICENSE). Keep the copyright and permission notice with copies
 or substantial portions. The components below retain their own terms.
 
@@ -58,6 +58,15 @@ Quark's [dance table](quark/show/people.npz) retargets motion from the
 The [source notes](quark/show/people.json) record the clips and terms.
 CMU permits redistribution and inclusion in commercial products. Do not
 resell the data directly, even in converted form.
+
+## Spoken “stop” detector
+
+Quark's [keyword model](assets/stop/stop.onnx) and [decision rule](assets/stop/stop.json)
+use speech, background sounds and simulated room acoustics from multiple sources.
+Keep the [source credits and reuse terms](assets/stop/STOP-SOURCES.md) and
+[attribution table](assets/stop/STOP-SOURCES.csv) with the model and any
+modified versions. The training recordings are excluded. Their individual
+licenses continue to apply to the source material.
 
 ## Meet Quark
 

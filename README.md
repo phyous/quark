@@ -2,7 +2,7 @@
 
 A robot duck learning to walk, get back up and help around a simulated home.
 
-[**▶ Watch Meet Quark with sound · 1 min**](https://quark-duck.agent-alpha.workers.dev/media/films/film-g23-meet-quark-072f4411.mp4) · [Live site](https://quark-duck.agent-alpha.workers.dev/) · [Talk to Quark](https://quark-duck.agent-alpha.workers.dev/playground) · [Remix guide](docs/remix.md) · [Training](TRAINING.md)
+[**▶ Watch Meet Quark with sound · 1 min**](https://quark-duck.agent-alpha.workers.dev/media/films/film-g23-meet-quark-072f4411.mp4) · [Live site](https://quark-duck.agent-alpha.workers.dev/) · [Talk to Quark](https://quark-duck.agent-alpha.workers.dev/playground) · [Models](assets/README.md) · [Remix guide](docs/remix.md) · [Training](TRAINING.md)
 
 <a href="https://quark-duck.agent-alpha.workers.dev/media/films/film-g23-meet-quark-072f4411.mp4">
   <picture>
@@ -49,6 +49,8 @@ uv run --frozen python -m examples.scene
 - **Make your own duck.** Copy [v23.json](quark/configs/v23.json), change `decider.vmax`, then pass your copy to `python -m examples.scene --config my-duck.json` via `uv run --frozen`. Keep the seed fixed for comparisons. See [the remix guide](docs/remix.md) for more experiments and optional dialogue services. You can also [edit the fictional household](docs/your-family.md).
 
 ## How Quark moves
+
+**[Pretrained models](assets/README.md)** come with the clone. The three movement networks below total 2.64 MB. Run `uv run --frozen python -m examples.models` to verify all 13 ONNX files, including the earlier walkers and an experimental keyword detector. No Git LFS or service keys required.
 
 The controller gets a desired velocity, turn rate and head pose. At **50 Hz** it chooses targets for 14 motors. MuJoCo advances ten 2 ms steps between decisions.
 
